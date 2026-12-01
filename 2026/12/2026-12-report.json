@@ -1,0 +1,3408 @@
+{
+  "threat_level": {
+    "score": 4,
+    "label": {
+      "en": "Critical",
+      "fr": "Critique"
+    },
+    "justification": {
+      "en": "The consolidated December 2026 picture is Critical. An Iran-nexus actor (TGR-STA-1128 / CyberAv3ngers / Storm-0784) has moved from HMI defacement to manipulation of PLC logic and safety functions on internet-exposed water and energy equipment. Data-theft extortion reached national scale: eCitizen Kenya (~32.1M individuals), CHU de Bordeaux (~4M patient records claimed), New Balance Japan (3.74M) and Pacific Blue Cross (1.7M). Critical vulnerabilities are actively exploited, including Next.js React2Shell (CVE-2025-55182, CVSS 10.0, 400+ organisations and 50,000+ credentials), WP Rocket RCE, Hex.pm RCE and Cisco Expressway root RCE. Supply-chain compromise of developer tooling (TrojanPony/MopsStealer across 400+ GitHub repositories, a backdoored PHP obfuscator and a RubyGems regexp flaw at CVSS 9.0) raises systemic risk. No CISA KEV additions were recorded, which caps the score below maximum.",
+      "fr": "La synthèse consolidée de décembre 2026 est Critique. Un acteur d'origine iranienne (TGR-STA-1128 / CyberAv3ngers / Storm-0784) est passé du défacement d'HMI à la manipulation de la logique des automates (PLC) et des fonctions de sécurité sur des équipements eau/énergie exposés sur Internet. L'extorsion par vol de données atteint une échelle nationale : eCitizen Kenya (~32,1 M de personnes), CHU de Bordeaux (~4 M de dossiers patients revendiqués), New Balance Japon (3,74 M) et Pacific Blue Cross (1,7 M). Des vulnérabilités critiques sont activement exploitées, dont Next.js React2Shell (CVE-2025-55182, CVSS 10.0, plus de 400 organisations et 50 000 identifiants), la RCE WP Rocket, la RCE Hex.pm et la RCE root Cisco Expressway. La compromission de la chaîne d'outillage développeur (TrojanPony/MopsStealer sur plus de 400 dépôts GitHub, un obfuscateur PHP backdooré et une faille regexp RubyGems à CVSS 9.0) accroît le risque systémique. Aucun ajout au catalogue CISA KEV n'est signalé, ce qui maintient le score sous le maximum."
+    },
+    "_triggers": [
+      "+4 — 9 CVE(s) CVSS ≥ 9.0",
+      "+4 — 2 acteur(s) étatique(s)",
+      "+3 — 6 opérateur(s) ransomware",
+      "+1 — ≥ 3 acteurs distincts actifs",
+      "+3 — 9 breach(es) ≥ 100k enregistrements",
+      "+2 — secteurs critiques ciblés : Government_and_Defense, Critical_Infrastructure",
+      "+1 — 33 TTPs distinctes"
+    ]
+  },
+  "executive_summary": {
+    "en": "December 2026 is defined by the convergence of cyber-physical escalation, industrialised data-theft extortion and supply-chain contamination of developer tooling. The most consequential actor is Iran-nexus TGR-STA-1128 (CyberAv3ngers/Storm-0784), which moved from HMI defacement to manipulation of PLC logic and safety controls at internet-exposed water and energy operators in the US and UK, exploiting network misconfiguration rather than a product vulnerability; patching alone does not mitigate. Ransomware and extortion crews (Qilin, Termite, Takahashi, Booba, ScarlettGroup) targeted healthcare, government, hospitality and construction, with Booba illustrating trust contagion by pivoting from a compromised water-treatment plant into a municipal network through persistent VPN tunnels and shared identity providers. Data exposure reached national scale: the alleged eCitizen Kenya breach (~32.1M individuals), CHU de Bordeaux (~4M patient records claimed), New Balance Japan (3.74M) and Pacific Blue Cross (1.7M). The software supply chain became a primary attack surface: TrojanPony poisoned AI coding skills across 400+ GitHub repositories to deliver MopsStealer via a signed Notepad++ updater, a backdoored PHP obfuscator injected code into every generated artefact, and a RubyGems regexp flaw (CVSS 9.0) threatened registry-level RCE. Vulnerability pressure remained extreme, with active exploitation of Next.js React2Shell (CVE-2025-55182, CVSS 10.0, 400+ organisations and 50,000+ credentials stolen), WP Rocket, Hex.pm and Cisco Expressway. Mobile tradecraft matured through UltraMob spyware distributed via the official Apple App Store and Godfather Tech's Android banking overlays for 182 banks. Attribution pollution ('Gothic Panda Enterprises') and US state interventionism in AI and semiconductors add geopolitical noise. Regulatory momentum on DSA, eIDAS 2 and AI Act Article 50 converges on identity assurance and content provenance — precisely the areas attackers now target. Priority actions: patch internet-facing OT and web gateways, rotate all secrets exposed to build tooling, and treat identity data as critical infrastructure.",
+    "fr": "Décembre 2026 est marqué par la convergence de l'escalade cyber-physique, de l'extorsion industrialisée par vol de données et de la contamination de la chaîne d'approvisionnement de l'outillage développeur. L'acteur le plus lourd est l'iranien TGR-STA-1128 (CyberAv3ngers/Storm-0784), passé du défacement d'HMI à la manipulation de la logique des automates (PLC) et des contrôles de sécurité sur des opérateurs d'eau et d'énergie exposés sur Internet aux États-Unis et au Royaume-Uni, en exploitant une mauvaise configuration réseau plutôt qu'une vulnérabilité produit ; le patch seul ne suffit pas. Les groupes de rançongiciel et d'extorsion (Qilin, Termite, Takahashi, Booba, ScarlettGroup) ont visé la santé, le gouvernement, l'hôtellerie et la construction, Booba illustrant la contagion de confiance par un pivot depuis une usine de traitement d'eau compromise vers un réseau municipal via des tunnels VPN persistants et des fournisseurs d'identité partagés. L'exposition de données a atteint une échelle nationale : fuite alléguée d'eCitizen au Kenya (~32,1 M de personnes), CHU de Bordeaux (~4 M de dossiers patients revendiqués), New Balance Japon (3,74 M) et Pacific Blue Cross (1,7 M). La chaîne d'approvisionnement logicielle est devenue une surface d'attaque majeure : TrojanPony a empoisonné des skills de codage IA sur plus de 400 dépôts GitHub pour livrer MopsStealer via un updater Notepad++ signé, un obfuscateur PHP backdooré injectait du code dans chaque artefact généré, et une faille regexp RubyGems (CVSS 9.0) menaçait d'une RCE au niveau du registre. La pression des vulnérabilités est restée extrême, avec l'exploitation active de Next.js React2Shell (CVE-2025-55182, CVSS 10.0, plus de 400 organisations et 50 000 identifiants dérobés), WP Rocket, Hex.pm et Cisco Expressway. Le tradecraft mobile a mûri avec le spyware UltraMob distribué via l'App Store officiel d'Apple et les overlays bancaires Android de Godfather Tech pour 182 banques. La pollution de l'attribution (« Gothic Panda Enterprises ») et l'interventionnisme étatique américain dans l'IA et les semi-conducteurs ajoutent du bruit géopolitique. La dynamique réglementaire sur le DSA, eIDAS 2 et l'article 50 de l'AI Act converge vers l'assurance d'identité et la provenance des contenus — précisément les domaines que les attaquants ciblent désormais. Actions prioritaires : corriger l'OT et les passerelles web exposés sur Internet, faire tourner tous les secrets exposés à l'outillage de build et traiter les données d'identité comme une infrastructure critique."
+  },
+  "regulatory": {
+    "analyse": {
+      "en": "Four regulatory signals frame the period. First, the European Commission made Meta's DSA commitments legally binding for Facebook and Instagram, with a four-month implementation window — a shift from rule-making to enforceable platform process obligations (reporting traceability, reasoned moderation decisions, effective redress). Second, Docaposte's 'Wallet Ready' launch operationalises eIDAS 2 ahead of EUDI Wallet availability, with the 24 December 2027 deadline for private-sector relying parties requiring strong authentication; security teams must now design verifier registration, data minimisation and alternative-path guarantees. Third, AI Act Article 50 transparency obligations (chatbot disclosure, machine-readable marking of synthetic content, deepfake labelling) are in force since 2 August 2026, with the Digital Omnibus extending machine-readable marking to 2 December 2026 for pre-existing generative systems and fines up to EUR 15M or 3% of global turnover — this directly affects detection of AI-generated phishing and disinformation. Fourth, UK analysis of hostile-state proxy operations (95% of 172 individuals involved in Russian hostile operations had no formal intelligence affiliation, 26% had criminal records) signals a policy shift toward treating organised crime and state threats as a single continuum, with implications for law-enforcement reporting channels and insider-risk programmes. Overall, the regulatory direction is toward provable process, traceability of synthetic content, and identity assurance — all of which require logging and evidence pipelines that most organisations have not yet built.",
+      "fr": "Quatre signaux réglementaires structurent la période. D'abord, la Commission européenne a rendu juridiquement contraignants les engagements de Meta au titre du DSA pour Facebook et Instagram, avec un délai de mise en œuvre de quatre mois — passage de l'édiction de règles à des obligations de processus opposables (traçabilité des signalements, motivation des décisions de modération, recours effectif). Ensuite, le lancement de « Wallet Ready » par Docaposte opérationnalise eIDAS 2 avant la disponibilité de l'EUDI Wallet, avec l'échéance du 24 décembre 2027 pour les acteurs privés exigeant une authentification forte ; les équipes sécurité doivent désormais concevoir l'enregistrement des vérificateurs, la minimisation des données et une voie alternative garantie. Troisièmement, les obligations de transparence de l'article 50 de l'AI Act (information des utilisateurs, marquage lisible par machine des contenus synthétiques, étiquetage des deepfakes) sont en vigueur depuis le 2 août 2026, le Digital Omnibus repoussant au 2 décembre 2026 le marquage technique de certains systèmes génératifs déjà commercialisés, avec des sanctions jusqu'à 15 M€ ou 3 % du chiffre d'affaires mondial — ce qui affecte directement la détection du phishing et de la désinformation générés par IA. Enfin, l'analyse britannique des opérations de proxys étatiques hostiles (95 % des 172 individus impliqués dans des opérations russes n'avaient aucune affiliation formelle aux services de renseignement, 26 % avaient des antécédents criminels) traduit un glissement politique vers un continuum criminalité organisée / menace étatique, avec des conséquences sur les canaux de signalement et les programmes de risque interne. Globalement, la direction réglementaire va vers le processus prouvable, la traçabilité des contenus synthétiques et l'assurance d'identité — autant d'exigences qui supposent des pipelines de journalisation et de preuve que la plupart des organisations n'ont pas encore construits."
+    },
+    "events": [
+      {
+        "title": {
+          "en": "European Commission makes Meta's DSA commitments binding for Facebook and Instagram",
+          "fr": "La Commission européenne rend contraignants les engagements de Meta au titre du DSA pour Facebook et Instagram"
+        },
+        "issuing_body": "European Commission (DG CONNECT)",
+        "date": "2026-11-30",
+        "jurisdiction": {
+          "region": "EU",
+          "countries": [
+            "BE",
+            "FR",
+            "DE",
+            "NL",
+            "IT",
+            "ES"
+          ]
+        },
+        "type": "Enforcement_Action",
+        "status": "Active",
+        "reference": "DSA (Regulation (EU) 2022/2065) — commitments following preliminary concerns of October 2025",
+        "affected_sectors": [
+          "Media_and_Communication",
+          "Technology_and_Telecom"
+        ],
+        "description": {
+          "en": "The Commission accepted Meta's commitments on simplifying illegal-content reporting and challenging moderation decisions, and made them legally binding with a four-month implementation deadline. Platforms must now demonstrate traceability of reports, reasoned moderation decisions and effective redress paths. For trust & safety and security teams this converts moderation transparency into an auditable compliance obligation, with non-compliance exposing the platform to DSA enforcement.",
+          "fr": "La Commission a accepté les engagements de Meta visant à simplifier le signalement de contenus illégaux et la contestation des décisions de modération, et les a rendus juridiquement contraignants avec un délai de mise en œuvre de quatre mois. Les plateformes doivent désormais démontrer la traçabilité des signalements, la motivation des décisions et l'effectivité des voies de recours. Pour les équipes trust & safety et sécurité, cela transforme la transparence de modération en obligation de conformité auditable, l'absence de mise en œuvre exposant la plateforme à l'application du DSA."
+        },
+        "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging"
+      },
+      {
+        "title": {
+          "en": "Docaposte launches 'Wallet Ready' ahead of EUDI Wallet rollout under eIDAS 2",
+          "fr": "Docaposte lance « Wallet Ready » avant le déploiement de l'EUDI Wallet au titre d'eIDAS 2"
+        },
+        "issuing_body": "Docaposte (La Poste group) / European Commission eIDAS 2 framework",
+        "date": "2026-11-30",
+        "jurisdiction": {
+          "region": "EU",
+          "countries": [
+            "FR",
+            "BE",
+            "DE",
+            "NL",
+            "IT",
+            "ES"
+          ]
+        },
+        "type": "Guidance",
+        "status": "Active",
+        "reference": "eIDAS 2 (Regulation (EU) 2024/1183) — EUDI Wallet acceptance obligations, deadline 24 December 2027",
+        "affected_sectors": [
+          "Finance",
+          "Government_and_Defense",
+          "Technology_and_Telecom"
+        ],
+        "description": {
+          "en": "Docaposte released a solution allowing banks, insurers and public administrations to verify digital attestations presented from the EUDI Wallet and to issue their own, hosted in France or on-premises, with the 'Ready for France Identité' badge. The 24 December 2027 deadline applies to private relying parties where strong authentication is required by law or contract, with exemptions for micro and small enterprises. Security teams must plan verifier registration, data minimisation, alternative-path guarantees and evidence retention.",
+          "fr": "Docaposte a mis à disposition une solution permettant aux banques, assureurs et administrations de vérifier des justificatifs numériques présentés depuis l'EUDI Wallet et d'en délivrer, hébergée en France ou chez le client, avec le badge « Ready for France Identité ». L'échéance du 24 décembre 2027 s'applique aux acteurs privés lorsque l'authentification forte est exigée par la loi ou un contrat, avec exemption des micro et petites entreprises. Les équipes sécurité doivent planifier l'enregistrement des vérificateurs, la minimisation des données, une voie alternative garantie et la conservation des preuves."
+        },
+        "source_url": "https://www.datasecuritybreach.fr/docaposte-lance-wallet-ready-pour-lidentite-numerique/"
+      },
+      {
+        "title": {
+          "en": "AI Act Article 50 transparency obligations in force, machine-readable marking deadline extended to 2 December 2026",
+          "fr": "Obligations de transparence de l'article 50 de l'AI Act en vigueur, marquage lisible par machine repoussé au 2 décembre 2026"
+        },
+        "issuing_body": "European Commission / European AI Office",
+        "date": "2026-11-30",
+        "jurisdiction": {
+          "region": "EU",
+          "countries": [
+            "BE",
+            "FR",
+            "DE",
+            "NL",
+            "IT",
+            "ES"
+          ]
+        },
+        "type": "Guidance",
+        "status": "Active",
+        "reference": "AI Act (Regulation (EU) 2024/1689) Art. 50; Commission guidelines of 20 July 2026; Digital Omnibus on AI",
+        "affected_sectors": [
+          "Technology_and_Telecom",
+          "Media_and_Communication"
+        ],
+        "description": {
+          "en": "Since 2 August 2026, providers and deployers must disclose AI interaction, mark synthetic text, image, video and audio content in a machine-readable way, and label deepfakes at first presentation. Commission guidelines of 20 July 2026 specify the obligations, with penalties up to EUR 15M or 3% of global annual turnover, and the Digital Omnibus grants until 2 December 2026 for machine-readable marking of generative systems already on the market. Beyond compliance, these rules affect digital evidence integrity and the detection of AI-generated phishing and disinformation.",
+          "fr": "Depuis le 2 août 2026, les fournisseurs et déployeurs doivent informer de l'interaction avec une IA, marquer de façon lisible par machine les contenus texte, image, vidéo et audio synthétiques, et étiqueter les deepfakes dès leur première présentation. Les lignes directrices de la Commission du 20 juillet 2026 précisent ces obligations, avec des sanctions jusqu'à 15 M€ ou 3 % du chiffre d'affaires annuel mondial, et le Digital Omnibus accorde jusqu'au 2 décembre 2026 pour le marquage technique des systèmes génératifs déjà commercialisés. Au-delà de la conformité, ces règles touchent l'intégrité de la preuve numérique et la détection du phishing et de la désinformation générés par IA."
+        },
+        "source_url": "https://www.portail-ie.fr/univers/droit-et-intelligence-juridique/2026/ai-act-de-lobligation-de-transparence-a-la-destabilisation-de-la-preuve/"
+      },
+      {
+        "title": {
+          "en": "RUSI analysis: UK policing must adapt to hostile-state criminal proxies",
+          "fr": "Analyse RUSI : la police britannique doit s'adapter aux proxys criminels des États hostiles"
+        },
+        "issuing_body": "RUSI (Royal United Services Institute)",
+        "date": "2026-11-30",
+        "jurisdiction": {
+          "region": "UK",
+          "countries": [
+            "GB"
+          ]
+        },
+        "type": "Guidance",
+        "status": "Active",
+        "reference": "National Security Act 2023; MI5 threat briefing by Ken McCallum",
+        "affected_sectors": [
+          "Government_and_Defense",
+          "Security"
+        ],
+        "description": {
+          "en": "RUSI documents the convergence of organised crime and hostile-state operations: state-threat caseload has quadrupled in ten years, and of 172 individuals involved in Russian hostile operations in Europe, 95% had no formal intelligence affiliation, 26% had criminal records and about 90% acted with others. Cases cited include National Security Act 2023 charges after an incident near RAF Fairford with an alleged Iranian handler, and arson against ambulances in Golders Green and a Leyton warehouse holding Ukraine-bound supplies. The implication is that insider-risk and third-party programmes must detect proxy recruitment, not only classic espionage.",
+          "fr": "RUSI documente la convergence entre criminalité organisée et opérations étatiques hostiles : la charge de travail liée aux menaces étatiques a quadruplé en dix ans, et sur 172 individus impliqués dans des opérations russes en Europe, 95 % n'avaient aucune affiliation formelle aux services de renseignement, 26 % avaient des antécédents criminels et environ 90 % agissaient avec d'autres. Les cas cités incluent des charges au titre du National Security Act 2023 après un incident près de la RAF Fairford avec un présumé handler iranien, ainsi que des incendies criminels contre des ambulances à Golders Green et un entrepôt de Leyton contenant des fournitures destinées à l'Ukraine. Il en découle que les programmes de risque interne et tiers doivent détecter le recrutement de proxys, et pas seulement l'espionnage classique."
+        },
+        "source_url": "https://www.rusi.org/explore-our-research/publications/commentary/proxy-problem-why-uk-policing-must-adapt-hostile-state-threats"
+      }
+    ]
+  },
+  "threats_actors": {
+    "geographic_analyse": [
+      {
+        "geographic_zone_name": {
+          "en": "Iran",
+          "fr": "Iran"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "TGR-STA-1128 (CyberAv3ngers / Storm-0784) is the most consequential state-linked actor of the period. Unit 42, working with Siemens ProductCERT over roughly 18 months, documented a sustained campaign against internet-exposed PLCs and HMIs in US water and wastewater utilities and UK energy operators. The escalation path is significant: from ideological defacement of HMI home screens in late 2023 to manipulation of safety controls and operational functions, with pre-positioned infrastructure and expansion across multiple industrial technologies. Because the entry vector is network misconfiguration rather than a product vulnerability, patching alone does not mitigate; the actor can extract project files, alter or delete control logic including add-on instructions, and falsify SCADA displays. The cyber-physical potential elevates this beyond reputational damage to continuity-of-service and process-safety risk.",
+          "fr": "TGR-STA-1128 (CyberAv3ngers / Storm-0784) est l'acteur étatique le plus lourd de la période. Unit 42, en partenariat avec le Siemens ProductCERT sur environ 18 mois, a documenté une campagne soutenue contre des automates (PLC) et interfaces homme-machine (HMI) exposés sur Internet dans des opérateurs d'eau et d'assainissement américains et d'énergie britanniques. La trajectoire est significative : du défacement idéologique d'écrans d'accueil HMI fin 2023 à la manipulation des contrôles de sécurité et des fonctions opérationnelles, avec une infrastructure pré-positionnée et une extension à plusieurs technologies industrielles. Le vecteur d'entrée étant une mauvaise configuration réseau et non une vulnérabilité produit, le patch seul ne mitige pas ; l'acteur peut extraire les fichiers projet, modifier ou supprimer la logique de contrôle y compris les add-on instructions, et falsifier les affichages SCADA. Le potentiel cyber-physique fait passer le risque au-delà de l'atteinte réputationnelle, vers la continuité de service et la sécurité des procédés."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "China",
+          "fr": "Chine"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "China appears in two distinct registers this period. First, attribution pollution: attackers claiming the identity 'Gothic Panda Enterprises' — a name modelled on the Chinese espionage group Gothic Panda — defaced the Czech citizen portal, the Andorran police site and the Porto municipal council site, while the UK DWP suffered an operational intrusion. Authorities found no damage beyond defacement and assess hacktivism rather than a state operation, but the impersonation deliberately contaminates attribution. Second, the GreedyRat botnet (documented by XLab/QiAnXin) hijacks cheap Android TV boxes to resell residential bandwidth through legitimate sharing SDKs (Pawns.app, Honeygain, Repocket), with 100,000+ daily active nodes and roughly RMB 500,000 monthly revenue; the C2 domain aibigdatausa[.]com was seized on 9 November but firmware update channels allow code to be pushed back. Such residential proxy infrastructure is a ready-made relay layer for state operations, complicating attribution further.",
+          "fr": "La Chine apparaît sur deux registres distincts cette période. D'abord la pollution de l'attribution : des attaquants revendiquant l'identité « Gothic Panda Enterprises » — nom calqué sur le groupe d'espionnage chinois Gothic Panda — ont déface le portail citoyen tchèque, le site de la police andorrane et le site du conseil municipal de Porto, tandis que le DWP britannique subissait une intrusion opérationnelle. Les autorités n'ont relevé aucun dommage au-delà du défacement et retiennent l'hacktivisme plutôt qu'une opération étatique, mais l'usurpation vise délibérément à polluer l'attribution. Ensuite, le botnet GreedyRat (documenté par XLab/QiAnXin) détourne des boîtiers Android TV bon marché pour revendre de la bande passante résidentielle via des SDK légitimes (Pawns.app, Honeygain, Repocket), avec plus de 100 000 nœuds actifs quotidiens et environ 500 000 RMB de revenus mensuels ; le domaine de commande aibigdatausa[.]com a été saisi le 9 novembre mais le canal de mise à jour firmware permet de repousser du code. Une telle infrastructure proxy résidentielle constitue une couche de relais prête à l'emploi pour des opérations étatiques, complexifiant encore l'attribution."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "Russia",
+          "fr": "Russie"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "Russia is present mainly through the proxy-operations lens rather than through a named cyber actor. RUSI's analysis of 172 individuals involved in Russian hostile operations in Europe shows 95% had no formal intelligence affiliation, 26% had criminal records and about 90% acted in groups — a disposable-proxy model that UK policing struggles to classify as terrorism, organised crime or isolated acts. Physical sabotage cases (arson against ambulances in Golders Green, a Leyton warehouse holding Ukraine-bound supplies) sit alongside the National Security Act 2023 charges following the RAF Fairford incident with an alleged Iranian handler. The strategic implication for defenders is that state-sponsored effects may arrive through recruited criminals rather than through malware, so physical-security, insider-risk and third-party vetting controls must be integrated with cyber monitoring.",
+          "fr": "La Russie est surtout présente sous l'angle des opérations par proxy plutôt que par un acteur cyber nommé. L'analyse de RUSI sur 172 individus impliqués dans des opérations russes hostiles en Europe montre que 95 % n'avaient aucune affiliation formelle aux services de renseignement, 26 % avaient des antécédents criminels et environ 90 % agissaient en groupe — un modèle de proxys jetables que la police britannique peine à classer entre terrorisme, criminalité organisée et actes isolés. Les cas de sabotage physique (incendies criminels contre des ambulances à Golders Green, entrepôt de Leyton contenant des fournitures destinées à l'Ukraine) côtoient les charges au titre du National Security Act 2023 après l'incident de la RAF Fairford avec un présumé handler iranien. L'implication stratégique pour les défenseurs est que les effets sponsorisés par un État peuvent arriver via des criminels recrutés plutôt que via un malware : les contrôles de sécurité physique, de risque interne et de vérification des tiers doivent donc être intégrés à la surveillance cyber."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "United States",
+          "fr": "États-Unis"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "The United States is both the principal target and a source of regulatory and technological friction. US water utilities and the Air Force Cloud One platform were targeted; Pacific Blue Cross (Canada), Boston Scientific, McDonald's, the College Board, Turnitin and Whiting-Turner illustrate the breadth of US-linked exposure. Simultaneously, the Nvidia episode — Jensen Huang's reinstatement eleven days after departure following direct White House intervention — plus the Intel equity stake, the 25% Treasury commission on H200 China sales and threats against firms building data centres abroad, reveal deep state interventionism in AI and semiconductor governance. This erodes regulatory credibility and creates export-control and national-security exposure, including alleged export-restriction circumvention via Megaspeed. For European defenders, US policy volatility is now a supply-chain and sovereignty variable, not just a diplomatic one.",
+          "fr": "Les États-Unis sont à la fois la cible principale et une source de friction réglementaire et technologique. Les opérateurs d'eau américains et la plateforme Cloud One de l'US Air Force ont été visés ; Pacific Blue Cross (Canada), Boston Scientific, McDonald's, le College Board, Turnitin et Whiting-Turner illustrent l'ampleur de l'exposition liée aux États-Unis. Simultanément, l'épisode Nvidia — la réintégration de Jensen Huang onze jours après son départ, à la suite d'une intervention directe de la Maison-Blanche —, la prise de participation de l'État au capital d'Intel, la commission de 25 % prélevée par le Trésor sur les ventes de H200 à la Chine et les menaces contre les entreprises implantant leurs data centers à l'étranger révèlent un interventionnisme étatique profond dans la gouvernance de l'IA et des semi-conducteurs. Cela érode la crédibilité réglementaire et crée une exposition en matière de contrôle des exportations et de sécurité nationale, y compris des soupçons de contournement via Megaspeed. Pour les défenseurs européens, la volatilité politique américaine est désormais une variable de chaîne d'approvisionnement et de souveraineté, et non plus seulement diplomatique."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "Other",
+          "fr": "Autre"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "Africa emerges as a distinct high-impact theatre. ByteToBreach, tracked by KELA since June 2025, claimed a ~740 GB eCitizen leak in Kenya (600 GB KYC documents, 100 GB database records, 40 GB source code) affecting records tied to 32,128,394 individuals, after allegedly entering on 15 November via a file-upload flaw to drop a web shell and pivot to shared authentication systems; the group previously claimed Sterling Bank (Nigeria) and Remita, prompting a Nigeria Data Protection Commission investigation in April. Ghana's central bank capped daily transaction limits after 'agent swarm' attacks and mandated immediate reporting of unauthorised transfers. Elsewhere, ransomware crews with no fixed geography (Qilin, Termite, Takahashi, Booba, ScarlettGroup) targeted France (CHU de Bordeaux, Cesson, Département de La Réunion, Ville de Grenoble), Japan (JERA, New Balance Japan), the UK (Jagex), South Korea (Korea Exchange, KOFIA), India (Rajya Sabha, Assam Rifles, GAIL Gas) and Australia (Hi-View Resources, USD 1.64M loss). The common thread is opportunistic sector-agnostic targeting of organisations with heterogeneous security maturity and high extortion leverage.",
+          "fr": "L'Afrique émerge comme un théâtre distinct à fort impact. ByteToBreach, suivi par KELA depuis juin 2025, revendique une fuite d'environ 740 Go sur eCitizen au Kenya (600 Go de documents KYC, 100 Go d'enregistrements de bases de données, 40 Go de code source) touchant des enregistrements liés à 32 128 394 personnes, après une entrée alléguée le 15 novembre via une faille de téléversement de fichiers pour déposer un web shell et pivoter vers des systèmes d'authentification partagés ; le groupe avait déjà revendiqué Sterling Bank (Nigeria) et Remita, suscitant une enquête de la Nigeria Data Protection Commission en avril. La banque centrale du Ghana a plafonné les transactions quotidiennes après des attaques « agent swarm » et imposé la notification immédiate des transferts non autorisés. Ailleurs, des groupes sans géographie fixe (Qilin, Termite, Takahashi, Booba, ScarlettGroup) ont visé la France (CHU de Bordeaux, CESI, Département de La Réunion, Ville de Grenoble), le Japon (JERA, New Balance Japan), le Royaume-Uni (Jagex), la Corée du Sud (Korea Exchange, KOFIA), l'Inde (Rajya Sabha, Assam Rifles, GAIL Gas) et l'Australie (Hi-View Resources, perte de 1,64 M USD). Le fil conducteur est un ciblage opportuniste, tous secteurs confondus, d'organisations à maturité sécurité hétérogène et à fort levier d'extorsion."
+        }
+      }
+    ],
+    "details": [
+      {
+        "threat_actor_name": "TGR-STA-1128 (CyberAv3ngers / Storm-0784)",
+        "origin_country": "Iran",
+        "type": {
+          "en": "Nation-state",
+          "fr": "État-nation"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Critical_Infrastructure",
+            "Industry_and_Manufacturing"
+          ],
+          "fr": [
+            "Infrastructure_Critique",
+            "Industrie_et_Fabrication"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States",
+            "United Kingdom"
+          ],
+          "fr": [
+            "États-Unis",
+            "Royaume-Uni"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078",
+          "T1021",
+          "T1486"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "18-month campaign against internet-exposed Siemens PLCs and HMIs in US water utilities and UK energy operators, documented by Unit 42 with Siemens ProductCERT",
+            "Escalation from HMI defacement (late 2023) to manipulation of safety controls, project-file extraction and falsification of SCADA displays"
+          ],
+          "fr": [
+            "Campagne de 18 mois contre des PLC et HMI Siemens exposés sur Internet dans des opérateurs d'eau américains et d'énergie britanniques, documentée par Unit 42 avec le Siemens ProductCERT",
+            "Escalade du défacement d'HMI (fin 2023) vers la manipulation des contrôles de sécurité, l'extraction de fichiers projet et la falsification des affichages SCADA"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "ScarlettGroup",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Healthcare_and_Life_Sciences",
+            "Government_and_Defense"
+          ],
+          "fr": [
+            "Santé_et_Sciences_du_Vivant",
+            "Gouvernement_et_Défense"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "France"
+          ],
+          "fr": [
+            "France"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1657",
+          "T1567",
+          "T1078",
+          "T1021"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Double-extortion leak of CHU de Bordeaux data: ~30 GB confirmed by the hospital, 1.1 TB claimed, ~4M patient records, 71M prescriptions, 23M medical images, 4.7M DXCare documents"
+          ],
+          "fr": [
+            "Fuite en double extorsion des données du CHU de Bordeaux : ~30 Go confirmés par l'hôpital, 1,1 To revendiqués, ~4 M de fiches patients, 71 M de prescriptions, 23 M d'images médicales, 4,7 M de documents DXCare"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "ByteToBreach",
+        "origin_country": "Unknown (West Africa nexus)",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Government_and_Defense",
+            "Finance"
+          ],
+          "fr": [
+            "Gouvernement_et_Défense",
+            "Finance"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Kenya",
+            "Nigeria",
+            "Ghana"
+          ],
+          "fr": [
+            "Kenya",
+            "Nigeria",
+            "Ghana"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1505.003",
+          "T1078",
+          "T1595",
+          "T1657"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "eCitizen Kenya leak: ~740 GB (600 GB KYC, 100 GB database records, 40 GB source code), records tied to 32,128,394 individuals, entry via file-upload flaw on 15 November and web shell deployment",
+            "Prior claims against Sterling Bank (Nigeria) and Remita, prompting a Nigeria Data Protection Commission investigation in April"
+          ],
+          "fr": [
+            "Fuite eCitizen Kenya : ~740 Go (600 Go KYC, 100 Go d'enregistrements de bases de données, 40 Go de code source), enregistrements liés à 32 128 394 personnes, entrée via une faille de téléversement le 15 novembre et dépôt d'un web shell",
+            "Revendications antérieures contre Sterling Bank (Nigeria) et Remita, ayant conduit à une enquête de la Nigeria Data Protection Commission en avril"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Qilin",
+        "origin_country": "Russia",
+        "type": {
+          "en": "RaaS",
+          "fr": "RaaS"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Hospitality_and_Entertainment",
+            "Healthcare_and_Life_Sciences"
+          ],
+          "fr": [
+            "Hôtellerie_et_Divertissement",
+            "Santé_et_Sciences_du_Vivant"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States",
+            "Europe"
+          ],
+          "fr": [
+            "États-Unis",
+            "Europe"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1657",
+          "T1567"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Leak-site claim against Aimbridge (hospitality management), platform status '3/640 degraded'",
+            "Affiliate-driven double extortion targeting fragmented hospitality systems and reservation data"
+          ],
+          "fr": [
+            "Revendication sur le site de fuite contre Aimbridge (gestion hôtelière), plateforme en statut « 3/640 degraded »",
+            "Double extorsion menée par des affiliés contre des systèmes hôteliers fragmentés et des données de réservation"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Termite",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Finance",
+            "Healthcare_and_Life_Sciences",
+            "Education_and_Research",
+            "Government_and_Defense",
+            "Industry_and_Manufacturing",
+            "Business_Services"
+          ],
+          "fr": [
+            "Finance",
+            "Santé_et_Sciences_du_Vivant",
+            "Éducation_et_Recherche",
+            "Gouvernement_et_Défense",
+            "Industrie_et_Fabrication",
+            "Services_aux_Entreprises"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "France",
+            "United States",
+            "Europe"
+          ],
+          "fr": [
+            "France",
+            "États-Unis",
+            "Europe"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1657",
+          "T1567"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "52 leak-site publications, 2 in the last 7 days; latest claims afg[.]aero (Aircraft Finance Germany) and nationalfoodnw[.]com on 30 November 2026",
+            "Prior victims include Affinia Healthcare, MedHelp, CESI, Conseil scolaire Viamonde, City of Huntington, Département de La Réunion, Perrigo, Aon, theLender"
+          ],
+          "fr": [
+            "52 publications sur le site de fuite, 2 sur les 7 derniers jours ; dernières revendications afg[.]aero (Aircraft Finance Germany) et nationalfoodnw[.]com le 30 novembre 2026",
+            "Victimes antérieures : Affinia Healthcare, MedHelp, CESI, Conseil scolaire Viamonde, City of Huntington, Département de La Réunion, Perrigo, Aon, theLender"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Takahashi",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Real_Estate_and_Construction"
+          ],
+          "fr": [
+            "Immobilier_et_Construction"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States"
+          ],
+          "fr": [
+            "États-Unis"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1657"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Leak-site claim against Whiting-Turner Contracting Company, infrastructure status '1/1 up', no volume or proof sample disclosed"
+          ],
+          "fr": [
+            "Revendication sur le site de fuite contre Whiting-Turner Contracting Company, infrastructure en statut « 1/1 up », aucun volume ni échantillon de preuve communiqué"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Booba",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Critical_Infrastructure",
+            "Government_and_Defense"
+          ],
+          "fr": [
+            "Infrastructure_Critique",
+            "Gouvernement_et_Défense"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States",
+            "Europe"
+          ],
+          "fr": [
+            "États-Unis",
+            "Europe"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1133",
+          "T1078",
+          "T1021",
+          "T1486",
+          "T1567"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Compromise of a water-treatment plant followed by lateral movement into the local government network via a persistent trust relationship (VPN tunnels, broad firewall rules, shared identity provider)",
+            "Pattern compared to NotPetya and the M.E.Doc supply-chain abuse; assessed as a ransomware gang exploiting an open door rather than a state APT"
+          ],
+          "fr": [
+            "Compromission d'une usine de traitement d'eau suivie d'un déplacement latéral vers le réseau de l'administration locale via une relation de confiance persistante (tunnels VPN, règles de pare-feu larges, fournisseur d'identité partagé)",
+            "Schéma comparé à NotPetya et à l'abus de la chaîne d'approvisionnement M.E.Doc ; évalué comme un gang de rançongiciel exploitant une porte ouverte plutôt qu'un APT étatique"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Gothic Panda Enterprises (impersonator)",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Hacktivist",
+          "fr": "Hacktiviste"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Government_and_Defense"
+          ],
+          "fr": [
+            "Gouvernement_et_Défense"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Czechia",
+            "Andorra",
+            "Portugal",
+            "United Kingdom"
+          ],
+          "fr": [
+            "Tchéquie",
+            "Andorre",
+            "Portugal",
+            "Royaume-Uni"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1498"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Defacement of the Czech Citizen Portal, Public Administration Portal and eDoklady wallet, the Andorran police site (Catalan anti-police banner) and the Porto municipal council site",
+            "Identity modelled on the Chinese espionage group Gothic Panda to pollute attribution; authorities found no damage beyond defacement"
+          ],
+          "fr": [
+            "Défacement du portail citoyen tchèque, du portail de l'administration publique et du portefeuille eDoklady, du site de la police andorrane (bannière anti-police en catalan) et du site du conseil municipal de Porto",
+            "Identité calquée sur le groupe d'espionnage chinois Gothic Panda pour polluer l'attribution ; les autorités ne relèvent aucun dommage au-delà du défacement"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "TrojanPony operators (MopsStealer)",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Technology_and_Telecom",
+            "Business_Services"
+          ],
+          "fr": [
+            "Technologie_et_Télécom",
+            "Services_aux_Entreprises"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global"
+          ],
+          "fr": [
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1195.001",
+          "T1553.002",
+          "T1555"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Poisoned AI coding skills and plug-ins distributed across 400+ public GitHub repositories to deliver the MopsStealer infostealer",
+            "Installed via a signed Notepad++ updater binary to steal developer credentials and pivot into CI/CD supply chains"
+          ],
+          "fr": [
+            "Skills et plug-ins d'agents de codage IA empoisonnés et diffusés sur plus de 400 dépôts GitHub publics pour livrer l'infostealer MopsStealer",
+            "Installation via un binaire updater Notepad++ signé pour dérober des identifiants de développeurs et pivoter vers les chaînes CI/CD"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "GreedyRat botnet operators",
+        "origin_country": "China",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Technology_and_Telecom",
+            "Media_and_Communication",
+            "Retail_and_Consumer"
+          ],
+          "fr": [
+            "Technologie_et_Télécom",
+            "Médias_et_Communication",
+            "Commerce_de_Détail_et_Consommation"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Brazil",
+            "United States",
+            "Global"
+          ],
+          "fr": [
+            "Brésil",
+            "États-Unis",
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1496",
+          "T1090",
+          "T1498",
+          "T1542",
+          "T1021"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Four-year campaign hijacking cheap Android TV boxes to run 6-8 bandwidth-sharing SDKs (Pawns.app, Honeygain, Repocket) per device",
+            "100,000+ daily active nodes, ~RMB 500,000 monthly revenue; C2 aibigdatausa[.]com seized 9 November but firmware update channel allows code re-push; 24 supported commands including DDoS and ADB access"
+          ],
+          "fr": [
+            "Campagne de quatre ans détournant des boîtiers Android TV bon marché pour exécuter 6 à 8 SDK de partage de bande passante (Pawns.app, Honeygain, Repocket) par appareil",
+            "Plus de 100 000 nœuds actifs quotidiens, ~500 000 RMB de revenus mensuels ; C2 aibigdatausa[.]com saisi le 9 novembre mais le canal de mise à jour firmware permet de repousser du code ; 24 commandes supportées dont DDoS et accès ADB"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Godfather Tech (Android fraud toolkit vendor)",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Finance"
+          ],
+          "fr": [
+            "Finance"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global"
+          ],
+          "fr": [
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1444",
+          "T1417",
+          "T1636"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Malware-as-a-service toolkit with fake login screens for 182 banks and 38 crypto platforms, 102 download-page templates, 11,856 Android RAT files",
+            "Development folder exposed publicly; mirror hosts 14.128.50[.]149 and 14.128.50[.]253 held 149,000+ files; Telegram channel grew from 998 to 1,037 subscribers"
+          ],
+          "fr": [
+            "Toolkit malware-as-a-service avec faux écrans de connexion pour 182 banques et 38 plateformes crypto, 102 modèles de pages de téléchargement, 11 856 fichiers de RAT Android",
+            "Dossier de développement exposé publiquement ; les hôtes miroirs 14.128.50[.]149 et 14.128.50[.]253 hébergeaient plus de 149 000 fichiers ; la chaîne Telegram est passée de 998 à 1 037 abonnés"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "UltraMob operators",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Nation-state",
+          "fr": "État-nation"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Government_and_Defense",
+            "Media_and_Communication",
+            "Nonprofit_and_NGO"
+          ],
+          "fr": [
+            "Gouvernement_et_Défense",
+            "Médias_et_Communication",
+            "Associatif_et_ONG"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global"
+          ],
+          "fr": [
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1429",
+          "T1430",
+          "T1636",
+          "T1444"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Government-grade spyware distributed through the official Apple App Store for several months",
+            "Capabilities include microphone activation, location tracking and, in some cases, access to WhatsApp conversations"
+          ],
+          "fr": [
+            "Spyware de qualité étatique distribué via l'App Store officiel d'Apple pendant plusieurs mois",
+            "Capacités incluant l'activation du microphone, le suivi de localisation et, dans certains cas, l'accès aux conversations WhatsApp"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "AI-assisted ransomware crew (hospitals and schools)",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Healthcare_and_Life_Sciences",
+            "Education_and_Research"
+          ],
+          "fr": [
+            "Santé_et_Sciences_du_Vivant",
+            "Éducation_et_Recherche"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global"
+          ],
+          "fr": [
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1657",
+          "T1587"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Use of an AI assistant to accelerate tooling, scripting and phishing content generation against hospitals and schools",
+            "Lower technical barrier and higher attack cadence against structurally under-resourced sectors"
+          ],
+          "fr": [
+            "Recours à un assistant IA pour accélérer la production d'outils, de scripts et de contenus de phishing contre hôpitaux et établissements scolaires",
+            "Abaissement de la barrière technique et cadence d'attaque accrue contre des secteurs structurellement sous-dotés"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Jagex / RuneScape intruder",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Hospitality_and_Entertainment"
+          ],
+          "fr": [
+            "Hôtellerie_et_Divertissement"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United Kingdom"
+          ],
+          "fr": [
+            "Royaume-Uni"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1539",
+          "T1110"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Access to Jagex infrastructure on Saturday 28 November 2026; possible exposure of email addresses, hashed passwords and authentication tokens",
+            "All login servers taken offline and active sessions reset; players instructed to rotate passwords and re-enrol MFA"
+          ],
+          "fr": [
+            "Accès à l'infrastructure de Jagex le samedi 28 novembre 2026 ; exposition possible d'adresses e-mail, de mots de passe hachés et de jetons d'authentification",
+            "Tous les serveurs de connexion coupés et les sessions actives réinitialisées ; joueurs invités à changer leurs mots de passe et à réenrôler le MFA"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Purple Group / EasyEquities intruder",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Unknown",
+          "fr": "Inconnu"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Finance"
+          ],
+          "fr": [
+            "Finance"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "South Africa"
+          ],
+          "fr": [
+            "Afrique du Sud"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1190"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Unauthorised access detected 25 November 2026 and confirmed 27 November; investment platforms taken offline to contain",
+            "~0.03% of registered client accounts accessed or targeted; no ransomware, no encryption, client funds unaffected; regulators notified and external forensics engaged"
+          ],
+          "fr": [
+            "Accès non autorisé détecté le 25 novembre 2026 et confirmé le 27 novembre ; plateformes d'investissement mises hors ligne pour contenir",
+            "~0,03 % des comptes clients enregistrés accédés ou ciblés ; pas de rançongiciel, pas de chiffrement, fonds clients non affectés ; régulateurs notifiés et forensique externe mobilisée"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Hi-View Resources fraud actor",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Industry_and_Manufacturing"
+          ],
+          "fr": [
+            "Industrie_et_Fabrication"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Australia"
+          ],
+          "fr": [
+            "Australie"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1657"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "USD 1.64 million loss following a cyberattack on the Australian resources company",
+            "Pattern consistent with business email compromise or payment-diversion fraud against a small-cap exploration firm"
+          ],
+          "fr": [
+            "Perte de 1,64 M USD après une cyberattaque contre la société australienne de ressources",
+            "Schéma cohérent avec une fraude au virement ou une compromission de messagerie professionnelle visant une petite société d'exploration"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "npm token-farming operators (IndonesianFoods / tea[.]xyz)",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Technology_and_Telecom"
+          ],
+          "fr": [
+            "Technologie_et_Télécom"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global"
+          ],
+          "fr": [
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1195.001"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Automated publication of functionless npm packages to farm registry tokens and inflate open-source metrics",
+            "These packages represent 66.9% of npm threat records in the OpenSourceMalware database, degrading signal-to-noise for security tooling"
+          ],
+          "fr": [
+            "Publication automatisée de paquets npm sans fonction pour collecter des jetons de registre et gonfler les métriques open source",
+            "Ces paquets représentent 66,9 % des enregistrements de menaces npm de la base OpenSourceMalware, dégradant le rapport signal/bruit des outils de sécurité"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "JERA intruder",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Unknown",
+          "fr": "Inconnu"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Critical_Infrastructure"
+          ],
+          "fr": [
+            "Infrastructure_Critique"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Japan"
+          ],
+          "fr": [
+            "Japon"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1133"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Unauthorised third-party access to systems of Japan's largest power producer",
+            "Scope and whether customer or operational data were affected not yet disclosed; treated as potential persistent intrusion with OT lateral-movement risk"
+          ],
+          "fr": [
+            "Accès non autorisé d'un tiers aux systèmes du premier producteur d'électricité japonais",
+            "Périmètre et éventuelle atteinte aux données clients ou opérationnelles non divulgués ; traité comme une possible intrusion persistante avec risque de mouvement latéral vers l'OT"
+          ]
+        }
+      }
+    ]
+  },
+  "mitre_attack_ttps": {
+    "ttps_strategic_analyse": {
+      "en": "The period's TTP profile is shaped by three shifts. First, initial access is dominated by exploitation of public-facing applications (T1190) and abuse of external remote services (T1133) rather than novel exploits: CyberAv3ngers reached PLCs through internet-exposed Siemens equipment, ByteToBreach allegedly used a file-upload flaw on eCitizen, and Booba pivoted from a water utility into municipal systems through persistent VPN tunnels and broad firewall rules. Second, impact has bifurcated: encryption-for-impact (T1486) remains the ransomware staple, but pure data-theft extortion (T1657 combined with T1567) now operates at national scale — eCitizen, CHU de Bordeaux, New Balance Japan — and does not require encryption at all. Third, the supply chain has moved into developer tooling: T1195.001/T1195.002 appear through TrojanPony's poisoned AI coding skills, a backdoored PHP obfuscator, the RubyGems regexp flaw and npm token farming, while T1553.002 (abuse of code signing) is used to make the MopsStealer installer look legitimate. Mobile tradecraft is also maturing: T1444, T1417, T1636, T1429 and T1430 describe a full surveillance and overlay-fraud capability distributed through official app stores. Defensively, the highest-yield detections are lateral movement from OT to IT (T1021), valid-account abuse across shared identity providers (T1078), and web shell persistence (T1505.003).",
+      "fr": "Le profil TTP de la période est marqué par trois glissements. D'abord, l'accès initial est dominé par l'exploitation d'applications exposées (T1190) et l'abus de services distants externes (T1133) plutôt que par des exploits inédits : CyberAv3ngers atteint les PLC via des équipements Siemens exposés sur Internet, ByteToBreach aurait exploité une faille de téléversement sur eCitizen, et Booba a pivoté d'une usine d'eau vers les systèmes municipaux via des tunnels VPN persistants et des règles de pare-feu larges. Ensuite, l'impact s'est bifurqué : le chiffrement à des fins d'impact (T1486) reste le socle du rançongiciel, mais l'extorsion par pur vol de données (T1657 combiné à T1567) opère désormais à l'échelle nationale — eCitizen, CHU de Bordeaux, New Balance Japon — sans nécessiter de chiffrement. Enfin, la chaîne d'approvisionnement s'est déplacée vers l'outillage développeur : T1195.001/T1195.002 apparaissent via les skills d'IA empoisonnés de TrojanPony, un obfuscateur PHP backdooré, la faille regexp RubyGems et le token farming npm, tandis que T1553.002 (abus de signature de code) rend l'installeur MopsStealer légitime. Le tradecraft mobile mûrit également : T1444, T1417, T1636, T1429 et T1430 décrivent une capacité complète de surveillance et de fraude par superposition, distribuée via les stores officiels. Défensivement, les détections les plus rentables sont le déplacement latéral OT → IT (T1021), l'abus de comptes valides sur des fournisseurs d'identité partagés (T1078) et la persistance par web shell (T1505.003)."
+    },
+    "ttps_list": [
+      {
+        "id": "T1190",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Exploit Public-Facing Application",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "ByteToBreach allegedly entered eCitizen Kenya on 15 November via a file-upload flaw in an identity-verification database, then dropped a web shell.",
+            "CyberAv3ngers reached Siemens PLCs and HMIs exposed directly to the internet in US water utilities and UK energy operators.",
+            "Actively exploited web flaws this period: Next.js React2Shell (CVE-2025-55182, CVSS 10.0), WP Rocket RCE (CVE-2026-125812), Hex.pm RCE (CVE-2026-129514), GeoServer file read (CVE-2026-120705)."
+          ],
+          "fr": [
+            "ByteToBreach aurait pénétré eCitizen Kenya le 15 novembre via une faille de téléversement dans une base de vérification d'identité, avant de déposer un web shell.",
+            "CyberAv3ngers a atteint des PLC et HMI Siemens exposés directement sur Internet dans des opérateurs d'eau américains et d'énergie britanniques.",
+            "Failles web activement exploitées cette période : Next.js React2Shell (CVE-2025-55182, CVSS 10.0), RCE WP Rocket (CVE-2026-125812), RCE Hex.pm (CVE-2026-129514), lecture de fichiers GeoServer (CVE-2026-120705)."
+          ]
+        }
+      },
+      {
+        "id": "T1195.001",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Compromise Software Dependencies and Development Tools",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "TrojanPony poisoned AI coding skills and plug-ins across 400+ public GitHub repositories to deliver MopsStealer.",
+            "RubyGems flaw (GHSA-7h7w-m82c-x2xg, CVSS 9.0) allowed any publisher API key holder to inject a regexp into gem metadata, chained locally to RCE.",
+            "N-able N-central CVE-2026-125958 allows unsigned upgrade packages to be downloaded and executed as root on RMM appliances."
+          ],
+          "fr": [
+            "TrojanPony a empoisonné des skills et plug-ins de codage IA sur plus de 400 dépôts GitHub publics pour livrer MopsStealer.",
+            "La faille RubyGems (GHSA-7h7w-m82c-x2xg, CVSS 9.0) permettait à tout détenteur de clé API de publication d'injecter une regexp dans les métadonnées d'un gem, chaînée localement à une RCE.",
+            "CVE-2026-125958 de N-able N-central permet le téléchargement et l'exécution en root de paquets de mise à jour non signés sur les appliances RMM."
+          ]
+        }
+      },
+      {
+        "id": "T1505.003",
+        "tactic": {
+          "en": "Persistence",
+          "fr": "Persistance"
+        },
+        "technique_name": "Web Shell",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "ByteToBreach allegedly dropped a web shell on the eCitizen identity-verification infrastructure to maintain access and pivot to shared authentication systems.",
+            "WP Rocket exploitation (CVE-2026-125812) is used to install web shells on WordPress sites for persistence and SEO spam."
+          ],
+          "fr": [
+            "ByteToBreach aurait déposé un web shell sur l'infrastructure de vérification d'identité eCitizen pour maintenir l'accès et pivoter vers des systèmes d'authentification partagés.",
+            "L'exploitation de WP Rocket (CVE-2026-125812) sert à installer des web shells sur des sites WordPress pour la persistance et le spam SEO."
+          ]
+        }
+      },
+      {
+        "id": "T1078",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion des défenses"
+        },
+        "technique_name": "Valid Accounts",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Booba reused shared accounts and a common identity provider between the water utility and the local government to move laterally.",
+            "Purple Group / EasyEquities confirmed unauthorised access affecting ~0.03% of client accounts, with platforms taken offline to contain.",
+            "Kong Gateway Enterprise CVE-2026-125088 and CVE-2026-125019 allow horizontal then vertical privilege escalation across all workspaces."
+          ],
+          "fr": [
+            "Booba a réutilisé des comptes partagés et un fournisseur d'identité commun entre l'usine d'eau et l'administration locale pour se déplacer latéralement.",
+            "Purple Group / EasyEquities a confirmé un accès non autorisé touchant ~0,03 % des comptes clients, avec mise hors ligne des plateformes pour contenir.",
+            "Kong Gateway Enterprise CVE-2026-125088 et CVE-2026-125019 permettent une élévation horizontale puis verticale des privilèges sur tous les workspaces."
+          ]
+        }
+      },
+      {
+        "id": "T1021",
+        "tactic": {
+          "en": "Lateral Movement",
+          "fr": "Déplacement latéral"
+        },
+        "technique_name": "Remote Services",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Booba moved from the compromised water-treatment plant OT network into the municipal network through a persistent trust connection.",
+            "GreedyRat enables Android Debug Bridge (ADB) access on hijacked TV boxes for remote control.",
+            "ScarlettGroup used lateral movement after valid-account access at CHU de Bordeaux before exfiltration and encryption."
+          ],
+          "fr": [
+            "Booba est passé du réseau OT de l'usine de traitement d'eau compromise vers le réseau municipal via une connexion de confiance persistante.",
+            "GreedyRat active l'Android Debug Bridge (ADB) sur les boîtiers TV détournés pour la prise de contrôle à distance.",
+            "ScarlettGroup a utilisé le déplacement latéral après un accès par comptes valides au CHU de Bordeaux, avant exfiltration et chiffrement."
+          ]
+        }
+      },
+      {
+        "id": "T1486",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Data Encrypted for Impact",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Qilin, Termite, Takahashi, Booba and ScarlettGroup all operate encryption-for-extortion, with leak sites and ransom notes such as 'how to restore your files.txt'.",
+            "AI-assisted crews targeted hospitals and schools with data theft followed by file locking."
+          ],
+          "fr": [
+            "Qilin, Termite, Takahashi, Booba et ScarlettGroup pratiquent tous le chiffrement à des fins d'extorsion, avec sites de fuite et notes de rançon de type « how to restore your files.txt ».",
+            "Des équipes assistées par IA ont visé hôpitaux et écoles avec vol de données suivi du verrouillage de fichiers."
+          ]
+        }
+      },
+      {
+        "id": "T1657",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Financial Theft",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "ByteToBreach monetises stolen KYC and identity data rather than encrypting systems.",
+            "Hi-View Resources lost USD 1.64 million in a cyberattack consistent with payment-diversion fraud.",
+            "Ghana's central bank capped transaction limits after 'agent swarm' attacks involving unauthorised transfers across mobile money and bank channels."
+          ],
+          "fr": [
+            "ByteToBreach monétise des données KYC et d'identité volées plutôt que de chiffrer des systèmes.",
+            "Hi-View Resources a perdu 1,64 M USD dans une cyberattaque cohérente avec une fraude au virement.",
+            "La banque centrale du Ghana a plafonné les transactions après des attaques « agent swarm » impliquant des transferts non autorisés sur les canaux mobile money et bancaires."
+          ]
+        }
+      },
+      {
+        "id": "T1444",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion des défenses"
+        },
+        "technique_name": "Masquerading as Legitimate Application",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "UltraMob government-grade spyware sat on the official Apple App Store for months, defeating store-vetting assumptions.",
+            "Godfather Tech provides fake login screens for 182 banks and 38 crypto platforms with 102 download-page templates."
+          ],
+          "fr": [
+            "Le spyware gouvernemental UltraMob est resté plusieurs mois sur l'App Store officiel d'Apple, invalidant l'hypothèse de protection par la validation des stores.",
+            "Godfather Tech fournit de faux écrans de connexion pour 182 banques et 38 plateformes crypto avec 102 modèles de pages de téléchargement."
+          ]
+        }
+      },
+      {
+        "id": "T1417",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Input Capture",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Godfather Tech overlays fake banking and crypto login screens to capture credentials and transaction data on Android devices.",
+            "Detection relies on accessibility-service abuse and overlay permission monitoring in mobile banking applications."
+          ],
+          "fr": [
+            "Godfather Tech superpose de faux écrans de connexion bancaire et crypto pour capturer identifiants et données de transaction sur Android.",
+            "La détection repose sur la surveillance de l'abus des services d'accessibilité et des permissions d'overlay dans les applications bancaires mobiles."
+          ]
+        }
+      },
+      {
+        "id": "T1636",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Protected User Data",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "UltraMob accessed WhatsApp conversations on compromised iOS devices.",
+            "Godfather Tech's Android RAT components (11,856 files on mirror hosts) target protected user data on mobile devices."
+          ],
+          "fr": [
+            "UltraMob accédait aux conversations WhatsApp sur les appareils iOS compromis.",
+            "Les composants RAT Android de Godfather Tech (11 856 fichiers sur les hôtes miroirs) ciblent les données utilisateur protégées sur mobile."
+          ]
+        }
+      },
+      {
+        "id": "T1429",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Audio Capture",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "UltraMob could activate the device microphone on demand, turning compromised phones into room bugs.",
+            "Mobile hunting should flag microphone access outside business hours or by applications without a legitimate audio use case."
+          ],
+          "fr": [
+            "UltraMob pouvait activer le microphone de l'appareil à la demande, transformant les téléphones compromis en micros d'ambiance.",
+            "La chasse mobile doit signaler les accès au microphone hors heures ouvrées ou par des applications sans usage audio légitime."
+          ]
+        }
+      },
+      {
+        "id": "T1195.002",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Compromise Software Supply Chain",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "A PHP obfuscator used by developers was found to contain a backdoor, injecting arbitrary code into every generated artefact while source code reviews stayed clean.",
+            "The compromise targets build runners, internal package repositories and pre-production environments rather than the final application."
+          ],
+          "fr": [
+            "Un obfuscateur PHP utilisé par les développeurs s'est révélé contenir une porte dérobée, injectant du code arbitraire dans chaque artefact généré tandis que la revue de code restait propre.",
+            "La compromission vise les runners de build, les dépôts de paquets internes et les environnements de préproduction plutôt que l'application finale."
+          ]
+        }
+      },
+      {
+        "id": "T1553.002",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion des défenses"
+        },
+        "technique_name": "Code Signing",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "MopsStealer is installed through a signed Notepad++ updater binary, borrowing trust from a legitimate signed component.",
+            "Detection must focus on updater execution with anomalous arguments or paths rather than on signature validity alone."
+          ],
+          "fr": [
+            "MopsStealer est installé via un binaire updater Notepad++ signé, empruntant la confiance d'un composant légitime signé.",
+            "La détection doit porter sur l'exécution de l'updater avec des arguments ou chemins anormaux, et non sur la seule validité de la signature."
+          ]
+        }
+      },
+      {
+        "id": "T1133",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "External Remote Services",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Persistent VPN tunnels and broad firewall rules between water utilities and municipal networks provided the entry path exploited by Booba.",
+            "JERA's undisclosed intrusion is being treated as a possible persistent remote-access compromise with OT lateral-movement risk."
+          ],
+          "fr": [
+            "Des tunnels VPN permanents et des règles de pare-feu larges entre usines d'eau et réseaux municipaux ont fourni le chemin d'entrée exploité par Booba.",
+            "L'intrusion non détaillée chez JERA est traitée comme une possible compromission persistante par accès distant, avec risque de mouvement latéral vers l'OT."
+          ]
+        }
+      },
+      {
+        "id": "T1567",
+        "tactic": {
+          "en": "Exfiltration",
+          "fr": "Exfiltration"
+        },
+        "technique_name": "Exfiltration Over Web Service",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "ScarlettGroup published CHU de Bordeaux data on its leak site after exfiltration (~30 GB confirmed, 1.1 TB claimed).",
+            "Termite, Qilin and Booba use dedicated leak infrastructure to publish stolen data and pressure victims.",
+            "A Recorded Future customer case involved exfiltration to external cloud storage before containment."
+          ],
+          "fr": [
+            "ScarlettGroup a publié les données du CHU de Bordeaux sur son site de fuite après exfiltration (~30 Go confirmés, 1,1 To revendiqués).",
+            "Termite, Qilin et Booba utilisent une infrastructure de fuite dédiée pour publier les données volées et faire pression sur les victimes.",
+            "Un cas client Recorded Future impliquait une exfiltration vers un stockage cloud externe avant containment."
+          ]
+        }
+      },
+      {
+        "id": "T1498",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Network Denial of Service",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "GreedyRat's C2 channel supports 24 commands including DDoS launch, application install/removal and ADB access.",
+            "The UK DWP intrusion, described as AI-facilitated, left citizens unable to access Universal Credit, pensions and PIP online for several days."
+          ],
+          "fr": [
+            "Le canal de commande de GreedyRat supporte 24 commandes dont le lancement de DDoS, l'installation/suppression d'applications et l'accès ADB.",
+            "L'intrusion du DWP britannique, qualifiée d'assistée par IA, a privé les usagers de l'accès en ligne à Universal Credit, aux retraites et au PIP pendant plusieurs jours."
+          ]
+        }
+      },
+      {
+        "id": "T1059",
+        "tactic": {
+          "en": "Execution",
+          "fr": "Exécution"
+        },
+        "technique_name": "Command and Scripting Interpreter",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "cross-spawn OS command injection on Windows (CVE-2026-137199, CVE-2026-137197) and argument injection (CVE-2026-137198) affect CI/CD build chains.",
+            "RubyGems regexp compilation (GHSA-7h7w-m82c-x2xg) and languagemodels Jinja2 SSTI (CVE-2026-139989) both yield server-side code execution.",
+            "pluggedin-app CVE-2026-137186 allows OS command injection via MCP server arguments."
+          ],
+          "fr": [
+            "L'injection de commande OS de cross-spawn sous Windows (CVE-2026-137199, CVE-2026-137197) et l'injection d'arguments (CVE-2026-137198) affectent les chaînes de build CI/CD.",
+            "La compilation de regexp RubyGems (GHSA-7h7w-m82c-x2xg) et l'injection de template Jinja2 de languagemodels (CVE-2026-139989) mènent à une exécution de code côté serveur.",
+            "pluggedin-app CVE-2026-137186 permet une injection de commandes OS via les arguments du serveur MCP."
+          ]
+        }
+      },
+      {
+        "id": "T1027",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion des défenses"
+        },
+        "technique_name": "Obfuscated Files or Information",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "The backdoored PHP obfuscator uses the legitimate act of obfuscation to hide malicious code inside every artefact it produces.",
+            "Hunting should target stacked obfuscation patterns (base64 + gzinflate + eval) and abnormally long encoded strings in PHP files."
+          ],
+          "fr": [
+            "L'obfuscateur PHP backdooré utilise l'acte légitime d'obfuscation pour dissimuler du code malveillant dans chaque artefact produit.",
+            "La chasse doit cibler les motifs d'obfuscation empilés (base64 + gzinflate + eval) et les chaînes encodées anormalement longues dans les fichiers PHP."
+          ]
+        }
+      },
+      {
+        "id": "T1555",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Credentials from Password Stores",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "MopsStealer harvests developer credentials from browsers and development tools after TrojanPony installation.",
+            "A Recorded Future customer case involved stolen credentials and session cookies via infostealer before containment."
+          ],
+          "fr": [
+            "MopsStealer collecte les identifiants de développeurs depuis les navigateurs et les outils de développement après l'installation de TrojanPony.",
+            "Un cas client Recorded Future impliquait le vol d'identifiants et de cookies de session via infostealer avant containment."
+          ]
+        }
+      },
+      {
+        "id": "T1552",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Unsecured Credentials",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "easyDNS exposed AWS access keys and secret keys from its easyRoute53 integration, plus unsalted SHA-256 password hashes for easyMail.",
+            "OpenShift cluster-api-provider-ibmcloud CVE-2026-75938 embedded an IAM bearer token in PowerVS instance user-data.",
+            "Strands Agents Tools CVE-2026-137930 leaked an API key on cross-host redirect."
+          ],
+          "fr": [
+            "easyDNS a exposé des clés d'accès et clés secrètes AWS de son intégration easyRoute53, ainsi que des hachages SHA-256 non salés pour easyMail.",
+            "CVE-2026-75938 d'OpenShift cluster-api-provider-ibmcloud intégrait un jeton bearer IAM dans les user-data d'instances PowerVS.",
+            "CVE-2026-137930 de Strands Agents Tools divulguait une clé API lors d'une redirection cross-host."
+          ]
+        }
+      },
+      {
+        "id": "T1539",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Steal Web Session Cookie",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Jagex/RuneScape attackers may have obtained authentication tokens, enabling session takeover even with MFA enabled.",
+            "Response priority is global token revocation and forced re-authentication, not only password resets."
+          ],
+          "fr": [
+            "Les attaquants de Jagex/RuneScape ont pu obtenir des jetons d'authentification, permettant une reprise de session même avec le MFA activé.",
+            "La priorité de réponse est la révocation globale des jetons et la réauthentification forcée, et pas seulement la réinitialisation des mots de passe."
+          ]
+        }
+      },
+      {
+        "id": "T1587",
+        "tactic": {
+          "en": "Resource Development",
+          "fr": "Développement de ressources"
+        },
+        "technique_name": "Develop Capabilities",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Ransomware crews used an AI assistant to generate tooling, scripts and phishing content against hospitals and schools.",
+            "The UK DWP attack was described as deliberate and malicious, facilitated by AI tools; the NCSC recorded more AI-assisted attacks in November than in the previous six months combined."
+          ],
+          "fr": [
+            "Des équipes de rançongiciel ont utilisé un assistant IA pour générer des outils, des scripts et des contenus de phishing contre hôpitaux et écoles.",
+            "L'attaque du DWP britannique a été qualifiée de délibérée et malveillante, facilitée par des outils d'IA ; le NCSC a enregistré en novembre plus d'attaques assistées par IA que durant les six mois précédents cumulés."
+          ]
+        }
+      },
+      {
+        "id": "T1530",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Data from Cloud Storage",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "A transcription provider used by police, prosecutors and tech giants exposed customer data online, consistent with misconfigured cloud storage.",
+            "McDonald's threat actors claimed data from AWS S3, GitHub repositories and Confluence/Jira environments (~293 GB, 605,230 files)."
+          ],
+          "fr": [
+            "Un prestataire de transcription utilisé par la police, des parquets et des géants technologiques a exposé des données clients en ligne, cohérent avec un stockage cloud mal configuré.",
+            "Les attaquants de McDonald's revendiquent des données issues d'AWS S3, de dépôts GitHub et d'environnements Confluence/Jira (~293 Go, 605 230 fichiers)."
+          ]
+        }
+      },
+      {
+        "id": "T1213",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Data from Information Repositories",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Rajya Sabha data included 3,432 attendance files and 1,037 agenda documents, indicating collection from parliamentary information repositories.",
+            "Korea Exchange KIND disclosure system and KOFIA records exposed 154 corporate representatives' names, business phone numbers and email addresses."
+          ],
+          "fr": [
+            "Les données du Rajya Sabha incluaient 3 432 fichiers d'assiduité et 1 037 documents d'ordre du jour, indiquant une collecte dans des référentiels d'information parlementaires.",
+            "Le système de divulgation KIND de Korea Exchange et les dossiers KOFIA ont exposé les noms, téléphones professionnels et adresses e-mail de 154 représentants d'entreprises."
+          ]
+        }
+      },
+      {
+        "id": "T1430",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Location Tracking",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "UltraMob tracked device location, creating physical-safety risk for targeted executives, journalists and NGO staff.",
+            "The HOT.com leak of names and locations of sex workers illustrates how location data exposure translates into physical violence risk."
+          ],
+          "fr": [
+            "UltraMob suivait la localisation de l'appareil, créant un risque de sécurité physique pour les dirigeants, journalistes et personnels d'ONG ciblés.",
+            "La fuite HOT.com des noms et localisations de travailleuses et travailleurs du sexe illustre comment l'exposition de données de localisation se traduit en risque de violence physique."
+          ]
+        }
+      },
+      {
+        "id": "T1557",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Adversary-in-the-Middle",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Erlang/OTP TLS client CVE-2026-124286 allows a man-in-the-middle to impersonate a legitimate server and read or modify encrypted traffic.",
+            "Apple's decision to block certificates over an encryption flaw affecting 59 US universities creates interception and availability risk for eduroam, VPN and internal portals."
+          ],
+          "fr": [
+            "CVE-2026-124286 du client TLS Erlang/OTP permet à un attaquant en position d'intermédiaire d'usurper un serveur légitime et de lire ou modifier le trafic chiffré.",
+            "La décision d'Apple de bloquer des certificats en raison d'une faille de chiffrement touchant 59 universités américaines crée un risque d'interception et de disponibilité pour eduroam, les VPN et les portails internes."
+          ]
+        }
+      },
+      {
+        "id": "T1606",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Forge Web Credentials",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Weak certificate trust chains affecting 59 US universities could enable forged or substituted certificates if validation is bypassed by users.",
+            "Organisations must forbid certificate-warning bypass on managed browsers and automate revocation tracking."
+          ],
+          "fr": [
+            "Des chaînes de confiance de certificats affaiblies touchant 59 universités américaines pourraient permettre la falsification ou la substitution de certificats si les utilisateurs contournent la validation.",
+            "Les organisations doivent interdire le contournement des avertissements de certificat sur les navigateurs gérés et automatiser le suivi des révocations."
+          ]
+        }
+      },
+      {
+        "id": "T1496",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Resource Hijacking",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "GreedyRat runs 6-8 legitimate bandwidth-sharing SDKs per hijacked Android TV box (Pawns.app, Honeygain, Repocket) and resells the bandwidth.",
+            "Estimated 100,000+ daily active nodes and ~RMB 500,000 monthly revenue from bandwidth sales, ad clicks, proxy resale and cloud-phone rental."
+          ],
+          "fr": [
+            "GreedyRat exécute 6 à 8 SDK légitimes de partage de bande passante par boîtier Android TV détourné (Pawns.app, Honeygain, Repocket) et revend la bande passante.",
+            "Estimation de plus de 100 000 nœuds actifs quotidiens et ~500 000 RMB de revenus mensuels (vente de bande passante, clics publicitaires, revente de proxy, location de cloud phones)."
+          ]
+        }
+      },
+      {
+        "id": "T1090",
+        "tactic": {
+          "en": "Command and Control",
+          "fr": "Commande et contrôle"
+        },
+        "technique_name": "Proxy",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Hijacked Android TV boxes serve as residential proxy nodes, exposing corporate and ISP IP ranges to reputation damage and misattribution.",
+            "Brazil accounts for 19.4% of DNS requests; the United States generates the most bandwidth and revenue."
+          ],
+          "fr": [
+            "Les boîtiers Android TV détournés servent de nœuds proxy résidentiels, exposant les plages IP d'entreprise et de FAI à des dommages de réputation et à des erreurs d'attribution.",
+            "Le Brésil concentre 19,4 % des requêtes DNS ; les États-Unis génèrent le plus de bande passante et de revenus."
+          ]
+        }
+      },
+      {
+        "id": "T1499",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Endpoint Denial of Service",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "ReDoS flaws in react-router (CVE-2026-139998), minimatch (CVE-2026-140008) and html-minifier (CVE-2026-140010) exhaust CPU in Node.js services and build pipelines.",
+            "websocket-driver (CVE-2026-140016 Ruby, CVE-2026-140004 Node) causes WebSocket service unavailability and message corruption."
+          ],
+          "fr": [
+            "Les failles ReDoS de react-router (CVE-2026-139998), minimatch (CVE-2026-140008) et html-minifier (CVE-2026-140010) épuisent le CPU des services Node.js et des pipelines de build.",
+            "websocket-driver (CVE-2026-140016 Ruby, CVE-2026-140004 Node) provoque l'indisponibilité du service WebSocket et la corruption de messages."
+          ]
+        }
+      },
+      {
+        "id": "T1542",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion des défenses"
+        },
+        "technique_name": "Pre-OS Boot",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "GreedyRat abuses the firmware update channel of set-top boxes to push code back after takedowns, including after the aibigdatausa[.]com seizure on 9 November.",
+            "BitBox02 firmware CVE-2026-140033 (out-of-bounds write) can corrupt hardware-wallet state when connected to a malicious host."
+          ],
+          "fr": [
+            "GreedyRat abuse du canal de mise à jour firmware des set-top boxes pour repousser du code après les démantèlements, y compris après la saisie d'aibigdatausa[.]com le 9 novembre.",
+            "CVE-2026-140033 du firmware BitBox02 (écriture hors limites) peut corrompre l'état du portefeuille matériel lorsqu'il est connecté à un hôte malveillant."
+          ]
+        }
+      },
+      {
+        "id": "T1110",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Brute Force",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Jagex warned players to change reused passwords, reflecting credential-stuffing risk from the exposed hashed password set.",
+            "Buda crypto exchange reported that a hacker accessed 190,000 customers' data by guessing a password."
+          ],
+          "fr": [
+            "Jagex a recommandé aux joueurs de changer les mots de passe réutilisés, reflétant le risque de bourrage d'identifiants à partir du jeu de hachages exposé.",
+            "La plateforme d'échange Buda a indiqué qu'un attaquant avait accédé aux données de 190 000 clients en devinant un mot de passe."
+          ]
+        }
+      },
+      {
+        "id": "T1595",
+        "tactic": {
+          "en": "Reconnaissance",
+          "fr": "Reconnaissance"
+        },
+        "technique_name": "Active Scanning",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "ByteToBreach uses automated reconnaissance against exposed applications before exploitation.",
+            "Ghana's central bank described 'agent swarm' attacks in which multiple AI agents split reconnaissance and exploitation of the same target."
+          ],
+          "fr": [
+            "ByteToBreach utilise une reconnaissance automatisée des applications exposées avant exploitation.",
+            "La banque centrale du Ghana a décrit des attaques « agent swarm » où plusieurs agents IA se répartissent la reconnaissance et l'exploitation d'une même cible."
+          ]
+        }
+      }
+    ]
+  },
+  "vulnerabilities": {
+    "analyse": {
+      "en": "Vulnerability pressure is extreme: 54 CVEs in a single day, spanning industrial gateways, network appliances, web frameworks, package registries and developer libraries. No CVE in this report is listed in CISA KEV, but several are actively exploited in the wild: Next.js React2Shell (CVE-2025-55182, CVSS 10.0) has compromised 400+ organisations and yielded 50,000+ credentials across 19,000+ Next.js hosts, with stolen secrets remaining valid after patching; WP Rocket (CVE-2026-125812) is exploited for WordPress site takeover and web shell installation; Hex.pm (CVE-2026-129514, CVSS 10.0) exposed registry secrets, 2FA data and private packages; Cisco Expressway (CVE-2026-76466, CVSS 9.8) allows root command execution; GeoServer (CVE-2026-120705, CVE-2026-129243) and Drupal (CVE-2026-136716, CVSS 9.8) are also actively exploited. A second cluster is supply-chain relevant: cross-spawn command injection (CVE-2026-137199, CVE-2026-137197, CVE-2026-137198) affects Windows CI/CD runners, N-able N-central (CVE-2026-125958) allows unsigned upgrade packages to run as root on RMM appliances — a mass-lateral-movement enabler for MSPs — and RubyGems' regexp flaw (CVSS 9.0, no CVE) could have yielded registry-level RCE. A third cluster is availability: ReDoS in react-router, minimatch and html-minifier, plus websocket-driver DoS. Prioritisation should follow exploit status first, then CVSS ≥ 9, then internet exposure; EPSS values were unavailable for all entries in this report.",
+      "fr": "La pression des vulnérabilités est extrême : 54 CVE en une seule journée, couvrant passerelles industrielles, appliances réseau, frameworks web, registres de paquets et bibliothèques de développement. Aucune CVE de ce rapport n'est inscrite au catalogue CISA KEV, mais plusieurs sont activement exploitées : Next.js React2Shell (CVE-2025-55182, CVSS 10.0) a compromis plus de 400 organisations et permis le vol de plus de 50 000 identifiants sur plus de 19 000 hôtes Next.js, les secrets dérobés restant valides après correctif ; WP Rocket (CVE-2026-125812) est exploité pour la prise de contrôle de sites WordPress et l'installation de web shells ; Hex.pm (CVE-2026-129514, CVSS 10.0) a exposé secrets de registre, données 2FA et paquets privés ; Cisco Expressway (CVE-2026-76466, CVSS 9.8) permet une exécution de commandes en root ; GeoServer (CVE-2026-120705, CVE-2026-129243) et Drupal (CVE-2026-136716, CVSS 9.8) sont également exploités. Un deuxième groupe concerne la chaîne d'approvisionnement : l'injection de commandes cross-spawn (CVE-2026-137199, CVE-2026-137197, CVE-2026-137198) affecte les runners CI/CD Windows, N-able N-central (CVE-2026-125958) permet l'exécution en root de paquets non signés sur les appliances RMM — un accélérateur de mouvement latéral massif pour les MSP — et la faille regexp RubyGems (CVSS 9.0, sans CVE) pouvait mener à une RCE au niveau du registre. Un troisième groupe relève de la disponibilité : ReDoS dans react-router, minimatch et html-minifier, plus le DoS de websocket-driver. La priorisation doit suivre le statut d'exploitation, puis un CVSS ≥ 9, puis l'exposition Internet ; les valeurs EPSS étaient indisponibles pour toutes les entrées de ce rapport."
+    },
+    "list": [
+      {
+        "cve_id": "CVE-2025-55182",
+        "cvss_score": 10.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Next.js Server Actions",
+        "affected_product_vendor": "Vercel",
+        "vulnerability_type": {
+          "en": [
+            "Unauthenticated Remote Code Execution",
+            "React2Shell"
+          ],
+          "fr": [
+            "Exécution de code à distance non authentifiée",
+            "React2Shell"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated RCE in Next.js Server Actions, exploited as React2Shell to compromise 400+ organisations and steal 50,000+ credentials across 19,000+ Next.js hosts. Stolen secrets remain valid after patching, enabling persistent cloud and AI billing abuse.",
+          "fr": "RCE non authentifiée dans les Server Actions de Next.js, exploitée sous le nom React2Shell pour compromettre plus de 400 organisations et dérober plus de 50 000 identifiants sur plus de 19 000 hôtes Next.js. Les secrets volés restent valides après correctif, permettant un abus persistant du cloud et de la facturation IA."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1552"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-129514",
+        "cvss_score": 10.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Hex.pm package registry (Elixir/Erlang)",
+        "affected_product_vendor": "HexPM",
+        "vulnerability_type": {
+          "en": [
+            "Unsafe Erlang term deserialization",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Désérialisation non sûre de termes Erlang",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unsafe processing of Erlang-formatted data allows command execution on registry servers, exposing emails, password hashes, API keys, 2FA secrets, session data and audit logs, with possible access to private packages. The flaw dates back to 2016 and is actively exploited.",
+          "fr": "Le traitement non sécurisé de données au format Erlang permet l'exécution de commandes sur les serveurs du registre, exposant e-mails, hachages de mots de passe, clés API, secrets 2FA, données de session et journaux d'audit, avec un accès possible aux paquets privés. La faille remonte à 2016 et est activement exploitée."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1552"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-136716",
+        "cvss_score": 9.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Drupal core",
+        "affected_product_vendor": "Drupal Association",
+        "vulnerability_type": {
+          "en": [
+            "Improper Check of Unusual or Exceptional Conditions",
+            "Site Takeover"
+          ],
+          "fr": [
+            "Vérification incorrecte de conditions inhabituelles ou exceptionnelles",
+            "Prise de contrôle du site"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "An unauthenticated attacker can achieve full site takeover of Drupal installations. Actively exploited; patching must be paired with securing or removing install.php and hunting for indicators of compromise.",
+          "fr": "Un attaquant non authentifié peut prendre le contrôle complet d'installations Drupal. Exploitée activement ; le correctif doit être accompagné de la sécurisation ou de la suppression d'install.php et d'une chasse aux indicateurs de compromission."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1505.003"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-76466",
+        "cvss_score": 9.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Cisco Expressway (Core and Edge)",
+        "affected_product_vendor": "Cisco",
+        "vulnerability_type": {
+          "en": [
+            "OS Command Injection",
+            "Root Privilege Execution"
+          ],
+          "fr": [
+            "Injection de commandes OS",
+            "Exécution avec privilèges root"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "OS command execution with root privileges allows complete takeover of the Expressway appliance. Actively exploited; restrict administrative interface exposure and apply Cisco security updates.",
+          "fr": "L'exécution de commandes OS avec privilèges root permet une prise de contrôle complète de l'appliance Expressway. Exploitée activement ; restreindre l'exposition des interfaces d'administration et appliquer les mises à jour Cisco."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-123903",
+        "cvss_score": 9.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "VMware vCenter Server",
+        "affected_product_vendor": "Broadcom / VMware",
+        "vulnerability_type": {
+          "en": [
+            "Authentication Bypass"
+          ],
+          "fr": [
+            "Contournement d'authentification"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated access to vCenter Server enables potential takeover of the virtualisation infrastructure. Restrict management interface access and apply Broadcom/VMware updates.",
+          "fr": "Un accès non authentifié à vCenter Server permet une prise de contrôle potentielle de l'infrastructure de virtualisation. Restreindre l'accès aux interfaces de gestion et appliquer les mises à jour Broadcom/VMware."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-137199",
+        "cvss_score": 9.2,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "cross-spawn (Node.js) < 6.0.7 and < 7.1.0",
+        "affected_product_vendor": "cross-spawn maintainers",
+        "vulnerability_type": {
+          "en": [
+            "OS Command Injection (CWE-78)"
+          ],
+          "fr": [
+            "Injection de commandes OS (CWE-78)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "OS command injection on Windows when spawning batch files allows arbitrary code execution with the privileges of the Node.js process. High risk in Windows CI/CD chains and build tools passing user-controlled parameters.",
+          "fr": "L'injection de commandes OS sous Windows lors du spawn de fichiers batch permet une exécution de code arbitraire avec les privilèges du processus Node.js. Risque élevé dans les chaînes CI/CD Windows et les outils de build transmettant des paramètres contrôlés par l'utilisateur."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059",
+          "T1195.001"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-140016",
+        "cvss_score": 9.1,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "websocket-driver Ruby gem < 0.9.0",
+        "affected_product_vendor": "Faye",
+        "vulnerability_type": {
+          "en": [
+            "Denial of Service (CWE-248)",
+            "Message Corruption (CWE-456)"
+          ],
+          "fr": [
+            "Déni de service (CWE-248)",
+            "Corruption de message (CWE-456)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "WebSocket service unavailability and application message corruption, with risk of business inconsistency. Update to 0.9.0 and keep draft protocols disabled.",
+          "fr": "Indisponibilité du service WebSocket et corruption de messages applicatifs, avec risque d'incohérence métier. Mettre à jour vers 0.9.0 et laisser les protocoles draft désactivés."
+        },
+        "mitre_attack_ttps_id": [
+          "T1499"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-140004",
+        "cvss_score": 9.1,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "websocket-driver Node.js module < 0.8.0",
+        "affected_product_vendor": "Faye",
+        "vulnerability_type": {
+          "en": [
+            "Denial of Service (CWE-248)",
+            "Message Corruption (CWE-456)"
+          ],
+          "fr": [
+            "Déni de service (CWE-248)",
+            "Corruption de message (CWE-456)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "WebSocket service unavailability and message corruption in Node.js applications. Update to 0.8.0 and disable draft protocols.",
+          "fr": "Indisponibilité du service WebSocket et corruption de messages dans les applications Node.js. Mettre à jour vers 0.8.0 et désactiver les protocoles draft."
+        },
+        "mitre_attack_ttps_id": [
+          "T1499"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-124286",
+        "cvss_score": 9.1,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Erlang/OTP TLS client",
+        "affected_product_vendor": "Ericsson",
+        "vulnerability_type": {
+          "en": [
+            "TLS Client Authentication Bypass",
+            "Adversary-in-the-Middle"
+          ],
+          "fr": [
+            "Contournement d'authentification TLS côté client",
+            "Attaque de l'intermédiaire"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "A man-in-the-middle can impersonate a legitimate server and read or modify all encrypted traffic. Apply corrected versions or restrict clients to TLS 1.3.",
+          "fr": "Un attaquant en position d'intermédiaire peut usurper un serveur légitime et lire ou modifier tout le trafic chiffré. Appliquer les versions corrigées ou restreindre les clients à TLS 1.3."
+        },
+        "mitre_attack_ttps_id": [
+          "T1557"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-129243",
+        "cvss_score": 8.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "GeoServer",
+        "affected_product_vendor": "OSGeo",
+        "vulnerability_type": {
+          "en": [
+            "Security Restriction Bypass",
+            "Escalation to RCE"
+          ],
+          "fr": [
+            "Contournement des restrictions de sécurité",
+            "Escalade vers RCE"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Security control bypass enabling escalation to remote code execution. Actively exploited; restrict network exposure and strengthen access controls.",
+          "fr": "Contournement des contrôles de sécurité permettant une escalade vers l'exécution de code à distance. Exploitée activement ; restreindre l'exposition réseau et renforcer les contrôles d'accès."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-140010",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "html-minifier-next < 9.1.2 and html-minifier 3.1.1–5.0.1",
+        "affected_product_vendor": "j9t / html-minifier maintainers",
+        "vulnerability_type": {
+          "en": [
+            "Inefficient Regular Expression Complexity (CWE-1333)",
+            "ReDoS"
+          ],
+          "fr": [
+            "Complexité d'expression régulière inefficace (CWE-1333)",
+            "ReDoS"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "ReDoS causes CPU exhaustion in build pipelines and HTML rendering services. Update to 9.1.2 or 5.0.1, limit input size and disable collapseWhitespace on untrusted content.",
+          "fr": "Le ReDoS provoque un épuisement CPU dans les pipelines de build et les services de rendu HTML. Mettre à jour vers 9.1.2 ou 5.0.1, limiter la taille des entrées et désactiver collapseWhitespace sur du contenu non maîtrisé."
+        },
+        "mitre_attack_ttps_id": [
+          "T1499"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-140008",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "minimatch 11.0.0–11.0.6",
+        "affected_product_vendor": "isaacs / minimatch maintainers",
+        "vulnerability_type": {
+          "en": [
+            "Inefficient Algorithmic Complexity (CWE-407)",
+            "Denial of Service"
+          ],
+          "fr": [
+            "Complexité algorithmique inefficace (CWE-407)",
+            "Déni de service"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Event-loop blocking and CPU exhaustion in Node.js services. Update to 11.0.7, limit accepted pattern size and cache compiled patterns.",
+          "fr": "Blocage de la boucle d'événements et épuisement CPU des services Node.js. Mettre à jour vers 11.0.7, limiter la taille des motifs acceptés et mettre en cache les motifs compilés."
+        },
+        "mitre_attack_ttps_id": [
+          "T1499"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-139998",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "react-router (npm) 6.0.0–<7.18.3 and <8.3.1",
+        "affected_product_vendor": "Remix Software",
+        "vulnerability_type": {
+          "en": [
+            "ReDoS (CWE-1333)",
+            "Uncontrolled Resource Consumption (CWE-400)"
+          ],
+          "fr": [
+            "ReDoS (CWE-1333)",
+            "Consommation de ressources non contrôlée (CWE-400)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "CPU exhaustion degrades availability of server-side React applications or blocks client browsers. Update to 7.18.3 or 8.3.1, cap URI length at the reverse proxy and apply rate limiting.",
+          "fr": "L'épuisement CPU dégrade la disponibilité des applications React côté serveur ou bloque les navigateurs côté client. Mettre à jour vers 7.18.3 ou 8.3.1, limiter la longueur des URI au reverse proxy et appliquer un rate limiting."
+        },
+        "mitre_attack_ttps_id": [
+          "T1499"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-93329",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Gemini Enterprise Agent Platform — Agent Studio App Builder on Cloud Run (< 2026-09-02)",
+        "affected_product_vendor": "Google Cloud",
+        "vulnerability_type": {
+          "en": [
+            "Confused Deputy (CWE-441)",
+            "Server-Side Request Forgery (CWE-918)"
+          ],
+          "fr": [
+            "Confused Deputy (CWE-441)",
+            "Falsification de requête côté serveur (CWE-918)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Exposure of data stored in Cloud Storage and potential access to internal services or cloud metadata. Update to 2026-09-02 or later, restrict IAM rights on storage objects and limit outbound network access.",
+          "fr": "Exposition de données stockées dans Cloud Storage et accès potentiel à des services internes ou aux métadonnées cloud. Mettre à jour vers 2026-09-02 ou ultérieur, restreindre les droits IAM sur les objets de stockage et limiter les accès réseau sortants."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1530"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-139990",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "GLPI 11.0.0–11.0.8",
+        "affected_product_vendor": "GLPI Project",
+        "vulnerability_type": {
+          "en": [
+            "Unauthenticated SQL Injection (CWE-89)"
+          ],
+          "fr": [
+            "Injection SQL non authentifiée (CWE-89)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Extraction of GLPI database contents, with potential compromise of accounts and asset/ticket management data. Update to 11.0.9, restrict access to the planning feature and apply WAF rules.",
+          "fr": "Extraction du contenu de la base GLPI, avec compromission potentielle des comptes et des données de gestion des actifs et des tickets. Mettre à jour vers 11.0.9, restreindre l'accès à la fonctionnalité de planning et appliquer des règles WAF."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-137186",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "pluggedin-app",
+        "affected_product_vendor": "pluggedin maintainers",
+        "vulnerability_type": {
+          "en": [
+            "OS Command Injection (CWE-78) via MCP server arguments"
+          ],
+          "fr": [
+            "Injection de commandes OS (CWE-78) via les arguments du serveur MCP"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Arbitrary command execution on the application host, exposing secrets and other tenants' data. Update to 4.0.0 or later, sanitise command inputs and restrict adding untrusted MCP servers.",
+          "fr": "Exécution arbitraire de commandes sur l'hôte applicatif, exposant des secrets et les données d'autres locataires. Mettre à jour vers 4.0.0 ou ultérieur, assainir les entrées de commandes et restreindre l'ajout de serveurs MCP non fiables."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-125088",
+        "cvss_score": 8.6,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Kong Gateway Enterprise and Kong AI Gateway — Admin API",
+        "affected_product_vendor": "Kong",
+        "vulnerability_type": {
+          "en": [
+            "Incorrect Authorization (CWE-863)",
+            "RBAC Scope Bypass"
+          ],
+          "fr": [
+            "Autorisation incorrecte (CWE-863)",
+            "Contournement de périmètre RBAC"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Horizontal then vertical privilege escalation gives access to all workspaces' configuration (routes, plugins, secrets, upstreams), enabling traffic diversion or disabling gateway security controls. Restrict the Admin API to the management network and revoke admin sessions after patching.",
+          "fr": "Une élévation horizontale puis verticale des privilèges donne accès à la configuration de tous les workspaces (routes, plugins, secrets, upstreams), permettant de détourner le trafic ou de désactiver les contrôles de sécurité du gateway. Restreindre l'Admin API au réseau d'administration et révoquer les sessions administratives après correctif."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-125019",
+        "cvss_score": 8.6,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Kong Gateway Enterprise and Kong AI Gateway — Admin API",
+        "affected_product_vendor": "Kong",
+        "vulnerability_type": {
+          "en": [
+            "Improper Privilege Management (CWE-269)",
+            "Privilege Escalation"
+          ],
+          "fr": [
+            "Gestion incorrecte des privilèges (CWE-269)",
+            "Élévation de privilèges"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Full administrative takeover of the gateway: route modification, plugin injection, secret exfiltration, disabling of security policies and pivoting to internal services. Restrict write rights on /admins, rotate administrator credentials and isolate the Admin API.",
+          "fr": "Prise de contrôle administrative complète du gateway : modification des routes, injection de plugins, exfiltration de secrets, désactivation de politiques de sécurité et pivot vers les services internes. Restreindre les droits d'écriture sur /admins, faire tourner les identifiants administrateurs et isoler l'Admin API."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-140033",
+        "cvss_score": 8.6,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "BitBox02 firmware < 9.26.2 and bootloader < 1.2.0",
+        "affected_product_vendor": "BitBox (Shift Cryptosecurity)",
+        "vulnerability_type": {
+          "en": [
+            "Out-of-Bounds Write (CWE-787)"
+          ],
+          "fr": [
+            "Écriture hors limites (CWE-787)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Device state corruption with risk of code execution or bypass of hardware-wallet security controls; exploitation requires a malicious host connected to the device. Update firmware to 9.26.2 and bootloader to 1.2.0.",
+          "fr": "Corruption de l'état de l'appareil avec risque d'exécution de code ou de contournement des contrôles de sécurité du portefeuille matériel ; l'exploitation nécessite un hôte malveillant connecté à l'appareil. Mettre à jour le firmware vers 9.26.2 et le bootloader vers 1.2.0."
+        },
+        "mitre_attack_ttps_id": [
+          "T1542"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-120705",
+        "cvss_score": 8.6,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "GeoServer",
+        "affected_product_vendor": "OSGeo",
+        "vulnerability_type": {
+          "en": [
+            "Arbitrary File Read"
+          ],
+          "fr": [
+            "Lecture arbitraire de fichiers"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated access to sensitive files with escalation risk toward RCE. Actively exploited; apply GeoServer patches, restrict network exposure and monitor anomalous file access.",
+          "fr": "Accès non authentifié à des fichiers sensibles avec risque d'escalade vers une RCE. Exploitée activement ; appliquer les correctifs GeoServer, restreindre l'exposition réseau et surveiller les accès anormaux aux fichiers."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1530"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-139989",
+        "cvss_score": 8.5,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "languagemodels 1.0.0",
+        "affected_product_vendor": "languagemodels maintainers",
+        "vulnerability_type": {
+          "en": [
+            "Jinja2 Template Injection (CWE-1336)",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Injection de template Jinja2 (CWE-1336)",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Remote code execution with the privileges of the process, compromising the host and accessible secrets. Update to 1.0.1 or later, validate templates and remove unsandboxed Jinja2 environments.",
+          "fr": "Exécution de code à distance avec les privilèges du processus, compromettant l'hôte et les secrets accessibles. Mettre à jour vers 1.0.1 ou ultérieur, valider les templates et supprimer les environnements Jinja2 non sandboxés."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-125089",
+        "cvss_score": 8.3,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Kong Gateway Enterprise / Kong AI Gateway — graphql-proxy-cache-advanced plugin",
+        "affected_product_vendor": "Kong",
+        "vulnerability_type": {
+          "en": [
+            "Sensitive Information in Cache (CWE-524)",
+            "Improper Request Handling"
+          ],
+          "fr": [
+            "Informations sensibles en cache (CWE-524)",
+            "Gestion incorrecte des requêtes"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Silent loss of business writes, inconsistency between application state and database, and potential cross-client information leakage via a response generated for another request. Update the plugin, purge the GraphQL cache and exclude mutations from caching policies.",
+          "fr": "Perte silencieuse d'écritures métier, incohérence entre l'état applicatif et la base de données, et fuite potentielle d'informations entre clients via une réponse générée pour une autre requête. Mettre à jour le plugin, purger le cache GraphQL et exclure les mutations des politiques de cache."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-137198",
+        "cvss_score": 8.3,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "cross-spawn 6.0.6–<6.0.7 and 7.0.4–<7.1.0",
+        "affected_product_vendor": "cross-spawn maintainers",
+        "vulnerability_type": {
+          "en": [
+            "Argument Injection (CWE-88)"
+          ],
+          "fr": [
+            "Injection d'arguments (CWE-88)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Backslashes before a quote on Windows allow argument injection, bypassing security options or altering output files in Windows build chains. Update to 6.0.7 or 7.1.0 and strictly validate spawn arguments.",
+          "fr": "Des barres obliques inverses avant un guillemet sous Windows permettent une injection d'arguments, contournant des options de sécurité ou altérant des fichiers de sortie dans les chaînes de build Windows. Mettre à jour vers 6.0.7 ou 7.1.0 et valider strictement les arguments passés aux commandes spawn."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-66024",
+        "cvss_score": 8.3,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Chatwoot < 4.17.0",
+        "affected_product_vendor": "Chatwoot",
+        "vulnerability_type": {
+          "en": [
+            "Server-Side Request Forgery (CWE-918)"
+          ],
+          "fr": [
+            "Falsification de requête côté serveur (CWE-918)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Access to internal services and cloud metadata, theft of Twilio credentials and potential data exfiltration. Update to 4.17.0, validate Twilio request signatures and restrict outbound network access.",
+          "fr": "Accès à des services internes et aux métadonnées cloud, vol des identifiants Twilio et exfiltration potentielle de données. Mettre à jour vers 4.17.0, valider les signatures de requêtes Twilio et restreindre les accès réseau sortants."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1552"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-137197",
+        "cvss_score": 8.1,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "cross-spawn < 6.0.8 and < 7.1.1",
+        "affected_product_vendor": "cross-spawn maintainers",
+        "vulnerability_type": {
+          "en": [
+            "OS Command Injection (CWE-78)"
+          ],
+          "fr": [
+            "Injection de commandes OS (CWE-78)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Arbitrary command execution on Windows hosts with the privileges of the Node.js process, potentially compromising the application server. Update to 6.0.8 or 7.1.1 and avoid passing untrusted input as arguments.",
+          "fr": "Exécution arbitraire de commandes sur les hôtes Windows avec les privilèges du processus Node.js, compromettant potentiellement le serveur applicatif. Mettre à jour vers 6.0.8 ou 7.1.1 et éviter de transmettre des entrées non fiables comme arguments."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-125958",
+        "cvss_score": 7.5,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "N-able N-central RMM (2026.3.1.10 and earlier unpatched)",
+        "affected_product_vendor": "N-able",
+        "vulnerability_type": {
+          "en": [
+            "Download of Code Without Integrity Check (CWE-494)",
+            "Root Code Execution"
+          ],
+          "fr": [
+            "Téléchargement de code sans vérification d'intégrité (CWE-494)",
+            "Exécution de code en root"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 with CVE-2026-125958 to obtain root code execution on the N-central appliance. Compromise of an RMM platform grants privileged access to all managed MSP customer endpoints, enabling mass lateral movement, ransomware deployment or exfiltration.",
+          "fr": "Un attaquant non authentifié peut chaîner CVE-2026-86206 et CVE-2026-86207 avec CVE-2026-125958 pour obtenir une exécution de code en root sur l'appliance N-central. La compromission d'une plateforme RMM donne un accès privilégié à tous les endpoints managés des clients MSP, permettant un mouvement latéral massif, un déploiement de rançongiciel ou une exfiltration."
+        },
+        "mitre_attack_ttps_id": [
+          "T1195.001",
+          "T1078",
+          "T1021"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-125812",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "WordPress plugin WP Rocket < 3.24.2",
+        "affected_product_vendor": "WP Media",
+        "vulnerability_type": {
+          "en": [
+            "Unauthenticated Remote Code Execution",
+            "Arbitrary PHP Execution"
+          ],
+          "fr": [
+            "Exécution de code à distance non authentifiée",
+            "Exécution PHP arbitraire"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Full WordPress site compromise: server-side code execution, web shell installation, persistence, credential and customer data theft, SEO spam injection and use of the site as an attack relay. Actively exploited; update to 3.24.2 immediately, hunt for web shells and reset WordPress credentials and salts.",
+          "fr": "Compromission complète du site WordPress : exécution de code serveur, installation de web shells, persistance, vol d'identifiants et de données clients, injection de spam SEO et utilisation du site comme relais d'attaques. Exploitée activement ; mettre à jour vers 3.24.2 immédiatement, rechercher les web shells et réinitialiser les identifiants et salts WordPress."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1505.003"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-114938",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "HPE Networking AirWave < 8.3.0.8, ALE < 5.2.1, Central On-Premises < 2.5.8.13, ClearPass Policy Manager < 6.14.1-HF3, EdgeConnect SD-WAN Orchestrator < 9.7.2.41110, NetEdit < 2.19.1, New Central On-Premises (no fix)",
+        "affected_product_vendor": "HPE / Aruba Networking",
+        "vulnerability_type": {
+          "en": [
+            "Remote Code Execution",
+            "Remote Denial of Service"
+          ],
+          "fr": [
+            "Exécution de code à distance",
+            "Déni de service à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Compromise of critical network equipment with arbitrary code execution and DoS affecting network authentication, Wi-Fi monitoring and SD-WAN orchestration, with potential pivot to management systems. Apply HPESBNW05193 and restrict administrative interface exposure; CNXOP has no fix.",
+          "fr": "Compromission d'équipements réseau critiques avec exécution de code arbitraire et DoS affectant l'authentification réseau, la supervision Wi-Fi et l'orchestration SD-WAN, avec pivot potentiel vers les systèmes d'administration. Appliquer HPESBNW05193 et restreindre l'exposition des interfaces d'administration ; CNXOP n'a pas de correctif."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1498"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-113425",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Multiple Cisco products (AI PODs for Collaboration, Crosswork Hierarchical Controller, CX GC AIOps, Duo Access Gateway, Expressway Series, Finesse, Intersight, IQ, Smart Software Manager On-Prem, Secure Endpoint Private Cloud Appliance, Smart PHY, URWB, Unified Industrial Wireless, Unified Intelligence Center, CX SmartLog, Vulnerability Management, Webex Assistant for Meetings)",
+        "affected_product_vendor": "Cisco",
+        "vulnerability_type": {
+          "en": [
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Remote code execution leading to full appliance compromise, leakage of processed data and pivoting into internal networks. Apply Cisco fixed releases (e.g. Intersight 1.30.7/1.31.f, Expressway X15.6, Finesse 15.0(1)SU3, Duo Access Gateway 3.3.0) and restrict administrative exposure where no fix exists.",
+          "fr": "Exécution de code à distance conduisant à la compromission complète de l'appliance, à la fuite des données traitées et à un pivot vers les réseaux internes. Appliquer les versions corrigées Cisco (par exemple Intersight 1.30.7/1.31.f, Expressway X15.6, Finesse 15.0(1)SU3, Duo Access Gateway 3.3.0) et restreindre l'exposition des interfaces d'administration en l'absence de correctif."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-133636",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Apache Struts 6.x < 6.13.0 and 7.x < 7.5.0",
+        "affected_product_vendor": "Apache Software Foundation",
+        "vulnerability_type": {
+          "en": [
+            "Remote Code Execution",
+            "Cross-Site Scripting",
+            "CSRF",
+            "Denial of Service"
+          ],
+          "fr": [
+            "Exécution de code à distance",
+            "Cross-Site Scripting",
+            "CSRF",
+            "Déni de service"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Depending on the flaw exploited: remote code execution, data theft, security control bypass or application unavailability. Update to Struts 6.13.0 or 7.5.0, strengthen WAF rules and monitor exposed applications.",
+          "fr": "Selon la vulnérabilité exploitée : exécution de code arbitraire à distance, vol de données, contournement de contrôles de sécurité ou indisponibilité de l'application. Mettre à jour vers Struts 6.13.0 ou 7.5.0, renforcer les règles WAF et surveiller les applications exposées."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-75938",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "OpenShift cluster-api-provider-ibmcloud (PowerVS provisioning)",
+        "affected_product_vendor": "Red Hat / IBM",
+        "vulnerability_type": {
+          "en": [
+            "Exposure of Sensitive Information",
+            "Embedded IAM Bearer Token"
+          ],
+          "fr": [
+            "Exposition d'informations sensibles",
+            "Jeton bearer IAM intégré"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Theft of a high-privilege IAM token embedded in instance user-data can lead to management-plane compromise, creation or deletion of cloud resources and persistence via API keys. Rotate exposed IAM tokens, restrict user-data reads and remove secrets from instance initialisation data.",
+          "fr": "Le vol d'un jeton IAM à privilèges élevés intégré aux user-data d'instance peut conduire à la compromission du management-plane, à la création ou suppression de ressources cloud et à la persistance via des clés API. Faire tourner les jetons IAM exposés, restreindre la lecture des user-data et supprimer tout secret des données d'initialisation des instances."
+        },
+        "mitre_attack_ttps_id": [
+          "T1552",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-137189",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Jupyter MCP Server",
+        "affected_product_vendor": "Jupyter",
+        "vulnerability_type": {
+          "en": [
+            "Authentication Bypass via Host Header Spoofing",
+            "Bypass of CVE-2026-77359 fix"
+          ],
+          "fr": [
+            "Contournement d'authentification via usurpation d'en-tête Host",
+            "Contournement du correctif CVE-2026-77359"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Access control bypass enabling unauthorised access to the MCP server and potential execution of exposed tools or actions. Apply the CVE-2026-137189 fix, strictly validate the Host header and restrict network exposure of the MCP server.",
+          "fr": "Contournement des contrôles d'accès permettant un accès non autorisé au serveur MCP et l'exécution potentielle d'outils ou d'actions exposés. Appliquer le correctif CVE-2026-137189, valider strictement l'en-tête Host et restreindre l'exposition réseau du serveur MCP."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-132165",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Drupal core installer (install.php)",
+        "affected_product_vendor": "Drupal Association",
+        "vulnerability_type": {
+          "en": [
+            "Vulnerable Installation State",
+            "Site Takeover (Fail2Install)"
+          ],
+          "fr": [
+            "État d'installation vulnérable",
+            "Prise de contrôle du site (Fail2Install)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Site takeover if the installer (install.php) remains accessible after installation. Secure or delete install.php, apply patches and restrict access to the installer.",
+          "fr": "Prise de contrôle du site si l'installateur (install.php) reste accessible après installation. Sécuriser ou supprimer install.php, appliquer les correctifs et restreindre l'accès à l'installateur."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-137930",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Strands Agents Tools — http_request tool",
+        "affected_product_vendor": "AWS",
+        "vulnerability_type": {
+          "en": [
+            "Improper Removal of Sensitive Information Before Redirect",
+            "API Key Disclosure"
+          ],
+          "fr": [
+            "Suppression incorrecte d'informations sensibles lors d'une redirection",
+            "Divulgation de clé API"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Disclosure of the API key bound to an authorised host on cross-host redirect. Migrate to the Strands Agents SDK http_request tool, update to 0.8.8, rotate API keys and use Authorization header authentication which is stripped on cross-host redirects.",
+          "fr": "Divulgation de la clé API liée à un hôte autorisé lors d'une redirection cross-host. Migrer vers l'outil http_request du SDK Strands Agents, mettre à jour vers 0.8.8, faire tourner les clés API et utiliser une authentification par en-tête Authorization (supprimé lors des redirections cross-host)."
+        },
+        "mitre_attack_ttps_id": [
+          "T1552"
+        ]
+      }
+    ]
+  },
+  "data_breaches": [
+    {
+      "victim": "eCitizen (Kenya State Department for Immigration and Citizen Services)",
+      "sector": "Government_and_Defense",
+      "country": "Kenya",
+      "records_count": 32128394,
+      "data_types": {
+        "en": [
+          "Fingerprints",
+          "Scanned passports",
+          "National ID numbers",
+          "Dates of birth",
+          "Kenya Revenue Authority tax PINs",
+          "Digital health identifiers",
+          "Civil servant professional badges",
+          "KYC documents",
+          "Source code"
+        ],
+        "fr": [
+          "Empreintes digitales",
+          "Passeports scannés",
+          "Numéros d'identité nationale",
+          "Dates de naissance",
+          "PIN fiscaux de la Kenya Revenue Authority",
+          "Identifiants de santé numériques",
+          "Badges professionnels de fonctionnaires",
+          "Documents KYC",
+          "Code source"
+        ]
+      },
+      "threat_actor": "ByteToBreach",
+      "financial_impact_usd": null,
+      "source_url": "https://www.healthcareinfosecurity.com/ghana-caps-payments-after-agent-swarm-cyberattacks-a-33548"
+    },
+    {
+      "victim": "CHU de Bordeaux (Centre hospitalier universitaire de Bordeaux)",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "France",
+      "records_count": 4000000,
+      "data_types": {
+        "en": [
+          "Patient records",
+          "Prescriptions (71M claimed)",
+          "Medical images (23M claimed)",
+          "DXCare documents (4.7M claimed)",
+          "Identity and contact data",
+          "Health and administrative data"
+        ],
+        "fr": [
+          "Fiches patients",
+          "Prescriptions (71 M revendiquées)",
+          "Images médicales (23 M revendiquées)",
+          "Documents DXCare (4,7 M revendiqués)",
+          "Données d'identité et de contact",
+          "Données de santé et administratives"
+        ]
+      },
+      "threat_actor": "ScarlettGroup",
+      "financial_impact_usd": null,
+      "source_url": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/"
+    },
+    {
+      "victim": "New Balance Japan (via KARTE platform)",
+      "sector": "Retail_and_Consumer",
+      "country": "Japan",
+      "records_count": 3740000,
+      "data_types": {
+        "en": [
+          "Customer records",
+          "Contact details",
+          "Purchase-related data"
+        ],
+        "fr": [
+          "Enregistrements clients",
+          "Coordonnées",
+          "Données liées aux achats"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/"
+    },
+    {
+      "victim": "Pacific Blue Cross",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "Canada",
+      "records_count": 1700000,
+      "data_types": {
+        "en": [
+          "Personal data",
+          "Health data",
+          "Plan administrative information",
+          "Claims data",
+          "Member access data"
+        ],
+        "fr": [
+          "Données personnelles",
+          "Données de santé",
+          "Informations administratives de plan",
+          "Données de réclamation",
+          "Données d'accès membre"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.healthcareinfosecurity.com/pacific-blue-cross-responding-to-cyberattack-a-33551"
+    },
+    {
+      "victim": "McDonald's",
+      "sector": "Hospitality_and_Entertainment",
+      "country": "United States",
+      "records_count": 781014,
+      "data_types": {
+        "en": [
+          "Customer identities",
+          "Contact details",
+          "Payment metadata (39,292 records)",
+          "Email addresses (938,667 unique, ~370,000 employee-linked)",
+          "Phone numbers (446,284)",
+          "AWS S3 data",
+          "GitHub repository data",
+          "Confluence and Jira content"
+        ],
+        "fr": [
+          "Identités clients",
+          "Coordonnées",
+          "Métadonnées de paiement (39 292 enregistrements)",
+          "Adresses e-mail (938 667 uniques, dont ~370 000 liées à des employés)",
+          "Numéros de téléphone (446 284)",
+          "Données AWS S3",
+          "Données de dépôts GitHub",
+          "Contenus Confluence et Jira"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.teiss.co.uk/news/hackers-claim-mcdonalds-breach-threaten-to-leak-hundreds-of-gigabytes-of-data-18549"
+    },
+    {
+      "victim": "Three payment processors (Spanish platform, UK gateway, Russia-oriented aggregator) and affiliated merchants",
+      "sector": "Finance",
+      "country": "Spain / United Kingdom",
+      "records_count": 737793,
+      "data_types": {
+        "en": [
+          "Card numbers (PAN)",
+          "Expiration dates",
+          "CVV cryptograms (184,965)",
+          "Cardholder names and contact details",
+          "Customer email addresses",
+          "Sales exports",
+          "AI agent activity logs"
+        ],
+        "fr": [
+          "Numéros de cartes (PAN)",
+          "Dates d'expiration",
+          "Cryptogrammes CVV (184 965)",
+          "Noms et coordonnées de titulaires",
+          "Adresses e-mail clients",
+          "Exports de ventes",
+          "Journaux d'activité d'agents IA"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://securityaffairs.com/204347/uncategorized/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html"
+    },
+    {
+      "victim": "Buda (crypto exchange)",
+      "sector": "Finance",
+      "country": "Chile",
+      "records_count": 190000,
+      "data_types": {
+        "en": [
+          "Customer account data",
+          "Identity and contact details"
+        ],
+        "fr": [
+          "Données de comptes clients",
+          "Données d'identité et de contact"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://databreaches.net/2026/11/30/buda-crypto-exchange-says-hacker-accessed-190k-customers-data-by-guessing-a-password/"
+    },
+    {
+      "victim": "Boston Scientific",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "United States",
+      "records_count": 177789,
+      "data_types": {
+        "en": [
+          "Names",
+          "Contact details",
+          "Dates of birth",
+          "Medical device information (serial numbers)",
+          "Treatment-related data",
+          "Government identification numbers (limited)",
+          "Financial account information (limited)"
+        ],
+        "fr": [
+          "Noms",
+          "Coordonnées",
+          "Dates de naissance",
+          "Informations sur les dispositifs médicaux (numéros de série)",
+          "Données liées au traitement médical",
+          "Numéros d'identification gouvernementaux (limités)",
+          "Informations de compte financier (limitées)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
+    },
+    {
+      "victim": "easyDNS",
+      "sector": "Technology_and_Telecom",
+      "country": "Canada",
+      "records_count": 100000,
+      "data_types": {
+        "en": [
+          "AWS access keys and secret keys (easyRoute53 integration)",
+          "Unsalted SHA-256 password hashes (easyMail)",
+          "Full names",
+          "Email addresses",
+          "Postal addresses",
+          "Phone and fax numbers",
+          "Billing data (last four card digits, expiry dates, billing names)"
+        ],
+        "fr": [
+          "Clés d'accès et clés secrètes AWS (intégration easyRoute53)",
+          "Hachages de mots de passe SHA-256 non salés (easyMail)",
+          "Noms complets",
+          "Adresses e-mail",
+          "Adresses postales",
+          "Numéros de téléphone et de fax",
+          "Données de facturation (quatre derniers chiffres de carte, dates d'expiration, noms de facturation)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+    },
+    {
+      "victim": "Korea Exchange (KRX) KIND disclosure system and Korea Financial Investment Association (KOFIA)",
+      "sector": "Finance",
+      "country": "South Korea",
+      "records_count": 154,
+      "data_types": {
+        "en": [
+          "Names",
+          "Business phone numbers",
+          "Email addresses",
+          "Agenda documents",
+          "Business system registration data"
+        ],
+        "fr": [
+          "Noms",
+          "Numéros de téléphone professionnels",
+          "Adresses e-mail",
+          "Documents d'ordre du jour",
+          "Données d'inscription aux systèmes métier"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://news.sbs.co.kr/english/article.do?news_id=N1008870345"
+    },
+    {
+      "victim": "Rajya Sabha (Parliament of India), Assam Rifles, GAIL Gas",
+      "sector": "Government_and_Defense",
+      "country": "India",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Attendance records (3,432 files)",
+          "Parliamentary agenda documents (1,037)",
+          "MP names, parties, seats, sessions, timestamps",
+          "Tablet identifiers and QR codes",
+          "MP health records",
+          "Assam Rifles personnel banking data (accounts, IFSC, pensions, service and family records)",
+          "GAIL employee directory",
+          "6,000+ supplier records with PAN and GST"
+        ],
+        "fr": [
+          "Dossiers d'assiduité (3 432 fichiers)",
+          "Documents d'ordre du jour parlementaires (1 037)",
+          "Noms, partis, sièges, sessions et horodatages des députés",
+          "Identifiants de tablettes et codes QR",
+          "Fichiers de santé de députés",
+          "Données bancaires du personnel d'Assam Rifles (comptes, IFSC, pensions, dossiers de service et familiaux)",
+          "Annuaire des employés GAIL",
+          "Plus de 6 000 enregistrements fournisseurs avec PAN et GST"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.timesnownews.com/technology-science/rajya-sabha-data-breach-hackers-allegedly-leak-mps-personal-details-and-health-records-article-156586492"
+    },
+    {
+      "victim": "Turnitin",
+      "sector": "Education_and_Research",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Account identifiers",
+          "Names",
+          "Email addresses",
+          "Profile information linked to academic submissions"
+        ],
+        "fr": [
+          "Identifiants de comptes",
+          "Noms",
+          "Adresses e-mail",
+          "Informations de profil liées aux soumissions académiques"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+    },
+    {
+      "victim": "Jagex (RuneScape / Old School RuneScape)",
+      "sector": "Hospitality_and_Entertainment",
+      "country": "United Kingdom",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Login identifiers",
+          "Email addresses",
+          "Hashed passwords",
+          "Authentication tokens",
+          "Player profile information"
+        ],
+        "fr": [
+          "Identifiants de connexion",
+          "Adresses e-mail",
+          "Mots de passe hachés",
+          "Jetons d'authentification",
+          "Informations de profil joueur"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+    },
+    {
+      "victim": "College Board (CSS Profile)",
+      "sector": "Education_and_Research",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Basic user identity information",
+          "Contact details",
+          "Account access and password reset capability"
+        ],
+        "fr": [
+          "Informations de base sur l'identité des utilisateurs",
+          "Coordonnées",
+          "Accès aux comptes et capacité de réinitialisation de mot de passe"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+    },
+    {
+      "victim": "dm-drogerie markt (via Bazaarvoice)",
+      "sector": "Retail_and_Consumer",
+      "country": "Germany",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Customer personal data",
+          "Identifiers",
+          "Contact details",
+          "Review content"
+        ],
+        "fr": [
+          "Données personnelles de clients",
+          "Identifiants",
+          "Coordonnées",
+          "Contenus d'avis"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+    },
+    {
+      "victim": "Hirschler Fleischer (law firm)",
+      "sector": "Business_Services",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Internal documents",
+          "Client case files",
+          "Personal data",
+          "Confidential business information"
+        ],
+        "fr": [
+          "Documents internes",
+          "Dossiers clients",
+          "Données personnelles",
+          "Informations confidentielles d'affaires"
+        ]
+      },
+      "threat_actor": "LeakedData",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/leakeddata"
+    },
+    {
+      "victim": "U.S. Air Force — Cloud One platform",
+      "sector": "Government_and_Defense",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Potential unclassified operational data",
+          "Logistics data",
+          "Personnel data",
+          "Cloud administration layer access"
+        ],
+        "fr": [
+          "Données opérationnelles non classifiées potentielles",
+          "Données logistiques",
+          "Données de personnel",
+          "Accès à la couche d'administration cloud"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+    },
+    {
+      "victim": "Ville de Grenoble",
+      "sector": "Government_and_Defense",
+      "country": "France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Fortinet firewall access (offered for sale)",
+          "Potential municipal information system data"
+        ],
+        "fr": [
+          "Accès à un pare-feu Fortinet (mis en vente)",
+          "Données potentielles du système d'information de la collectivité"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://infonewscyber.fr/info/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente-27fa8715511d346a"
+    },
+    {
+      "victim": "pCloud (pCloud Pass password manager)",
+      "sector": "Technology_and_Telecom",
+      "country": "Switzerland",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "User email addresses",
+          "Account login attempts"
+        ],
+        "fr": [
+          "Adresses e-mail d'utilisateurs",
+          "Tentatives de connexion à des comptes"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://gbhackers.com/pcloud-pass-hit-by-cyberattack/"
+    },
+    {
+      "victim": "FIFA",
+      "sector": "Hospitality_and_Entertainment",
+      "country": "Switzerland",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Personal data",
+          "Contact details",
+          "12 GB claimed by threat actors"
+        ],
+        "fr": [
+          "Données personnelles",
+          "Coordonnées",
+          "12 Go revendiqués par les attaquants"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://cyberveille.curated.co/issues/589"
+    },
+    {
+      "victim": "HOT.com",
+      "sector": "Media_and_Communication",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Names",
+          "Precise location data of sex workers"
+        ],
+        "fr": [
+          "Noms",
+          "Données de localisation précise de travailleuses et travailleurs du sexe"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://theperimetersite.com/report/545"
+    },
+    {
+      "victim": "Unnamed transcription provider used by police, prosecutors and tech giants",
+      "sector": "Business_Services",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Audio recordings",
+          "Transcripts",
+          "Client data",
+          "Law-enforcement and legal case content"
+        ],
+        "fr": [
+          "Enregistrements audio",
+          "Transcriptions",
+          "Données clients",
+          "Contenus d'enquêtes judiciaires et de dossiers juridiques"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/"
+    },
+    {
+      "victim": "Purple Group / EasyEquities",
+      "sector": "Finance",
+      "country": "South Africa",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Client account data (~0.03% of registered accounts accessed or targeted)",
+          "Potential personal data (unconfirmed)"
+        ],
+        "fr": [
+          "Données de comptes clients (~0,03 % des comptes enregistrés accédés ou ciblés)",
+          "Données personnelles potentielles (non confirmées)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://beyondmachines.net/event_details/purple-group-confirms-cyberattack-disrupting-easyequities-services-5-n-r-4-1/gD2P6Ple2L"
+    },
+    {
+      "victim": "Whiting-Turner Contracting Company",
+      "sector": "Real_Estate_and_Construction",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Project data",
+          "Tender and bid documents",
+          "Client information"
+        ],
+        "fr": [
+          "Données de projets",
+          "Documents d'appels d'offres",
+          "Informations clients"
+        ]
+      },
+      "threat_actor": "Takahashi",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/takahashi"
+    },
+    {
+      "victim": "Aimbridge (hospitality management)",
+      "sector": "Hospitality_and_Entertainment",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Guest identities",
+          "Contact details",
+          "Payment data",
+          "Reservation system data"
+        ],
+        "fr": [
+          "Identités des clients",
+          "Coordonnées",
+          "Données de paiement",
+          "Données du système de réservation"
+        ]
+      },
+      "threat_actor": "Qilin",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/qilin"
+    },
+    {
+      "victim": "afg.aero (Aircraft Finance Germany)",
+      "sector": "Finance",
+      "country": "Germany",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Corporate data",
+          "Financial records",
+          "Client information"
+        ],
+        "fr": [
+          "Données d'entreprise",
+          "Documents financiers",
+          "Informations clients"
+        ]
+      },
+      "threat_actor": "Termite",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/termite"
+    },
+    {
+      "victim": "Hi-View Resources",
+      "sector": "Industry_and_Manufacturing",
+      "country": "Australia",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Financial transaction data",
+          "Corporate email and payment systems"
+        ],
+        "fr": [
+          "Données de transactions financières",
+          "Systèmes de messagerie et de paiement d'entreprise"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": 1640000,
+      "source_url": "https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/"
+    }
+  ],
+  "target": {
+    "sectors": {
+      "en": [
+        "Critical_Infrastructure",
+        "Government_and_Defense",
+        "Healthcare_and_Life_Sciences",
+        "Finance",
+        "Technology_and_Telecom",
+        "Education_and_Research",
+        "Hospitality_and_Entertainment",
+        "Retail_and_Consumer",
+        "Industry_and_Manufacturing",
+        "Business_Services",
+        "Real_Estate_and_Construction",
+        "Media_and_Communication"
+      ],
+      "fr": [
+        "Infrastructure_Critique",
+        "Gouvernement_et_Défense",
+        "Santé_et_Sciences_du_Vivant",
+        "Finance",
+        "Technologie_et_Télécom",
+        "Éducation_et_Recherche",
+        "Hôtellerie_et_Divertissement",
+        "Commerce_de_Détail_et_Consommation",
+        "Industrie_et_Fabrication",
+        "Services_aux_Entreprises",
+        "Immobilier_et_Construction",
+        "Médias_et_Communication"
+      ]
+    },
+    "countries": {
+      "en": [
+        "United States",
+        "France",
+        "United Kingdom",
+        "Germany",
+        "Czechia",
+        "Andorra",
+        "Portugal",
+        "India",
+        "Kenya",
+        "Ghana",
+        "Nigeria",
+        "Japan",
+        "South Korea",
+        "Australia",
+        "Canada",
+        "South Africa",
+        "Brazil",
+        "Iran",
+        "China",
+        "Russia"
+      ],
+      "fr": [
+        "États-Unis",
+        "France",
+        "Royaume-Uni",
+        "Allemagne",
+        "Tchéquie",
+        "Andorre",
+        "Portugal",
+        "Inde",
+        "Kenya",
+        "Ghana",
+        "Nigeria",
+        "Japon",
+        "Corée du Sud",
+        "Australie",
+        "Canada",
+        "Afrique du Sud",
+        "Brésil",
+        "Iran",
+        "Chine",
+        "Russie"
+      ]
+    },
+    "narrative": {
+      "en": "- **Critical Infrastructure & OT:** TGR-STA-1128 (CyberAv3ngers/Storm-0784) manipulated PLC logic and HMI values at US water utilities and UK energy operators over ~18 months, exploiting internet-exposed Siemens equipment rather than a product flaw. Booba compromised a water-treatment plant and pivoted into the local government network. JERA, Japan's largest power producer, disclosed an unauthorised third-party access with scope still undisclosed.\n- **Government & Public Sector:** The UK DWP intrusion, described as AI-facilitated, left citizens unable to reach Universal Credit, pensions and PIP online for days (DWP processes ~2.5M payments worth GBP 1.3bn daily). Czechia took the Citizen Portal, Public Administration Portal and eDoklady identity wallet offline; Andorra's police site and Porto's municipal site were defaced under the fake 'Gothic Panda Enterprises' identity. India's Rajya Sabha leak exposed 3,432 attendance files, 1,037 agenda documents and MPs' health records; Assam Rifles personnel banking data and 6,000+ GAIL Gas supplier records with PAN and GST were also published.\n- **Healthcare & Life Sciences:** CHU de Bordeaux (ScarlettGroup) — ~30 GB confirmed, 1.1 TB claimed, ~4M patient records, 71M prescriptions, 23M medical images. Pacific Blue Cross (1.7M members), Boston Scientific (177,789 patients via vishing), and AI-assisted ransomware crews explicitly targeting hospitals.\n- **Finance & Payments:** Three payment processors exposed 737,793 structurally valid card numbers (400,250 unexpired, 184,965 with CVV) across 4M+ stolen records. Buda lost 190,000 customer records to a guessed password; Purple Group/EasyEquities took platforms offline over ~0.03% account access; Korea Exchange and KOFIA exposed 154 representatives; Hi-View Resources lost USD 1.64M.\n- **Technology, Telecom & Supply Chain:** TrojanPony poisoned AI coding skills across 400+ GitHub repos delivering MopsStealer via a signed Notepad++ updater; a backdoored PHP obfuscator injected code into every generated artefact; RubyGems (CVSS 9.0) could have yielded registry RCE; easyDNS exposed AWS keys and unsalted SHA-256 hashes for 100,000 customers; pCloud Pass and 1Password suffered account-level exposure.\n- **Education & Research:** Turnitin confirmed student data exposure; the College Board took CSS Profile offline after unauthorised password changes during application season; Apple moved to block certificates over an encryption flaw affecting 59 US universities, threatening eduroam, VPN and portal availability.\n- **Retail, Hospitality & Consumer:** New Balance Japan (3.74M records via the KARTE platform), McDonald's (781,014 US customers, 938,667 unique emails, ~293 GB claimed), dm-drogerie markt via Bazaarvoice, and gift-card disruptions at Courir, Adidas, H&M, Primark and Aldi. Qilin claimed Aimbridge; Jagex reset all RuneScape sessions after token exposure.\n- **Industry, Construction & Business Services:** Termite claimed afg.aero (Aircraft Finance Germany) and nationalfoodnw.com, with prior victims including Perrigo, Ramar Foods and Roland Machinery; Takahashi claimed Whiting-Turner; Hirschler Fleischer law firm was listed by LeakedData; an unnamed transcription provider serving police and prosecutors exposed case audio and transcripts.\n- **Geopolitical significance:** The period shows convergence between cyber-physical sabotage (Iran), national-scale identity theft in Africa (ByteToBreach across Kenya and Nigeria), attribution pollution by hacktivist impersonators, and state interventionism in AI and semiconductor governance (Nvidia, Intel, H200 export commissions). Identity data — eCitizen, EUDI Wallet, eDoklady — has become the highest-value and highest-consequence target class.",
+      "fr": "- **Infrastructures critiques et OT :** TGR-STA-1128 (CyberAv3ngers/Storm-0784) a manipulé la logique des PLC et les valeurs HMI d'opérateurs d'eau américains et d'énergie britanniques pendant ~18 mois, en exploitant des équipements Siemens exposés sur Internet plutôt qu'une faille produit. Booba a compromis une usine de traitement d'eau puis pivoté vers le réseau de l'administration locale. JERA, premier producteur d'électricité japonais, a révélé un accès non autorisé d'un tiers dont le périmètre reste non divulgué.\n- **Gouvernement et secteur public :** L'intrusion du DWP britannique, qualifiée d'assistée par IA, a privé les usagers de l'accès en ligne à Universal Credit, aux retraites et au PIP pendant plusieurs jours (le DWP traite ~2,5 M de paiements pour 1,3 Md£ par jour). La Tchéquie a mis hors ligne le portail citoyen, le portail de l'administration publique et le portefeuille d'identité eDoklady ; le site de la police andorrane et celui du conseil municipal de Porto ont été défacés sous la fausse identité « Gothic Panda Enterprises ». La fuite du Rajya Sabha en Inde a exposé 3 432 fichiers d'assiduité, 1 037 documents d'ordre du jour et les dossiers de santé de députés ; des données bancaires de personnels d'Assam Rifles et plus de 6 000 enregistrements fournisseurs de GAIL Gas avec PAN et GST ont aussi été publiés.\n- **Santé et sciences de la vie :** CHU de Bordeaux (ScarlettGroup) — ~30 Go confirmés, 1,1 To revendiqués, ~4 M de fiches patients, 71 M de prescriptions, 23 M d'images médicales. Pacific Blue Cross (1,7 M de membres), Boston Scientific (177 789 patients via vishing) et des équipes de rançongiciel assistées par IA ciblant explicitement les hôpitaux.\n- **Finance et paiements :** Trois processeurs de paiement ont exposé 737 793 numéros de cartes structurellement valides (400 250 non expirés, 184 965 avec CVV) sur plus de 4 M d'enregistrements volés. Buda a perdu 190 000 dossiers clients à cause d'un mot de passe deviné ; Purple Group/EasyEquities a mis ses plateformes hors ligne pour ~0,03 % de comptes accédés ; Korea Exchange et KOFIA ont exposé 154 représentants ; Hi-View Resources a perdu 1,64 M USD.\n- **Technologie, télécoms et chaîne d'approvisionnement :** TrojanPony a empoisonné des skills de codage IA sur plus de 400 dépôts GitHub pour livrer MopsStealer via un updater Notepad++ signé ; un obfuscateur PHP backdooré injectait du code dans chaque artefact généré ; RubyGems (CVSS 9.0) pouvait mener à une RCE du registre ; easyDNS a exposé des clés AWS et des hachages SHA-256 non salés pour 100 000 clients ; pCloud Pass et 1Password ont subi une exposition au niveau des comptes.\n- **Éducation et recherche :** Turnitin a confirmé l'exposition de données d'étudiants ; le College Board a mis hors ligne CSS Profile après des changements de mots de passe non autorisés en pleine période de candidatures ; Apple s'apprête à bloquer des certificats en raison d'une faille de chiffrement touchant 59 universités américaines, menaçant la disponibilité d'eduroam, des VPN et des portails.\n- **Commerce de détail, hôtellerie et consommation :** New Balance Japon (3,74 M d'enregistrements via la plateforme KARTE), McDonald's (781 014 clients américains, 938 667 e-mails uniques, ~293 Go revendiqués), dm-drogerie markt via Bazaarvoice, et perturbations de cartes cadeaux chez Courir, Adidas, H&M, Primark et Aldi. Qilin revendique Aimbridge ; Jagex a réinitialisé toutes les sessions RuneScape après exposition de jetons.\n- **Industrie, construction et services aux entreprises :** Termite revendique afg.aero (Aircraft Finance Germany) et nationalfoodnw.com, avec des victimes antérieures dont Perrigo, Ramar Foods et Roland Machinery ; Takahashi revendique Whiting-Turner ; le cabinet Hirschler Fleischer est listé par LeakedData ; un prestataire de transcription non nommé servant la police et des parquets a exposé des enregistrements d'auditions et des transcriptions.\n- **Portée géopolitique :** La période montre une convergence entre sabotage cyber-physique (Iran), vol d'identité à l'échelle nationale en Afrique (ByteToBreach au Kenya et au Nigeria), pollution de l'attribution par des hacktivistes usurpateurs, et interventionnisme étatique dans la gouvernance de l'IA et des semi-conducteurs (Nvidia, Intel, commissions sur les exportations de H200). Les données d'identité — eCitizen, EUDI Wallet, eDoklady — sont devenues la classe de cibles à la fois la plus valorisée et la plus lourde de conséquences."
+    }
+  },
+  "trends": {
+    "emerging_techniques": {
+      "en": [
+        "AI-assisted attack generation: ransomware crews using AI assistants against hospitals and schools, and 'agent swarm' attacks where multiple AI agents split reconnaissance and exploitation of the same target (Ghana central bank).",
+        "Poisoning of AI coding assistants and agent skills as a supply-chain vector — TrojanPony across 400+ GitHub repositories delivering MopsStealer via a signed Notepad++ updater.",
+        "Trust-contagion lateral movement: pivoting from OT/utility networks into municipal IT through persistent VPN tunnels, broad firewall rules and shared identity providers (Booba).",
+        "Data-theft-only extortion at national scale without encryption — eCitizen Kenya (~32.1M individuals), CHU de Bordeaux, New Balance Japan.",
+        "Residential proxy botnets built on legitimate bandwidth-sharing SDKs (GreedyRat: Pawns.app, Honeygain, Repocket) with firmware-update persistence.",
+        "Mobile spyware distributed through official app stores (UltraMob on the Apple App Store for months) and malware-as-a-service Android banking toolkits covering 182 banks (Godfather Tech).",
+        "Attribution pollution through impersonation of known APT brands ('Gothic Panda Enterprises' defacements in Czechia, Andorra and Portugal).",
+        "Exploitation of package registries and RMM platforms as high-leverage single points of compromise (RubyGems regexp flaw, Hex.pm RCE, N-able N-central unsigned upgrade packages)."
+      ],
+      "fr": [
+        "Génération d'attaques assistée par IA : équipes de rançongiciel utilisant des assistants IA contre hôpitaux et écoles, et attaques « agent swarm » où plusieurs agents IA se répartissent la reconnaissance et l'exploitation d'une même cible (banque centrale du Ghana).",
+        "Empoisonnement des assistants de codage IA et des skills d'agents comme vecteur de chaîne d'approvisionnement — TrojanPony sur plus de 400 dépôts GitHub livrant MopsStealer via un updater Notepad++ signé.",
+        "Déplacement latéral par contagion de confiance : pivot depuis les réseaux OT/utilities vers l'IT municipal via des tunnels VPN persistants, des règles de pare-feu larges et des fournisseurs d'identité partagés (Booba).",
+        "Extorsion par pur vol de données à l'échelle nationale sans chiffrement — eCitizen Kenya (~32,1 M de personnes), CHU de Bordeaux, New Balance Japon.",
+        "Botnets proxy résidentiels bâtis sur des SDK légitimes de partage de bande passante (GreedyRat : Pawns.app, Honeygain, Repocket) avec persistance par mise à jour firmware.",
+        "Spyware mobile distribué via les stores officiels (UltraMob sur l'App Store pendant des mois) et toolkits bancaires Android en malware-as-a-service couvrant 182 banques (Godfather Tech).",
+        "Pollution de l'attribution par usurpation de marques APT connues (défacements « Gothic Panda Enterprises » en Tchéquie, Andorre et Portugal).",
+        "Exploitation des registres de paquets et des plateformes RMM comme points de compromission uniques à fort levier (faille regexp RubyGems, RCE Hex.pm, paquets non signés N-able N-central)."
+      ]
+    },
+    "declining_techniques": {
+      "en": [
+        "Pure perimeter exploitation without follow-on identity abuse — attackers increasingly chain initial access with valid accounts and shared identity providers.",
+        "Ransomware relying solely on encryption — double and triple extortion now default, with data theft alone sufficient for leverage.",
+        "Reliance on store vetting as a mobile security control — UltraMob and Godfather Tech demonstrate official distribution channels are compromised.",
+        "SMS/TOTP-only MFA as a sufficient control — token theft (Jagex) and MFA-outage-driven bypass (Google Authenticator iOS crash) both defeat it.",
+        "Signature-based detection of developer tooling — signed binaries (Notepad++ updater) and legitimate SDKs are now the delivery mechanism.",
+        "Opportunistic HMI defacement as an end goal — CyberAv3ngers has moved to control-logic manipulation and safety-function interference.",
+        "Single-vendor authentication dependency without fallback — the Google Authenticator iOS 27 crash showed systemic lockout risk.",
+        "Unverified open-source package consumption without allowlisting — npm token farming now represents 66.9% of npm threat records in OpenSourceMalware."
+      ],
+      "fr": [
+        "Exploitation périmétrique pure sans abus d'identité en aval — les attaquants enchaînent de plus en plus l'accès initial avec des comptes valides et des fournisseurs d'identité partagés.",
+        "Rançongiciel reposant uniquement sur le chiffrement — la double et triple extorsion sont désormais la norme, le vol de données suffisant au levier.",
+        "Confiance dans la validation des stores comme contrôle de sécurité mobile — UltraMob et Godfather Tech démontrent que les canaux de distribution officiels sont compromis.",
+        "MFA SMS/TOTP seul comme contrôle suffisant — le vol de jetons (Jagex) et le contournement lié à l'indisponibilité MFA (plantage Google Authenticator iOS) le déjouent tous deux.",
+        "Détection par signature de l'outillage développeur — les binaires signés (updater Notepad++) et les SDK légitimes sont désormais le mécanisme de livraison.",
+        "Défacement opportuniste d'HMI comme objectif final — CyberAv3ngers est passé à la manipulation de la logique de contrôle et à l'atteinte aux fonctions de sécurité.",
+        "Dépendance à un fournisseur unique d'authentification sans repli — le plantage de Google Authenticator sur iOS 27 a montré un risque de blocage systémique.",
+        "Consommation de paquets open source non vérifiés sans allowlist — le token farming npm représente désormais 66,9 % des enregistrements de menaces npm dans OpenSourceMalware."
+      ]
+    },
+    "geopolitical_context": {
+      "en": "The geopolitical backdrop is one of fragmentation and convergence at once. Iran-nexus TGR-STA-1128 has crossed from symbolic defacement into control-logic manipulation of Western water and energy equipment, converting a hacktivist posture into a cyber-physical capability. Attribution itself has become a battleground: 'Gothic Panda Enterprises' impersonates a Chinese espionage brand to pollute analysis while carrying out defacements across Czechia, Andorra and Portugal. In Africa, ByteToBreach's alleged eCitizen breach (~32.1M individuals) and prior claims against Sterling Bank and Remita turn identity data into a geopolitical asset, prompting regulatory escalation in Kenya and Nigeria and emergency payment caps in Ghana. Russia's footprint is visible less through malware than through disposable criminal proxies — 95% of 172 individuals in Russian hostile operations had no formal intelligence affiliation — which blurs the line between organised crime and state action for law enforcement. On the technology side, US state interventionism in AI and semiconductors (Nvidia leadership reinstatement, Intel equity stake, 25% Treasury commission on H200 China sales, threats against offshore data centres) erodes regulatory credibility and raises export-control and sovereignty questions for European buyers. European responses — eIDAS 2 wallet readiness, AI Act Article 50 transparency, DSA enforcement — are converging on identity assurance and content provenance, which are precisely the areas attackers are now targeting.",
+      "fr": "Le contexte géopolitique est simultanément celui de la fragmentation et de la convergence. L'acteur iranien TGR-STA-1128 est passé du défacement symbolique à la manipulation de la logique de contrôle d'équipements occidentaux d'eau et d'énergie, convertissant une posture hacktiviste en capacité cyber-physique. L'attribution elle-même est devenue un champ de bataille : « Gothic Panda Enterprises » usurpe une marque d'espionnage chinoise pour polluer l'analyse tout en menant des défacements en Tchéquie, en Andorre et au Portugal. En Afrique, la fuite alléguée d'eCitizen par ByteToBreach (~32,1 M de personnes) et les revendications antérieures contre Sterling Bank et Remita transforment les données d'identité en actif géopolitique, provoquant une escalade réglementaire au Kenya et au Nigeria et des plafonds de paiement d'urgence au Ghana. L'empreinte russe est moins visible par le malware que par des proxys criminels jetables — 95 % des 172 individus impliqués dans des opérations russes hostiles n'avaient aucune affiliation formelle aux services de renseignement — ce qui brouille la frontière entre criminalité organisée et action étatique pour les forces de l'ordre. Côté technologique, l'interventionnisme étatique américain dans l'IA et les semi-conducteurs (réintégration de la direction de Nvidia, participation au capital d'Intel, commission de 25 % du Trésor sur les ventes de H200 à la Chine, menaces contre les data centers offshore) érode la crédibilité réglementaire et soulève des questions de contrôle des exportations et de souveraineté pour les acheteurs européens. Les réponses européennes — préparation de l'EUDI Wallet au titre d'eIDAS 2, transparence de l'article 50 de l'AI Act, application du DSA — convergent vers l'assurance d'identité et la provenance des contenus, précisément les domaines que les attaquants ciblent désormais."
+    }
+  },
+  "recommendations": {
+    "strategic": {
+      "en": [
+        {
+          "title": "Treat OT/IT Trust Boundaries as Policy",
+          "detail": "Booba pivoted from a compromised water-treatment plant into a municipal network through persistent VPN tunnels, broad firewall rules and a shared identity provider — the same trust-contagion pattern as NotPetya and M.E.Doc. Replace permanent interconnections with on-demand jump-box access enforced by FIDO2 MFA, inventory every OT→IT flow, and audit shared MSP and IdP contracts. Subnet masks do not enforce trust; access policy does."
+        },
+        {
+          "title": "Rotate Every Secret Exposed to Build Tooling",
+          "detail": "TrojanPony delivered MopsStealer through poisoned AI coding skills across 400+ GitHub repositories using a signed Notepad++ updater, and a backdoored PHP obfuscator injected code into every generated artefact. Patching is insufficient: revoke and rotate all GitHub tokens, cloud keys, CI/CD secrets and signing keys reachable from developer workstations, then rebuild artefacts from clean sources and re-sign them. Assume any secret touched by a compromised build runner is public."
+        },
+        {
+          "title": "Adopt FIDO2 Hardware MFA and Kill Token Replay",
+          "detail": "Jagex's exposure of authentication tokens enabled session takeover even with MFA enabled, and the Google Authenticator iOS 27 crash pushed users toward informal MFA bypass. Deploy FIDO2/WebAuthn hardware keys (YubiKey 5, Google Titan) for all privileged and cloud-console accounts, implement global session-token revocation as a runbook step, and forbid helpdesk MFA resets without out-of-band identity proofing."
+        },
+        {
+          "title": "Prioritise Identity Data as Critical Infrastructure",
+          "detail": "The eCitizen leak (~32.1M individuals, 740 GB claimed), the CHU de Bordeaux theft (~4M patient records) and the EUDI Wallet/eDoklady rollouts show identity data is now the highest-consequence target class. Apply data minimisation, field-level encryption and strict access segmentation to KYC, health and identity repositories; treat any exposed identifier set as compromised and pre-build mass notification and credit-monitoring playbooks."
+        },
+        {
+          "title": "Govern AI Coding Assistants as Supply-Chain Components",
+          "detail": "TrojanPony exploited the absence of governance over AI agent skills and plug-ins, while AI-assisted crews targeted hospitals and schools and the NCSC recorded more AI-assisted attacks in November than in the previous six months combined. Establish an allowlist of approved agents, skills and plug-ins, require provenance and code review before adoption, and extend SBOM and dependency-scanning policies to AI tooling and MCP servers."
+        },
+        {
+          "title": "Build Cryptography Agility Before PQC Decisions",
+          "detail": "Anthropic's lattice cryptanalysis result against structured-lattice schemes (ML-KEM, ML-DSA) is theoretical and impractical (estimates exceed 2^1000 qubits), but it directly touches the NIST standards most organisations plan to deploy. Do not suspend migration; instead maintain a cryptographic inventory, prefer hybrid schemes, target the highest supportable security level, and ensure algorithms and parameters can be swapped without application redesign."
+        }
+      ],
+      "fr": [
+        {
+          "title": "Traiter les frontières de confiance OT/IT comme une politique",
+          "detail": "Booba a pivoté d'une usine de traitement d'eau compromise vers un réseau municipal via des tunnels VPN persistants, des règles de pare-feu larges et un fournisseur d'identité partagé — le même schéma de contagion de confiance que NotPetya et M.E.Doc. Remplacer les interconnexions permanentes par un accès à la demande via jump box imposé par FIDO2, inventorier chaque flux OT→IT et auditer les contrats MSP et IdP partagés. Un masque de sous-réseau n'impose pas la confiance ; la politique d'accès le fait."
+        },
+        {
+          "title": "Faire tourner tous les secrets exposés à l'outillage de build",
+          "detail": "TrojanPony a livré MopsStealer via des skills de codage IA empoisonnés sur plus de 400 dépôts GitHub, à l'aide d'un updater Notepad++ signé, et un obfuscateur PHP backdooré injectait du code dans chaque artefact généré. Le patch ne suffit pas : révoquer et faire tourner tous les jetons GitHub, clés cloud, secrets CI/CD et clés de signature accessibles depuis les postes développeurs, puis reconstruire les artefacts depuis des sources propres et les re-signer. Tout secret touché par un runner de build compromis doit être considéré comme public."
+        },
+        {
+          "title": "Adopter le MFA matériel FIDO2 et bloquer le rejeu de jetons",
+          "detail": "L'exposition de jetons d'authentification chez Jagex a permis une reprise de session même avec le MFA activé, et le plantage de Google Authenticator sur iOS 27 a poussé les utilisateurs vers des contournements informels. Déployer des clés FIDO2/WebAuthn (YubiKey 5, Google Titan) pour tous les comptes à privilèges et consoles cloud, intégrer la révocation globale des jetons de session comme étape de runbook, et interdire les réinitialisations MFA au helpdesk sans preuve d'identité hors bande."
+        },
+        {
+          "title": "Traiter les données d'identité comme une infrastructure critique",
+          "detail": "La fuite eCitizen (~32,1 M de personnes, 740 Go revendiqués), le vol au CHU de Bordeaux (~4 M de dossiers patients) et les déploiements EUDI Wallet/eDoklady montrent que les données d'identité sont désormais la classe de cibles la plus lourde de conséquences. Appliquer la minimisation, le chiffrement au niveau des champs et une segmentation stricte des accès aux référentiels KYC, santé et identité ; traiter tout jeu d'identifiants exposé comme compromis et pré-construire les playbooks de notification de masse et de surveillance du crédit."
+        },
+        {
+          "title": "Gouverner les assistants de codage IA comme des composants de chaîne d'approvisionnement",
+          "detail": "TrojanPony a exploité l'absence de gouvernance sur les skills et plug-ins d'agents IA, tandis que des équipes assistées par IA ciblaient hôpitaux et écoles et que le NCSC enregistrait en novembre plus d'attaques assistées par IA que durant les six mois précédents cumulés. Établir une liste blanche d'agents, skills et plug-ins approuvés, exiger provenance et revue de code avant adoption, et étendre les politiques SBOM et de scan de dépendances à l'outillage IA et aux serveurs MCP."
+        },
+        {
+          "title": "Construire l'agilité cryptographique avant les décisions PQC",
+          "detail": "Le résultat de cryptanalyse sur réseaux d'Anthropic contre les schémas à réseaux structurés (ML-KEM, ML-DSA) est théorique et impraticable (estimations au-delà de 2^1000 qubits), mais il touche directement les standards NIST que la plupart des organisations prévoient de déployer. Ne pas suspendre la migration ; maintenir un inventaire cryptographique, privilégier les schémas hybrides, viser le niveau de sécurité le plus élevé supportable et garantir que les algorithmes et paramètres peuvent être remplacés sans refonte applicative."
+        }
+      ]
+    },
+    "operational": {
+      "en": [
+        {
+          "title": "Hunt Web Shells on Identity and CMS Portals",
+          "detail": "ByteToBreach allegedly dropped a web shell on eCitizen via a file-upload flaw, and WP Rocket exploitation (CVE-2026-125812) installs web shells on WordPress. Search web roots for recently created .php/.jsp/.aspx files, review POST requests to upload endpoints between 15 and 30 November 2026, disable execution in upload directories, and reset WordPress salts and credentials on any WP Rocket instance below 3.24.2."
+        },
+        {
+          "title": "Patch and Rotate for Next.js React2Shell Now",
+          "detail": "CVE-2025-55182 (CVSS 10.0) compromised 400+ organisations and 50,000+ credentials across 19,000+ Next.js hosts, and stolen secrets remain valid after patching. Apply the fix, then immediately rotate every environment variable, API key, cloud credential and AI provider token reachable from affected deployments, and audit cloud and AI billing for anomalous consumption."
+        },
+        {
+          "title": "Block Termite, Qilin and GreedyRat Infrastructure",
+          "detail": "Add the Termite onion mirrors (termiteuslbumdge2zmfmfcsrvmvsfe4gvyudc5j6cdnisnhtftvokid[.]onion and four mirrors), the GreedyRat C2 aibigdatausa[.]com, and Godfather Tech hosts 14.128.50[.]149 / 14.128.50[.]253 to DNS sinkholes, proxy denylists and EDR indicators. Alert on any outbound connection attempt from internal hosts — such traffic indicates either an active compromise or undeclared negotiation."
+        },
+        {
+          "title": "Audit N-able N-central and RMM Exposure",
+          "detail": "CVE-2026-125958 chains with CVE-2026-86206 and CVE-2026-86207 to give unauthenticated root code execution on N-central appliances, granting privileged access to every managed MSP customer endpoint. Apply N-central 2026.3 Hotfix 3, restrict the administrative interface to management networks, monitor .nsp package uploads and systemd-run executions, and isolate appliances until a confirmed fix for CVE-2026-125958 is available."
+        },
+        {
+          "title": "Enforce npm and RubyGems Registry Controls",
+          "detail": "npm token farming (IndonesianFoods, tea[.]xyz) accounts for 66.9% of npm threat records in OpenSourceMalware, and the RubyGems regexp flaw (GHSA-7h7w-m82c-x2xg, CVSS 9.0) allowed metadata-driven RCE. Run npm ci --ignore-scripts, use a registry proxy with an allowlist, block tea.yaml and circular dependencies, reject gemspec fields carrying the !ruby/regexp tag (HTTP 422), and upgrade Ruby runtimes to 4.0.10, 3.4.13 or 3.3.14."
+        },
+        {
+          "title": "Harden Mobile Fleets Against Store-Distributed Spyware",
+          "detail": "UltraMob operated from the official Apple App Store for months with microphone, location and WhatsApp access, and Godfather Tech ships overlays for 182 banks. Inventory all mobile applications via MDM/UEM, flag accessibility-service and overlay permissions in banking apps, alert on microphone or location access outside business context, and pre-authorise a forensic acquisition and device-replacement procedure for at-risk staff."
+        },
+        {
+          "title": "Cap Transaction Velocity on Payment Rails",
+          "detail": "Ghana's central bank lowered daily limits after 'agent swarm' attacks, and three payment processors leaked 737,793 valid card numbers (184,965 with CVV). Enforce per-account, per-device and per-beneficiary velocity thresholds with automatic blocking, monitor fintech→bank→wallet→crypto chains that can complete in a weekend, and contractually pre-agree fund-freeze and recall procedures with the interbank switch and mobile money operators."
+        },
+        {
+          "title": "Verify Certificate Chains Before Apple Blocks Them",
+          "detail": "Apple will block certificates tied to an encryption flaw affecting 59 US universities, threatening eduroam, VPN and internal portal availability. Inventory all certificates and issuing CAs used by authentication, VPN and Wi-Fi services, replace affected certificates before the block date, forbid certificate-warning bypass on managed browsers, and automate expiry and revocation monitoring against public certificate transparency logs."
+        }
+      ],
+      "fr": [
+        {
+          "title": "Chasser les web shells sur les portails d'identité et CMS",
+          "detail": "ByteToBreach aurait déposé un web shell sur eCitizen via une faille de téléversement, et l'exploitation de WP Rocket (CVE-2026-125812) installe des web shells sur WordPress. Rechercher dans les racines web les fichiers .php/.jsp/.aspx récemment créés, examiner les requêtes POST vers les endpoints d'upload entre le 15 et le 30 novembre 2026, désactiver l'exécution dans les répertoires d'upload et réinitialiser les salts et identifiants WordPress sur toute instance WP Rocket antérieure à 3.24.2."
+        },
+        {
+          "title": "Corriger et faire tourner les secrets pour Next.js React2Shell",
+          "detail": "CVE-2025-55182 (CVSS 10.0) a compromis plus de 400 organisations et 50 000 identifiants sur plus de 19 000 hôtes Next.js, et les secrets volés restent valides après correctif. Appliquer le correctif, puis faire immédiatement tourner toutes les variables d'environnement, clés API, identifiants cloud et jetons de fournisseurs d'IA accessibles depuis les déploiements affectés, et auditer la facturation cloud et IA pour détecter une consommation anormale."
+        },
+        {
+          "title": "Bloquer les infrastructures Termite, Qilin et GreedyRat",
+          "detail": "Ajouter les miroirs onion de Termite (termiteuslbumdge2zmfmfcsrvmvsfe4gvyudc5j6cdnisnhtftvokid[.]onion et quatre miroirs), le C2 GreedyRat aibigdatausa[.]com et les hôtes Godfather Tech 14.128.50[.]149 / 14.128.50[.]253 aux sinkholes DNS, denylists proxy et indicateurs EDR. Alerter sur toute tentative de connexion sortante depuis des hôtes internes — un tel trafic indique soit une compromission active, soit une négociation non déclarée."
+        },
+        {
+          "title": "Auditer l'exposition de N-able N-central et des RMM",
+          "detail": "CVE-2026-125958 se chaîne avec CVE-2026-86206 et CVE-2026-86207 pour donner une exécution de code en root non authentifiée sur les appliances N-central, octroyant un accès privilégié à tous les endpoints managés des clients MSP. Appliquer N-central 2026.3 Hotfix 3, restreindre l'interface d'administration aux réseaux de gestion, surveiller les téléversements de paquets .nsp et les exécutions systemd-run, et isoler les appliances jusqu'à un correctif confirmé pour CVE-2026-125958."
+        },
+        {
+          "title": "Renforcer les contrôles sur les registres npm et RubyGems",
+          "detail": "Le token farming npm (IndonesianFoods, tea[.]xyz) représente 66,9 % des enregistrements de menaces npm dans OpenSourceMalware, et la faille regexp RubyGems (GHSA-7h7w-m82c-x2xg, CVSS 9.0) permettait une RCE via les métadonnées. Exécuter npm ci --ignore-scripts, utiliser un proxy de registre avec allowlist, bloquer tea.yaml et les dépendances circulaires, rejeter les champs gemspec portant le tag !ruby/regexp (HTTP 422) et mettre à jour les runtimes Ruby vers 4.0.10, 3.4.13 ou 3.3.14."
+        },
+        {
+          "title": "Durcir les parcs mobiles contre le spyware distribué par les stores",
+          "detail": "UltraMob a opéré depuis l'App Store officiel d'Apple pendant des mois avec accès au microphone, à la localisation et à WhatsApp, et Godfather Tech fournit des overlays pour 182 banques. Inventorier toutes les applications mobiles via MDM/UEM, signaler les permissions d'accessibilité et d'overlay dans les applications bancaires, alerter sur les accès micro ou localisation hors contexte métier, et pré-autoriser une procédure d'acquisition forensique et de remplacement d'appareil pour les personnels à risque."
+        },
+        {
+          "title": "Plafonner la vélocité des transactions sur les rails de paiement",
+          "detail": "La banque centrale du Ghana a abaissé les plafonds journaliers après des attaques « agent swarm », et trois processeurs de paiement ont laissé fuiter 737 793 numéros de cartes valides (184 965 avec CVV). Imposer des seuils de vélocité par compte, appareil et bénéficiaire avec blocage automatique, surveiller les chaînes fintech→banque→wallet→crypto pouvant se dérouler en un week-end, et contractualiser à l'avance les procédures de gel et de rappel de fonds avec le switch interbancaire et les opérateurs mobile money."
+        },
+        {
+          "title": "Vérifier les chaînes de certificats avant le blocage Apple",
+          "detail": "Apple s'apprête à bloquer des certificats liés à une faille de chiffrement touchant 59 universités américaines, menaçant la disponibilité d'eduroam, des VPN et des portails internes. Inventorier tous les certificats et AC émetteurs utilisés par l'authentification, les VPN et le Wi-Fi, remplacer les certificats affectés avant la date de blocage, interdire le contournement des avertissements de certificat sur les navigateurs gérés et automatiser la surveillance des expirations et révocations via les journaux publics de transparence."
+        }
+      ]
+    }
+  }
+}
