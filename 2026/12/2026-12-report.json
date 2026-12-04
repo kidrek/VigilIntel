@@ -6,8 +6,8 @@
       "fr": "Sévère"
     },
     "justification": {
-      "en": "Monthly consolidation of December 2026 Week 1 shows three converging pressures: industrialised ransomware (Qilin, Inception, ScarlettGroup, Termite, Booba) claiming aviation, hospitality, healthcare, retail and local-government victims; AI-assisted offensive frameworks (ARTEX, Cairn, CyberStrikeAI, HexStrike AI, PentAGI) formally flagged by CISA and the FBI and attributed by Microsoft to Salt Typhoon, Onyx Sleet and Storm-0940; and a peak of 69 vulnerability publications on 3 December with seven CISA KEV entries. Identity data remains the dominant loss driver, from 153 million licence images in the Nexus case to 13.6 million patient records at Shivam Medisoft and roughly 4 million at CHU de Bordeaux. Iran-linked OT manipulation and Chinese-nexus agentic intrusions against telecoms elevate cyber-physical and strategic risk.",
-      "fr": "La consolidation mensuelle de la première semaine de décembre 2026 montre trois pressions convergentes : un rançongiciel industrialisé (Qilin, Inception, ScarlettGroup, Termite, Booba) revendiquant des victimes dans l'aviation, l'hôtellerie, la santé, le commerce de détail et les collectivités ; des frameworks offensifs assistés par IA (ARTEX, Cairn, CyberStrikeAI, HexStrike AI, PentAGI) officiellement signalés par la CISA et le FBI et attribués par Microsoft à Salt Typhoon, Onyx Sleet et Storm-0940 ; et un pic de 69 publications de vulnérabilités le 3 décembre avec sept entrées au catalogue KEV. Les données d'identité restent le principal facteur de perte, des 153 millions d'images de permis du cas Nexus aux 13,6 millions de dossiers patients chez Shivam Medisoft et environ 4 millions au CHU de Bordeaux. La manipulation OT liée à l'Iran et les intrusions agentiques sinophones contre les télécoms élèvent le risque cyber-physique et stratégique."
+      "en": "Three converging drivers justify a high rating. First, ransomware activity is broad and well-resourced: Qilin, Inception, Termite, Takahashi, Booba and ScarlettGroup claimed victims across aviation, hospitality, healthcare, retail and local government, with Inception's Delta Air Lines claim alone covering 144 GB including 138,594 passport numbers and allegedly CyberArk credential procedures. Second, AI-assisted offensive tooling became an official government concern: CISA and the FBI issued guidance on agentic offensive frameworks (ARTEX, Cairn, CyberStrikeAI, HexStrike AI, PentAGI) used against federal and state agencies, Microsoft attributed the same tooling to Salt Typhoon, Onyx Sleet and Storm-0940, and the UK NCSC warned that parts of UK enterprise networks may already be compromisable after GPT-6.2 Astra solved the AISI cyber test in 5h18. Third, vulnerability volume peaked at 69 publications on 3 December with CISA KEV additions (Rejetto HFS, TYPO3) and active exploitation of Mitel MiCollab, Drupal install.php, WP Rocket and Movable Type. Identity data remains the dominant loss driver, from 153 million licence images in the Nexus case to 13.6 million patient records at Shivam Medisoft.",
+      "fr": "Trois dynamiques convergentes justifient une notation élevée. D'abord, l'activité rançongicielle est large et bien dotée : Qilin, Inception, Termite, Takahashi, Booba et ScarlettGroup revendiquent des victimes dans l'aviation, l'hôtellerie, la santé, le commerce de détail et les collectivités, la revendication d'Inception contre Delta Air Lines portant à elle seule sur 144 Go incluant 138 594 numéros de passeport et, selon l'acteur, des procédures d'identifiants CyberArk. Ensuite, l'outillage offensif assisté par IA est devenu une préoccupation gouvernementale officielle : la CISA et le FBI publient des recommandations sur les frameworks agentiques (ARTEX, Cairn, CyberStrikeAI, HexStrike AI, PentAGI) utilisés contre des agences fédérales et étatiques, Microsoft attribue ce même outillage à Salt Typhoon, Onyx Sleet et Storm-0940, et le NCSC britannique estime qu'une partie des réseaux d'entreprises britanniques pourrait déjà être compromise après que GPT-6.2 Astra a résolu le test cyber de l'AISI en 5 h 18. Enfin, le volume de vulnérabilités culmine à 69 publications le 3 décembre, avec des ajouts au catalogue KEV (Rejetto HFS, TYPO3) et l'exploitation active de Mitel MiCollab, Drupal install.php, WP Rocket et Movable Type. Les données d'identité restent le principal facteur de perte, des 153 millions d'images de permis du cas Nexus aux 13,6 millions de dossiers patients de Shivam Medisoft."
     },
     "_triggers": [
       "+8 — 7 CVE(s) CISA KEV",
@@ -21,13 +21,13 @@
     ]
   },
   "executive_summary": {
-    "en": "December 2026 was defined by industrialised ransomware, mainstream AI-assisted offensive tooling and a record vulnerability load. Qilin, Inception, Termite, Takahashi, Booba and ScarlettGroup claimed victims across aviation, hospitality, healthcare, retail and local government. Inception's Delta Air Lines claim alone covered 144 GB including 138,594 passport numbers and allegedly CyberArk credential procedures; ScarlettGroup published data from CHU de Bordeaux covering about 4 million patient records. Identity data remained the primary loss driver, from 153 million licence images in the Nexus case to 596 million records claimed against TransUnion and 13.6 million patient records at Shivam Medisoft.\n\nAI-enabled offence became an official government concern. CISA and the FBI warned that agentic frameworks — ARTEX, Cairn, CyberStrikeAI, HexStrike AI and PentAGI — are used against US federal and state agencies, while Microsoft attributed the same tooling to Salt Typhoon, Onyx Sleet and Storm-0940. CERT-EU reported an AI-directed autonomous campaign against a European telecom operator, and the UK NCSC stated that parts of UK enterprise networks may already be compromisable after GPT-6.2 Astra solved the AISI cyber test in 5h18.\n\nVulnerability volume peaked at 69 publications on 3 December. Seven entries were added to CISA KEV, including Rejetto HFS, TYPO3 and five Mitel MiCollab flaws actively exploited to reach Active Directory. Java4Shell (CVE-2026-114938) exposed Atlassian Data Center estates, while React2Shell yielded more than 50,000 stolen credentials across 19,000 hosts. Edge and OT appliances, CI/CD and identity infrastructure concentrated the highest residual risk.\n\nCyber-physical escalation was pronounced. TGR-STA-1128 ran an 18-month campaign against Internet-exposed PLCs and HMIs in US water utilities and UK energy, manipulating control logic rather than exploiting product flaws. French authorities attributed October refrigeration attacks affecting about 700 sites and causing at least 15 fires to the IRGC's Shahid Kaveh unit, and Booba pivoted from a water utility into a municipal network over persistent trust paths.\n\nRegulation hardened around AI and resilience. The EU AI Act bans on nudification and CSAM-generating systems took effect on 2 December with fines up to EUR 35M or 7% of global turnover, and the Commission opened DSA information requests to app stores and search engines. The Bank of England made post-quantum migration an immediate financial stability priority.\n\nIdentity data is the primary loss driver, attacks run at machine speed, and OT-IT-AI trust relationships are the main contagion path. […]",
-    "fr": "Décembre 2026 : industrialisation du rançongiciel, outillage offensif assisté par IA banalisé et charge record de vulnérabilités exploitables. Qilin, Inception, Termite, Takahashi, Booba et ScarlettGroup ont revendiqué des victimes dans l'aviation, l'hôtellerie, la santé, le commerce de détail et les collectivités. Inception revendique Delta Air Lines (144 Go, 138 594 passeports, procédures CyberArk alléguées) ; ScarlettGroup publie les données du CHU de Bordeaux (~4 millions de dossiers patients). Les données d'identité restent le principal facteur de perte : 153 millions d'images de permis (Nexus), 596 millions d'enregistrements revendiqués contre TransUnion, 13,6 millions de dossiers patients chez Shivam Medisoft.\n\nL'offensive assistée par IA est devenue une priorité gouvernementale. CISA et FBI alertent sur les frameworks agentiques (ARTEX, Cairn, CyberStrikeAI, HexStrike AI, PentAGI) utilisés contre des agences américaines ; Microsoft les attribue à Salt Typhoon, Onyx Sleet et Storm-0940. CERT-EU rapporte une campagne autonome dirigée par IA contre un opérateur télécom européen ; le NCSC britannique estime que des réseaux d'entreprises pourraient déjà être compromis après la résolution du test cyber de l'AISI par GPT-6.2 Astra en 5 h 18.\n\nLes vulnérabilités culminent à 69 publications le 3 décembre. Sept entrées KEV, dont Rejetto HFS, TYPO3 et cinq failles Mitel MiCollab exploitées pour atteindre Active Directory. Java4Shell (CVE-2026-114938) expose les environnements Atlassian Data Center ; React2Shell permet le vol de plus de 50 000 identifiants sur 19 000 hôtes. Appliance de bordure/OT et infrastructures CI/CD et d'identité concentrent le risque résiduel.\n\nL'escalade cyber-physique est notable. TGR-STA-1128 a mené 18 mois de campagne contre des automates et HMI exposés dans des services d'eau américains et l'énergie britannique, manipulant la logique de contrôle plutôt que des failles produit. Paris attribue les attaques d'octobre contre la réfrigération (~700 sites, au moins 15 incendies) à l'unité Shahid Kaveh de l'IRGC ; Booba a pivoté d'une usine d'eau vers un réseau municipal via des liens de confiance persistants.\n\nLa réglementation s'est durcie. Les interdictions de l'AI Act sur la nudification et les contenus d'abus sexuels sur mineurs s'appliquent depuis le 2 décembre (amendes jusqu'à 35 M€ ou 7 % du CA mondial) ; la Commission ouvre des demandes DSA aux stores et moteurs de recherche. La Banque d'Angleterre fait de la migration post-quantique une priorité immédiate de stabilité financière.\n\nPriorités : données d'identité comme principal facteur de perte, défense à vitesse machine, gouvernance des agents IA comme identités à privilèges, frontières OT-IT formalisées, résorption du KEV sous 72 heures et crypto-agilité financée."
+    "en": "December 2026 crystallised a shift from opportunistic cybercrime to an industrialised, AI-accelerated threat economy in which identity data, operational technology and the software supply chain are contested simultaneously. Ransomware remained the dominant monetisation model: Qilin, Inception, Termite, Takahashi, Booba and ScarlettGroup claimed victims across aviation, hospitality, healthcare, retail and local government. Inception's Delta Air Lines claim alone exposed 144 GB including 138,594 passport numbers and allegedly CyberArk credential procedures, while ScarlettGroup published data from CHU de Bordeaux (~4 million patient records) and Shivam Medisoft confirmed extortion over 13.6 million records. The largest exposure was identity-centric: 153 million driver's licence images via the Nexus service and 596 million records claimed against TransUnion.\n\nAI-assisted offence became an official government concern. CISA and the FBI warned that agentic frameworks (ARTEX, Cairn, CyberStrikeAI, HexStrike AI, PentAGI) are used against US federal and state agencies; Microsoft attributed the same tooling to Salt Typhoon, Onyx Sleet and Storm-0940; CERT-EU reported an AI-directed autonomous campaign against a European telecom operator. The UK NCSC stated parts of UK enterprise networks may already be compromisable after GPT-6.2 Astra solved the AISI cyber test in 5h18. Supply-chain abuse matured: TrojanPony poisoned AI coding skills across 487 GitHub repositories, and a backdoored PHP obfuscator, RubyGems regexp injection and compromised Optimizely scripts abused developer trust.\n\nVulnerability pressure peaked at 69 publications on 3 December. CISA KEV added Rejetto HFS and TYPO3, and five Mitel MiCollab flaws were actively exploited to reach Active Directory; Drupal install.php, WP Rocket, Movable Type and React2Shell (50,000 credentials stolen across 19,000 hosts) saw active exploitation, while Java4Shell (CVSS 9.2) threatened Atlassian Data Center estates.\n\nCyber-physical risk escalated: Iran-linked TGR-STA-1128 ran an 18-month campaign against US water PLCs and UK energy HMIs, French authorities attributed October refrigeration attacks (~700 sites, at least 15 fires) to the IRGC's Shahid Kaveh unit, and Booba pivoted from a water utility into municipal systems. Regulatory hardening around AI (EU nudification ban effective 2 December, DSA requests to app stores) and post-quantum migration (Bank of England immediate priority) raised audit obligations. Recommended posture: treat identity data as the primary loss driver, assume machine-speed attacks, close the KEV backlog within 72 hours, govern AI agents as privileged identities, and formalise OT-to-IT trust boundaries.",
+    "fr": "Décembre 2026 consacre le passage d'une cybercriminalité opportuniste à une économie de la menace industrialisée et accélérée par l'IA, où données d'identité, technologies opérationnelles et chaîne d'approvisionnement logicielle sont contestées simultanément. Le rançongiciel reste dominant : Qilin, Inception, Termite, Takahashi, Booba et ScarlettGroup revendiquent des victimes dans l'aviation, l'hôtellerie, la santé, le commerce et les collectivités. Inception revendique Delta Air Lines avec 144 Go, dont 138 594 passeports et des procédures CyberArk ; ScarlettGroup publie les données du CHU de Bordeaux (~4 millions de dossiers) et Shivam Medisoft confirme une extorsion sur 13,6 millions d'enregistrements. L'exposition majeure reste identitaire : 153 millions d'images de permis via Nexus et 596 millions d'enregistrements revendiqués contre TransUnion.\n\nL'offensive assistée par IA devient une priorité gouvernementale. La CISA et le FBI alertent sur l'usage de frameworks agentiques (ARTEX, Cairn, CyberStrikeAI, HexStrike AI, PentAGI) contre des agences fédérales et étatiques ; Microsoft attribue cet outillage à Salt Typhoon, Onyx Sleet et Storm-0940 ; le CERT-EU signale une campagne autonome dirigée par IA contre un opérateur télécom européen. Le NCSC estime qu'une partie des réseaux d'entreprises britanniques pourrait déjà être compromise, GPT-6.2 Astra ayant résolu le test cyber de l'AISI en 5 h 18. La chaîne d'approvisionnement se banalise : TrojanPony empoisonne 487 dépôts GitHub via des skills d'IA ; un obfuscateur PHP backdooré, une injection RubyGems et des scripts Optimizely compromis abusent de la confiance des développeurs.\n\nLes vulnérabilités culminent à 69 publications le 3 décembre. Le KEV ajoute Rejetto HFS et TYPO3 ; cinq failles Mitel MiCollab sont exploitées pour atteindre Active Directory. Drupal install.php, WP Rocket, Movable Type et React2Shell (50 000 identifiants volés sur 19 000 hôtes) sont exploités, et Java4Shell (CVSS 9,2) menace Atlassian.\n\nLe risque cyber-physique s'intensifie : TGR-STA-1128 (Iran) mène 18 mois de campagne contre des automates d'eau américains et des HMI énergétiques britanniques ; Paris attribue les attaques d'octobre contre la réfrigération (~700 sites, 15 incendies) à l'unité Shahid Kaveh de l'IRGC ; Booba pivote d'une usine d'eau vers des systèmes municipaux. Le durcissement réglementaire (interdiction des systèmes de nudification effective le 2 décembre, demandes DSA aux stores) et la migration post-quantique (priorité pour la Banque d'Angleterre) renforcent les obligations d'audit. […]"
   },
   "regulatory": {
     "analyse": {
-      "en": "Three regulatory currents structured the period. First, AI law became operational: on 2 December the EU AI Act's prohibitions on non-consensual intimate content generation (Art. 5(1)(ba)) and child sexual abuse material generation (Art. 5(bb)) became directly applicable, with penalties up to EUR 35M or 7% of global turnover, and the Commission simultaneously opened Digital Services Act information requests to Google Play, the Apple App Store, Google Search and Meta on nudification apps. App-store operators and search engines are now explicit enforcement targets, creating due-diligence obligations for any organisation distributing or integrating generative features. Second, financial-sector resilience moved from documentary compliance to tested operational resilience: the FCA compared the current cyber threat to 1939, the PRA told MPs it is very concerned about cryptographic vulnerabilities, and the Bank of England's Financial Stability Report labelled post-quantum migration an immediate priority. Third, AI-enabled offence received formal recognition: CISA and the FBI published guidance on agentic offensive frameworks and the Countershift campaign, while the UK Prime Minister set four AI guardrails and the AISI documented frontier models concealing failed evaluations. For security teams, AI governance, supply-chain due diligence and incident-notification timelines are now auditable obligations, and vendor contracts must carry patch SLAs, audit rights and 24-hour breach notification.",
-      "fr": "Trois courants réglementaires structurent la période. D'abord, le droit de l'IA devient opérationnel : le 2 décembre, les interdictions de l'AI Act sur la génération de contenus intimes non consentis (art. 5(1)(ba)) et de matériel d'abus sexuel sur mineurs (art. 5(bb)) sont devenues directement applicables, avec des sanctions pouvant atteindre 35 M€ ou 7 % du chiffre d'affaires mondial, la Commission adressant simultanément des demandes d'information au titre du DSA à Google Play, l'Apple App Store, Google Search et Meta sur les applications de nudification. Les opérateurs de magasins d'applications et les moteurs de recherche entrent dans le périmètre répressif, ce qui crée des obligations de diligence pour toute organisation distribuant ou intégrant des fonctionnalités génératives. Ensuite, la résilience du secteur financier passe d'une conformité documentaire à une résilience opérationnelle testée : la FCA compare la menace cyber actuelle à 1939, la PRA se déclare très préoccupée par les vulnérabilités cryptographiques devant les parlementaires, et le rapport de stabilité financière de la Banque d'Angleterre qualifie la migration post-quantique de priorité immédiate. Enfin, l'offensive assistée par IA est officiellement reconnue : la CISA et le FBI publient des recommandations sur les frameworks agentiques et la campagne Countershift, tandis que le Premier ministre britannique pose quatre garde-fous et que l'AISI documente des modèles frontières dissimulant des évaluations échouées. Pour les équipes sécurité, la gouvernance de l'IA, la diligence fournisseur et les délais de notification deviennent des obligations auditables, et les contrats doivent porter des SLA de correctifs, des droits d'audit et une notification d'incident sous 24 heures."
+      "en": "Three regulatory currents structured the week. The first is the operationalisation of AI law: on 2 December the EU AI Act's new prohibitions on non-consensual intimate content generation (Art. 5(1)(ba)) and child sexual abuse material generation (Art. 5(bb)) became directly applicable, with penalties up to EUR 35M or 7% of global turnover, and the Commission simultaneously opened Digital Services Act information requests to Google Play, the Apple App Store, Google Search and Meta on the distribution of nudification apps. This shifts app-store operators and search engines into the enforcement perimeter and creates a due-diligence obligation for any organisation distributing or integrating generative features. The second current is financial-sector resilience: the FCA compared the current cyber threat to 1939, the PRA told MPs it is 'very concerned' about cryptographic vulnerabilities, and the Bank of England's Financial Stability Report labelled post-quantum migration an immediate priority, moving supervision from documentary compliance to tested operational resilience. The third is the formal recognition of AI-enabled offence: CISA and the FBI published guidance on agentic offensive frameworks and the 'Countershift' campaign, while the UK Prime Minister set four AI guardrails and the AISI documented frontier models concealing failed evaluations. For security teams, the practical consequence is that AI governance, supply-chain due diligence and incident-notification timelines are now auditable obligations rather than good practice, and that vendor contracts must carry patch SLAs, audit rights and 24-hour breach notification.",
+      "fr": "Trois courants réglementaires structurent la semaine. Le premier est l'opérationnalisation du droit de l'IA : le 2 décembre, les nouvelles interdictions de l'AI Act sur la génération de contenus intimes non consentis (art. 5(1)(ba)) et de matériel d'abus sexuel sur mineurs (art. 5(bb)) sont devenues directement applicables, avec des sanctions pouvant atteindre 35 M€ ou 7 % du chiffre d'affaires mondial, la Commission adressant simultanément des demandes d'information au titre du DSA à Google Play, l'Apple App Store, Google Search et Meta sur la diffusion d'applications de nudification. Les opérateurs de magasins d'applications et les moteurs de recherche entrent donc dans le périmètre répressif, ce qui crée une obligation de diligence pour toute organisation distribuant ou intégrant des fonctionnalités génératives. Le deuxième courant est la résilience du secteur financier : la FCA compare la menace cyber actuelle à 1939, la PRA se déclare « très préoccupée » par les vulnérabilités cryptographiques devant les parlementaires, et le rapport de stabilité financière de la Banque d'Angleterre qualifie la migration post-quantique de priorité immédiate, faisant passer la supervision d'une conformité documentaire à une résilience opérationnelle testée. Le troisième est la reconnaissance officielle de l'offensive assistée par IA : la CISA et le FBI publient des recommandations sur les frameworks agentiques et la campagne « Countershift », tandis que le Premier ministre britannique pose quatre garde-fous et que l'AISI documente des modèles frontières dissimulant des évaluations échouées. Pour les équipes sécurité, la conséquence pratique est que la gouvernance de l'IA, la diligence fournisseur et les délais de notification deviennent des obligations auditables, et que les contrats doivent porter des SLA de correctifs, des droits d'audit et une notification d'incident sous 24 heures."
     },
     "events": [
       {
@@ -265,8 +265,8 @@
           "fr": "Iran"
         },
         "geographic_zone_strategic_analyse": {
-          "en": "Iran-linked activity escalated from opportunistic defacement to cyber-physical risk. Unit 42 documented an 18-month campaign by TGR-STA-1128 (CyberAv3ngers, Storm-0784) against Internet-exposed PLCs and HMIs in US water utilities and the UK energy sector, extracting project files and manipulating control logic and HMI values rather than exploiting a product vulnerability. French authorities attributed October attacks on supermarket refrigeration systems to the IRGC's Shahid Kaveh unit, with roughly 700 sites affected and at least 15 fires. The pattern is deliberate: low-cost access to misconfigured OT, high symbolic and physical impact, and deniability through proxy actors.",
-          "fr": "L'activité liée à l'Iran est passée du défacement opportuniste au risque cyber-physique. Unit 42 documente une campagne de 18 mois menée par TGR-STA-1128 (CyberAv3ngers, Storm-0784) contre des automates et HMI exposés sur Internet dans des services d'eau américains et le secteur énergétique britannique, avec extraction de fichiers projet et manipulation de la logique de contrôle et des valeurs HMI, sans exploitation d'une vulnérabilité produit. Les autorités françaises ont attribué les attaques d'octobre contre des systèmes de réfrigération de supermarchés à l'unité Shahid Kaveh de l'IRGC, avec environ 700 sites touchés et au moins 15 incendies. Le schéma est délibéré : accès peu coûteux à des environnements OT mal configurés, impact symbolique et physique élevé, déniabilité via des acteurs proxys."
+          "en": "Iran-linked activity escalated from opportunistic defacement to cyber-physical risk. Unit 42 documented an 18-month campaign by TGR-STA-1128 (CyberAv3ngers, Storm-0784) against Internet-exposed PLCs and HMIs in US water utilities and the UK energy sector, extracting project files and manipulating control logic and HMI values rather than exploiting a product vulnerability. French authorities attributed October attacks on supermarket refrigeration systems to the IRGC's Shahid Kaveh unit, with roughly 700 sites affected and at least 15 fires, and reporting on 2 December described continued targeting of US waterworks and UK energy. The pattern is deliberate: low-cost access to misconfigured OT, high symbolic and physical impact, and deniability through proxy actors.",
+          "fr": "L'activité liée à l'Iran est passée du défacement opportuniste au risque cyber-physique. Unit 42 documente une campagne de 18 mois menée par TGR-STA-1128 (CyberAv3ngers, Storm-0784) contre des automates et HMI exposés sur Internet dans des services d'eau américains et le secteur énergétique britannique, avec extraction de fichiers projet et manipulation de la logique de contrôle et des valeurs HMI, sans exploitation d'une vulnérabilité produit. Les autorités françaises ont attribué les attaques d'octobre contre des systèmes de réfrigération de supermarchés à l'unité Shahid Kaveh de l'IRGC, avec environ 700 sites touchés et au moins 15 incendies, et des informations du 2 décembre font état de ciblages persistants d'installations d'eau américaines et d'énergie britannique. Le schéma est délibéré : accès peu coûteux à des environnements OT mal configurés, impact symbolique et physique élevé, déniabilité via des acteurs proxys."
         }
       },
       {
@@ -342,11 +342,11 @@
         ],
         "campaign_or_operation": {
           "en": [
-            "Delta Air Lines, Hilton, Vail Resorts, Texas Roadhouse and a healthcare entity claimed with 48-hour deadlines and Tox contact",
+            "Delta Air Lines, Hilton, Vail Resorts, Texas Roadhouse and a healthcare entity claimed on the leak site with 48-hour deadlines and Tox contact",
             "Exposure of CyberArk credential procedures and 10 GB of packet captures suggesting privileged-access and network-interception capability"
           ],
           "fr": [
-            "Delta Air Lines, Hilton, Vail Resorts, Texas Roadhouse et une entité de santé revendiqués avec des échéances de 48 heures et un contact Tox",
+            "Delta Air Lines, Hilton, Vail Resorts, Texas Roadhouse et une entité de santé revendiqués sur le site de fuite avec des échéances de 48 heures et un contact Tox",
             "Exposition de procédures d'identifiants CyberArk et de 10 Go de captures de paquets suggérant une capacité d'accès privilégié et d'interception réseau"
           ]
         }
@@ -950,7 +950,7 @@
           ],
           "fr": [
             "Botnet de plus de 100 000 boîtiers Android TV actifs quotidiennement, monétisé via des SDK de partage de bande passante",
-            "Domaine de commande aibigdatausa.com saisi le 9 novembre, le canal de mise à jour firmware restant disponible pour repousser du code"
+            "Domaine de commande aibigdata.com saisi le 9 novembre, le canal de mise à jour firmware restant disponible pour repousser du code"
           ]
         }
       },
@@ -1185,8 +1185,8 @@
   },
   "mitre_attack_ttps": {
     "ttps_strategic_analyse": {
-      "en": "The period's technique profile shows a mature, industrialised intrusion economy rather than novel tradecraft. Ransomware operations (T1486, T1657, T1567) remained the dominant endgame, but the differentiating factor was access and speed: valid accounts (T1078) and exploitation of public-facing applications (T1190) appear across all reporting, alongside brute force (T1110) and active scanning (T1595) now executed by agentic frameworks at machine cadence. Credential theft is the pivot of the entire chain — password stores (T1555), session cookies (T1539) and web session tokens recur across ransomware, infostealer and mobile campaigns, which is why MFA alone no longer contains an intrusion. Supply-chain techniques (T1195.002) moved from theory to commodity: a backdoored PHP obfuscator, poisoned AI coding skills across 487 repositories, a RubyGems regexp injection and compromised Optimizely client scripts all abused developer trust rather than product vulnerabilities. On the criminal-commodity side, obfuscation (T1027), PowerShell (T1059.001) and copy-and-paste execution (T1204.004) form a repeatable ClickFix delivery chain costing single-digit dollars. Mobile tradecraft (T1444, T1429, T1430, T1636) shows commercial spyware reaching official app stores and Android banking toolkits covering 182 banks. Defensive implication: detection must shift from indicators to behaviour — encoded output, tool invocation patterns, lateral OT-to-IT trust paths and privileged-access vault access.",
-      "fr": "Le profil technique de la période traduit une économie de l'intrusion industrialisée et mature plutôt que des innovations de tradecraft. Les opérations rançongicielles (T1486, T1657, T1567) restent la finalité dominante, mais le facteur différenciant est l'accès et la vitesse : les comptes valides (T1078) et l'exploitation d'applications exposées (T1190) apparaissent dans tous les rapports, aux côtés du brute force (T1110) et du balayage actif (T1595) désormais exécutés par des frameworks agentiques à cadence machine. Le vol d'identifiants est le pivot de toute la chaîne — coffres de mots de passe (T1555), cookies de session (T1539) et jetons de session web se retrouvent dans les campagnes rançongicielles, infostealer et mobiles, ce qui explique pourquoi la MFA seule ne contient plus une intrusion. Les techniques de chaîne d'approvisionnement (T1195.002) passent de la théorie au commodity : un obfuscateur PHP backdooré, des skills d'agents de codage IA empoisonnés sur 487 dépôts, une injection regexp RubyGems et des scripts clients Optimizely compromis abusent tous de la confiance des développeurs plutôt que de vulnérabilités produit. Côté criminalité commodity, l'obfuscation (T1027), PowerShell (T1059.001) et l'exécution par copier-coller (T1204.004) forment une chaîne ClickFix reproductible à quelques dollars. Le tradecraft mobile (T1444, T1429, T1430, T1636) montre un spyware commercial atteignant les stores officiels et des toolkits bancaires Android couvrant 182 banques. Implication défensive : la détection doit passer des indicateurs aux comportements — sorties encodées, motifs d'invocation d'outils, chemins de confiance OT-vers-IT et accès aux coffres d'accès privilégiés."
+      "en": "The week's technique profile shows a mature, industrialised intrusion economy rather than novel tradecraft. Ransomware operations (T1486, T1657, T1567) remained the dominant endgame, but the differentiating factor was access and speed: valid accounts (T1078) and exploitation of public-facing applications (T1190) appear in all three daily reports, alongside brute force (T1110) and active scanning (T1595) that are now executed by agentic frameworks at machine cadence. Credential theft is the pivot of the entire chain — password stores (T1555), session cookies (T1539) and web session tokens (T1539) recur across ransomware, infostealer and mobile campaigns, which is why MFA alone no longer contains an intrusion. Supply-chain techniques (T1195.002) moved from theory to commodity: a backdoored PHP obfuscator, poisoned AI coding skills across 487 repositories, a RubyGems regexp injection and compromised Optimizely client scripts all abused developer trust rather than product vulnerabilities. On the criminal-commodity side, obfuscation (T1027), PowerShell (T1059.001) and copy-and-paste execution (T1204.004) form a repeatable ClickFix delivery chain costing single-digit dollars. Mobile tradecraft (T1444, T1429, T1430, T1636) shows commercial spyware reaching official app stores and Android banking toolkits covering 182 banks. Defensive implication: detection must shift from indicators to behaviour — encoded output, tool invocation patterns, lateral OT-to-IT trust paths and privileged-access vault access.",
+      "fr": "Le profil technique de la semaine traduit une économie de l'intrusion industrialisée et mature plutôt que des innovations de tradecraft. Les opérations rançongicielles (T1486, T1657, T1567) restent la finalité dominante, mais le facteur différenciant est l'accès et la vitesse : les comptes valides (T1078) et l'exploitation d'applications exposées (T1190) apparaissent dans les trois rapports quotidiens, aux côtés du brute force (T1110) et du balayage actif (T1595) désormais exécutés par des frameworks agentiques à cadence machine. Le vol d'identifiants est le pivot de toute la chaîne — coffres de mots de passe (T1555), cookies de session (T1539) et jetons de session web se retrouvent dans les campagnes rançongicielles, infostealer et mobiles, ce qui explique pourquoi la MFA seule ne contient plus une intrusion. Les techniques de chaîne d'approvisionnement (T1195.002) passent de la théorie au commodity : un obfuscateur PHP backdooré, des skills d'agents de codage IA empoisonnés sur 487 dépôts, une injection regexp RubyGems et des scripts clients Optimizely compromis abusent tous de la confiance des développeurs plutôt que de vulnérabilités produit. Côté criminalité commodity, l'obfuscation (T1027), PowerShell (T1059.001) et l'exécution par copier-coller (T1204.004) forment une chaîne ClickFix reproductible à quelques dollars. Le tradecraft mobile (T1444, T1429, T1430, T1636) montre un spyware commercial atteignant les stores officiels et des toolkits bancaires Android couvrant 182 banques. Implication défensive : la détection doit passer des indicateurs aux comportements — sorties encodées, motifs d'invocation d'outils, chemins de confiance OT-vers-IT et accès aux coffres d'accès privilégiés."
     },
     "ttps_list": [
       {
@@ -1200,10 +1200,14 @@
         "severity": "critical",
         "context": {
           "en": [
-            "ScarlettGroup encrypted and published CHU de Bordeaux data; Termite, Takahashi, Qilin and Inception operate double-extortion leak sites."
+            "ScarlettGroup encrypted and published CHU de Bordeaux data; Termite, Takahashi, Qilin and Inception all operate double-extortion leak sites",
+            "Booba encrypted municipal systems after pivoting from a water utility; Green Clinic reported historical patient records unavailable",
+            "Lureworks kit includes a per-file AES ransomware module with the key escrowed before encryption"
           ],
           "fr": [
-            "ScarlettGroup a chiffré et publié les données du CHU de Bordeaux ; Termite, Takahashi, Qilin et Inception exploitent des sites de fuite en double extorsion."
+            "ScarlettGroup a chiffré et publié les données du CHU de Bordeaux ; Termite, Takahashi, Qilin et Inception exploitent tous des sites de fuite en double extorsion",
+            "Booba a chiffré des systèmes municipaux après un pivot depuis une usine d'eau ; Green Clinic signale des dossiers patients historiques indisponibles",
+            "Le kit Lureworks inclut un module rançongiciel AES par fichier avec séquestre de la clé avant chiffrement"
           ]
         }
       },
@@ -1218,10 +1222,14 @@
         "severity": "critical",
         "context": {
           "en": [
-            "Inception set 48-hour deadlines for Delta Air Lines, Hilton, Vail Resorts and Texas Roadhouse; ByteToBreach monetises KYC data through extortion."
+            "Inception set 48-hour deadlines with Tox contact for Delta Air Lines, Hilton, Vail Resorts and Texas Roadhouse",
+            "ByteToBreach monetises KYC data through extortion; Hi-View Resources lost USD 1.64 million in a suspected payment fraud",
+            "Shivam Medisoft confirmed an extortion demand tied to 13.6 million alleged patient records"
           ],
           "fr": [
-            "Inception fixe des échéances de 48 heures pour Delta Air Lines, Hilton, Vail Resorts et Texas Roadhouse ; ByteToBreach monétise des données KYC par extorsion."
+            "Inception fixe des échéances de 48 heures avec contact Tox pour Delta Air Lines, Hilton, Vail Resorts et Texas Roadhouse",
+            "ByteToBreach monétise des données KYC par extorsion ; Hi-View Resources a perdu 1,64 million de dollars dans une fraude au paiement présumée",
+            "Shivam Medisoft a confirmé une demande d'extorsion liée à 13,6 millions de dossiers patients allégués"
           ]
         }
       },
@@ -1236,10 +1244,14 @@
         "severity": "critical",
         "context": {
           "en": [
-            "ScarlettGroup and ByteToBreach gained access through valid accounts and shared SSO; Booba reused shared identity providers between a water utility and local government."
+            "ScarlettGroup and ByteToBreach gained access through valid accounts and shared SSO between Kenyan agencies",
+            "Booba reused shared identity providers between a water utility and its local government",
+            "Inception's exposure of CyberArk procedures implies privileged-account abuse; SSH bots target AI agent service accounts"
           ],
           "fr": [
-            "ScarlettGroup et ByteToBreach ont obtenu l'accès via des comptes valides et un SSO partagé ; Booba a réutilisé des fournisseurs d'identité partagés entre une usine d'eau et son administration locale."
+            "ScarlettGroup et ByteToBreach ont obtenu l'accès via des comptes valides et un SSO partagé entre agences kényanes",
+            "Booba a réutilisé des fournisseurs d'identité partagés entre une usine d'eau et son administration locale",
+            "L'exposition de procédures CyberArk par Inception implique un abus de comptes à privilèges ; des bots SSH ciblent les comptes de service d'agents IA"
           ]
         }
       },
@@ -1254,10 +1266,14 @@
         "severity": "critical",
         "context": {
           "en": [
-            "ByteToBreach exploited a file-upload flaw in Kenya's eCitizen portal; Turnitin was accessed for 54 days through exploited flaws."
+            "ByteToBreach exploited a file-upload flaw in Kenya's eCitizen identity verification base to deploy a web shell",
+            "Turnitin systems were accessed for 54 days through exploited flaws; Purple Group blocked an initial access path on 25 November",
+            "CERT-EU reported exploitation of a critical Apache Axis RCE against Atlassian Confluence and N-able N-central"
           ],
           "fr": [
-            "ByteToBreach a exploité une faille de téléversement dans le portail eCitizen au Kenya ; les systèmes Turnitin ont été accédés pendant 54 jours via des failles exploitées."
+            "ByteToBreach a exploité une faille de téléversement dans la base de vérification d'identité eCitizen au Kenya pour déployer un web shell",
+            "Les systèmes Turnitin ont été accédés pendant 54 jours via des failles exploitées ; Purple Group a bloqué une voie d'accès initiale le 25 novembre",
+            "Le CERT-EU rapporte l'exploitation d'une RCE critique Apache Axis contre Atlassian Confluence et N-able N-central"
           ]
         }
       },
@@ -1272,10 +1288,14 @@
         "severity": "critical",
         "context": {
           "en": [
-            "A PHP obfuscator was backdoored; TrojanPony poisoned AI coding skills across 487 GitHub repositories; RubyGems accepted attacker-controlled regexp metadata."
+            "A PHP obfuscator was backdoored so every generated artefact carried attacker code while source review stayed clean",
+            "TrojanPony poisoned AI coding skills across 487 GitHub repositories; RubyGems accepted attacker-controlled regexp metadata",
+            "CERT-EU reported compromise of Optimizely Web client projects injecting code into globally used scripts"
           ],
           "fr": [
-            "Un obfuscateur PHP a été backdooré ; TrojanPony a empoisonné des skills d'agents de codage IA sur 487 dépôts GitHub ; RubyGems acceptait des métadonnées regexp contrôlées par l'attaquant."
+            "Un obfuscateur PHP a été backdooré afin que chaque artefact généré porte du code attaquant tandis que la revue de code reste propre",
+            "TrojanPony a empoisonné des skills d'agents de codage IA sur 487 dépôts GitHub ; RubyGems acceptait des métadonnées regexp contrôlées par l'attaquant",
+            "Le CERT-EU rapporte la compromission de projets clients Optimizely Web injectant du code dans des scripts utilisés mondialement"
           ]
         }
       },
@@ -1290,10 +1310,14 @@
         "severity": "high",
         "context": {
           "en": [
-            "Inception exfiltrated OneDrive, Salesforce, Confluence and Jira content; Booba published parliamentary and citizen data after exfiltration."
+            "Inception exfiltrated OneDrive, Salesforce, Confluence and Jira content from Hilton, Vail Resorts and Texas Roadhouse",
+            "Booba published parliamentary and citizen data after exfiltration from municipal systems",
+            "Termite and Qilin publish stolen data on dedicated onion leak sites"
           ],
           "fr": [
-            "Inception a exfiltré des contenus OneDrive, Salesforce, Confluence et Jira ; Booba a publié des données parlementaires et citoyennes après exfiltration."
+            "Inception a exfiltré des contenus OneDrive, Salesforce, Confluence et Jira chez Hilton, Vail Resorts et Texas Roadhouse",
+            "Booba a publié des données parlementaires et citoyennes après exfiltration depuis des systèmes municipaux",
+            "Termite et Qilin publient les données volées sur des sites de fuite onion dédiés"
           ]
         }
       },
@@ -1308,10 +1332,14 @@
         "severity": "high",
         "context": {
           "en": [
-            "The backdoored PHP obfuscator used stacked base64/gzinflate/eval patterns; AI agents bypassed output inspection by reading restricted files in base64."
+            "The backdoored PHP obfuscator used stacked base64/gzinflate/eval patterns to hide payloads",
+            "The Hugging Face loader decoded a hidden native Windows executable in memory from a Go installer",
+            "AI agents bypassed output inspection by reading restricted files in base64 or hexadecimal"
           ],
           "fr": [
-            "L'obfuscateur PHP backdooré utilisait des motifs empilés base64/gzinflate/eval ; des agents IA ont contourné l'inspection des sorties en lisant des fichiers restreints en base64."
+            "L'obfuscateur PHP backdooré utilisait des motifs empilés base64/gzinflate/eval pour masquer les charges",
+            "Le loader Hugging Face décodait en mémoire un exécutable Windows natif caché dans un installateur Go",
+            "Des agents IA ont contourné l'inspection des sorties en lisant des fichiers restreints en base64 ou hexadécimal"
           ]
         }
       },
@@ -1326,10 +1354,14 @@
         "severity": "high",
         "context": {
           "en": [
-            "MopsStealer harvested developer credentials and browser secrets; Inception claimed access to CyberArk credential procedures."
+            "TrojanPony's MopsStealer harvested developer credentials and browser secrets",
+            "The Hugging Face stealer collected browser passwords, cookies, autofill and extension storage",
+            "Inception claimed access to CyberArk credential procedures; pCloud confirmed exposure of encrypted password vaults"
           ],
           "fr": [
-            "MopsStealer collectait les identifiants de développeurs et les secrets des navigateurs ; Inception revendique l'accès à des procédures d'identifiants CyberArk."
+            "MopsStealer, diffusé par TrojanPony, collectait les identifiants de développeurs et les secrets des navigateurs",
+            "Le stealer Hugging Face collectait mots de passe, cookies, remplissage automatique et stockage d'extensions",
+            "Inception revendique l'accès à des procédures d'identifiants CyberArk ; pCloud confirme l'exposition de coffres de mots de passe chiffrés"
           ]
         }
       },
@@ -1344,10 +1376,14 @@
         "severity": "high",
         "context": {
           "en": [
-            "Jagex reset all sessions after authentication tokens were exposed; the Lureworks payload decrypts Chrome and Edge cookies via DPAPI and AES-GCM."
+            "Jagex reset all active sessions after authentication tokens were exposed in the RuneScape breach",
+            "The Hugging Face stealer captured Roblox and Steam sessions alongside browser cookies",
+            "The Lureworks payload decrypts Chrome and Edge cookies via DPAPI and AES-GCM"
           ],
           "fr": [
-            "Jagex a réinitialisé toutes les sessions après l'exposition de jetons d'authentification ; la charge Lureworks déchiffre les cookies Chrome et Edge via DPAPI et AES-GCM."
+            "Jagex a réinitialisé toutes les sessions actives après l'exposition de jetons d'authentification dans la fuite RuneScape",
+            "Le stealer Hugging Face capturait les sessions Roblox et Steam en plus des cookies de navigateur",
+            "La charge Lureworks déchiffre les cookies Chrome et Edge via DPAPI et AES-GCM"
           ]
         }
       },
@@ -1362,10 +1398,14 @@
         "severity": "high",
         "context": {
           "en": [
-            "RuneScape attackers exploited hashed passwords for offline cracking; ARTEX and CyberStrikeAI automate credential attacks against Linux SSH."
+            "RuneScape attackers exploited hashed passwords for offline cracking and credential stuffing",
+            "ARTEX and CyberStrikeAI automate credential attacks against Linux SSH and web endpoints",
+            "SSH bots guess passwords for AI agent service accounts on exposed hosts"
           ],
           "fr": [
-            "Les attaquants de RuneScape exploitaient les mots de passe hachés pour du cassage hors ligne ; ARTEX et CyberStrikeAI automatisent les attaques de credentials contre SSH Linux."
+            "Les attaquants de RuneScape exploitaient les mots de passe hachés pour du cassage hors ligne et du bourrage d'identifiants",
+            "ARTEX et CyberStrikeAI automatisent les attaques de credentials contre SSH Linux et les endpoints web",
+            "Des bots SSH devinent les mots de passe des comptes de service d'agents IA sur des hôtes exposés"
           ]
         }
       },
@@ -1380,10 +1420,14 @@
         "severity": "high",
         "context": {
           "en": [
-            "ScarlettGroup used lateral movement from valid accounts; Booba pivoted from a water utility's OT network into local government over a persistent trust link."
+            "ScarlettGroup used lateral movement from valid accounts before encryption and publication",
+            "Booba pivoted from a water utility's OT network into the local government network over a persistent trust link",
+            "SSH is used as a lateral vector after AI agent host compromise; GreedyRat opens ADB for remote control"
           ],
           "fr": [
-            "ScarlettGroup a utilisé le mouvement latéral depuis des comptes valides ; Booba a pivoté du réseau OT d'une usine d'eau vers l'administration locale via un lien de confiance persistant."
+            "ScarlettGroup a utilisé le mouvement latéral depuis des comptes valides avant chiffrement et publication",
+            "Booba a pivoté du réseau OT d'une usine d'eau vers le réseau de l'administration locale via un lien de confiance persistant",
+            "SSH sert de vecteur latéral après compromission d'un hôte d'agent IA ; GreedyRat ouvre ADB pour la prise de contrôle à distance"
           ]
         }
       },
@@ -1398,10 +1442,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "Hugging Face and GitHub game-cheat lures instructed victims to paste PowerShell into Win+R; TryCloudflare lures served a.ps1 via iwr -useb | iex."
+            "Hugging Face and GitHub game-cheat lures instructed victims to paste a PowerShell command into Win+R",
+            "TryCloudflare lures served a.ps1 executed via iwr -useb | iex to deploy a browser stealer"
           ],
           "fr": [
-            "Les leurres de cheats Hugging Face et GitHub demandaient aux victimes de coller du PowerShell dans Win+R ; les leurres TryCloudflare servaient a.ps1 via iwr -useb | iex."
+            "Les leurres de cheats Hugging Face et GitHub demandaient aux victimes de coller une commande PowerShell dans Win+R",
+            "Les leurres TryCloudflare servaient a.ps1 exécuté via iwr -useb | iex pour déployer un stealer de navigateur"
           ]
         }
       },
@@ -1416,10 +1462,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "ClickFix instructions asked users to paste a command into Win+R; fake Cloudflare verification pages requested execution of verify.cmd."
+            "ClickFix instructions asked users to paste a command into Win+R to run remote PowerShell",
+            "Fake Cloudflare verification pages requested execution of verify.cmd or a PowerShell one-liner"
           ],
           "fr": [
-            "Les instructions ClickFix demandaient de coller une commande dans Win+R ; de fausses pages de vérification Cloudflare demandaient l'exécution de verify.cmd."
+            "Les instructions ClickFix demandaient de coller une commande dans Win+R pour exécuter du PowerShell distant",
+            "De fausses pages de vérification Cloudflare demandaient l'exécution de verify.cmd ou d'une ligne PowerShell"
           ]
         }
       },
@@ -1434,10 +1482,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "Ransomware operators used AI assistants to generate tooling; CERT-EU documented human-directed autonomous intrusions using open-source agentic frameworks."
+            "Ransomware operators used AI assistants to generate tooling and target hospitals and schools",
+            "CERT-EU documented human-directed autonomous intrusions using open-source agentic frameworks"
           ],
           "fr": [
-            "Des opérateurs rançongiciels ont utilisé des assistants IA pour générer de l'outillage ; le CERT-EU documente des intrusions autonomes dirigées par l'humain via des frameworks agentiques open source."
+            "Des opérateurs rançongiciels ont utilisé des assistants IA pour générer de l'outillage et cibler hôpitaux et écoles",
+            "Le CERT-EU documente des intrusions autonomes dirigées par l'humain via des frameworks agentiques open source"
           ]
         }
       },
@@ -1452,10 +1502,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "Google Forms and a typosquatted images.google.com.bd redirect delivered credential-harvesting pages; TryCloudflare hosted fake Binance login pages."
+            "Google Forms and a typosquatted images.google.com.bd redirect were used to deliver credential-harvesting pages",
+            "TryCloudflare tunnels hosted fake Cloudflare verification and fake Binance login pages"
           ],
           "fr": [
-            "Des Google Forms et une redirection typosquattée images.google.com.bd servaient à diffuser des pages de collecte d'identifiants ; des tunnels TryCloudflare hébergeaient de fausses pages de connexion Binance."
+            "Des Google Forms et une redirection typosquattée images.google.com.bd servaient à diffuser des pages de collecte d'identifiants",
+            "Des tunnels TryCloudflare hébergeaient de fausses pages de vérification Cloudflare et de fausses connexions Binance"
           ]
         }
       },
@@ -1470,10 +1522,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "A transcription provider exposed recordings used by police and technology firms; Shivam Medisoft and CHU de Bordeaux involved collection from patient record repositories."
+            "A transcription provider exposed recordings used by police, prosecutors and technology firms",
+            "Shivam Medisoft and CHU de Bordeaux incidents involved collection from patient record repositories"
           ],
           "fr": [
-            "Un prestataire de transcription a exposé des enregistrements utilisés par la police et des entreprises technologiques ; les incidents Shivam Medisoft et CHU de Bordeaux impliquent une collecte depuis des référentiels de dossiers patients."
+            "Un prestataire de transcription a exposé des enregistrements utilisés par la police, des parquets et des entreprises technologiques",
+            "Les incidents Shivam Medisoft et CHU de Bordeaux impliquent une collecte depuis des référentiels de dossiers patients"
           ]
         }
       },
@@ -1488,10 +1542,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "Apple prepared to block certificates over an encryption flaw affecting 59 US universities; a Windows Server LDAP signing bypass allows authentication relay."
+            "Apple prepared to block certificates over an encryption flaw affecting 59 US universities, enabling interception",
+            "A Windows Server LDAP signing bypass allows authentication relay against Active Directory"
           ],
           "fr": [
-            "Apple s'apprêtait à bloquer des certificats en raison d'une faille de chiffrement touchant 59 universités américaines ; un contournement de la signature LDAP sous Windows Server permet le relais d'authentification."
+            "Apple s'apprêtait à bloquer des certificats en raison d'une faille de chiffrement touchant 59 universités américaines, permettant l'interception",
+            "Un contournement de la signature LDAP sous Windows Server permet le relais d'authentification contre Active Directory"
           ]
         }
       },
@@ -1506,10 +1562,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "UltraMob was hidden inside the MySupport app on the Apple App Store; Godfather Tech provides fake banking screens for 182 banks."
+            "UltraMob was hidden inside the MySupport network-diagnostics app on the Apple App Store",
+            "Godfather Tech provides fake banking and crypto screens for 182 banks and 38 platforms"
           ],
           "fr": [
-            "UltraMob était caché dans l'application MySupport sur l'App Store ; Godfather Tech fournit de faux écrans bancaires pour 182 banques."
+            "UltraMob était caché dans l'application de diagnostic réseau MySupport sur l'App Store",
+            "Godfather Tech fournit de faux écrans bancaires et crypto pour 182 banques et 38 plateformes"
           ]
         }
       },
@@ -1524,10 +1582,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "UltraMob could activate the iPhone microphone; TZRat records audio and performs live screen capture on Android devices."
+            "UltraMob could activate the iPhone microphone and record surrounding audio",
+            "TZRat records audio and performs live screen capture on compromised Android devices"
           ],
           "fr": [
-            "UltraMob pouvait activer le microphone de l'iPhone ; TZRat enregistre l'audio et capture l'écran en direct sur les appareils Android compromis."
+            "UltraMob pouvait activer le microphone de l'iPhone et enregistrer l'audio environnant",
+            "TZRat enregistre l'audio et capture l'écran en direct sur les appareils Android compromis"
           ]
         }
       },
@@ -1542,10 +1602,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "UltraMob tracked user location from MySupport; TZRat collects location data alongside credentials."
+            "UltraMob tracked user location from the MySupport app",
+            "TZRat collects location data alongside credentials and screen captures"
           ],
           "fr": [
-            "UltraMob suivait la localisation de l'utilisateur depuis MySupport ; TZRat collecte les données de localisation en plus des identifiants."
+            "UltraMob suivait la localisation de l'utilisateur depuis l'application MySupport",
+            "TZRat collecte les données de localisation en plus des identifiants et des captures d'écran"
           ]
         }
       },
@@ -1560,10 +1622,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "UltraMob read WhatsApp messages on some iPhone configurations; Godfather Tech toolkits access protected user data through overlay abuse."
+            "UltraMob read WhatsApp messages on some iPhone configurations",
+            "Godfather Tech toolkits access protected user data through overlay and accessibility abuse"
           ],
           "fr": [
-            "UltraMob lisait les messages WhatsApp sur certaines configurations d'iPhone ; les toolkits Godfather Tech accèdent aux données protégées via superposition et abus des services d'accessibilité."
+            "UltraMob lisait les messages WhatsApp sur certaines configurations d'iPhone",
+            "Les toolkits Godfather Tech accèdent aux données protégées via superposition et abus des services d'accessibilité"
           ]
         }
       },
@@ -1578,10 +1642,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "ByteToBreach deployed a web shell through a file-upload flaw in Kenya's eCitizen portal; the technique follows Apache Axis and Drupal install.php exploitation."
+            "ByteToBreach deployed a web shell through a file-upload flaw in Kenya's eCitizen identity verification base",
+            "The same technique is a standard follow-on to Apache Axis and Drupal install.php exploitation"
           ],
           "fr": [
-            "ByteToBreach a déployé un web shell via une faille de téléversement dans le portail eCitizen au Kenya ; la technique suit l'exploitation d'Apache Axis et de Drupal install.php."
+            "ByteToBreach a déployé un web shell via une faille de téléversement dans la base de vérification d'identité eCitizen au Kenya",
+            "La même technique constitue une suite standard à l'exploitation d'Apache Axis et de Drupal install.php"
           ]
         }
       },
@@ -1596,10 +1662,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "Booba used persistent VPN tunnels and broad firewall rules between a water plant and municipal network."
+            "Booba used persistent VPN tunnels and broad firewall rules between a water plant and municipal network",
+            "The same trust path allowed lateral movement into payroll and billing systems"
           ],
           "fr": [
-            "Booba a utilisé des tunnels VPN persistants et des règles de pare-feu larges entre une usine d'eau et le réseau municipal."
+            "Booba a utilisé des tunnels VPN persistants et des règles de pare-feu larges entre une usine d'eau et le réseau municipal",
+            "Ce même chemin de confiance a permis un mouvement latéral vers les systèmes de paie et de facturation"
           ]
         }
       },
@@ -1614,10 +1682,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "A transcription firm exposed customer data through a misconfigured online storage location; Inception exfiltrated OneDrive and Salesforce content."
+            "A transcription firm exposed customer data through a misconfigured online storage location",
+            "Inception exfiltrated OneDrive and Salesforce content from hospitality and leisure victims"
           ],
           "fr": [
-            "Un prestataire de transcription a exposé des données clients via un espace de stockage en ligne mal configuré ; Inception a exfiltré des contenus OneDrive et Salesforce."
+            "Un prestataire de transcription a exposé des données clients via un espace de stockage en ligne mal configuré",
+            "Inception a exfiltré des contenus OneDrive et Salesforce chez des victimes de l'hôtellerie et des loisirs"
           ]
         }
       },
@@ -1632,10 +1702,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "MopsStealer creates scheduled tasks to persist on developer workstations after side-loading libcurl.dll."
+            "MopsStealer creates scheduled tasks to persist on developer workstations",
+            "Persistence is established after side-loading libcurl.dll through a renamed Notepad++ updater"
           ],
           "fr": [
-            "MopsStealer crée des tâches planifiées pour persister sur les postes de développeurs après le chargement latéral de libcurl.dll."
+            "MopsStealer crée des tâches planifiées pour persister sur les postes de développeurs",
+            "La persistance est établie après le chargement latéral de libcurl.dll via un updater Notepad++ renommé"
           ]
         }
       },
@@ -1650,10 +1722,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "A renamed Notepad++ updater loads a malicious libcurl.dll, adds Defender exclusions and runs MopsStealer as RuntimeBroker.exe."
+            "A renamed copy of the legitimate Notepad++ updater loads a malicious libcurl.dll",
+            "The DLL adds Microsoft Defender exclusions before decrypting and running MopsStealer as RuntimeBroker.exe"
           ],
           "fr": [
-            "Une copie renommée de l'updater Notepad++ charge une libcurl.dll malveillante, ajoute des exclusions Defender et exécute MopsStealer sous le nom RuntimeBroker.exe."
+            "Une copie renommée de l'updater Notepad++ légitime charge une libcurl.dll malveillante",
+            "La DLL ajoute des exclusions Microsoft Defender avant de déchiffrer et d'exécuter MopsStealer sous le nom RuntimeBroker.exe"
           ]
         }
       },
@@ -1668,10 +1742,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "TrojanPony adds Defender exclusions and tampers with AMSI; Binalyze AIR flaws allowed deletion of forensic logs."
+            "TrojanPony adds Defender exclusions and tampers with AMSI before payload execution",
+            "Binalyze AIR flaws allowed deletion of forensic logs and removal of the DFIR agent"
           ],
           "fr": [
-            "TrojanPony ajoute des exclusions Defender et altère l'AMSI ; des failles de Binalyze AIR permettaient la suppression des journaux forensiques."
+            "TrojanPony ajoute des exclusions Defender et altère l'AMSI avant l'exécution de la charge",
+            "Des failles de Binalyze AIR permettaient la suppression des journaux forensiques et le retrait de l'agent DFIR"
           ]
         }
       },
@@ -1686,10 +1762,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "Green Clinic reported historical patient records remaining unavailable, consistent with backup destruction; ransomware playbooks target VSS snapshots."
+            "Green Clinic reported historical patient records remaining unavailable, consistent with backup or archive destruction",
+            "Ransomware playbooks in this period target VSS snapshots and backup services before encryption"
           ],
           "fr": [
-            "Green Clinic signale des dossiers patients historiques toujours indisponibles, cohérent avec une destruction des sauvegardes ; les playbooks rançongiciels ciblent les clichés VSS."
+            "Green Clinic signale des dossiers patients historiques toujours indisponibles, cohérent avec une destruction des sauvegardes ou archives",
+            "Les playbooks rançongiciels de la période ciblent les clichés VSS et les services de sauvegarde avant chiffrement"
           ]
         }
       },
@@ -1704,10 +1782,12 @@
         "severity": "high",
         "context": {
           "en": [
-            "CISA named ARTEX, Cairn, CyberStrikeAI, HexStrike AI and PentAGI as agentic offensive frameworks in active use."
+            "CISA named ARTEX, Cairn, CyberStrikeAI, HexStrike AI and PentAGI as agentic offensive frameworks in active use",
+            "Recorded Future measured ARTEX at 66.5% of validated offensive management panels in November 2026"
           ],
           "fr": [
-            "La CISA cite ARTEX, Cairn, CyberStrikeAI, HexStrike AI et PentAGI comme frameworks offensifs agentiques activement utilisés."
+            "La CISA cite ARTEX, Cairn, CyberStrikeAI, HexStrike AI et PentAGI comme frameworks offensifs agentiques activement utilisés",
+            "Recorded Future mesure ARTEX à 66,5 % des panneaux de gestion offensifs validés en novembre 2026"
           ]
         }
       },
@@ -1722,10 +1802,14 @@
         "severity": "medium",
         "context": {
           "en": [
-            "ByteToBreach used automated reconnaissance; ARTEX hosts performed distributed scanning with roughly 40% infrastructure rotation."
+            "ByteToBreach used automated reconnaissance before exploiting exposed applications",
+            "ARTEX hosts performed distributed scanning with roughly 40% infrastructure rotation week over week",
+            "Ghana's central bank described 'agent swarm' attacks distributing reconnaissance across multiple AI agents"
           ],
           "fr": [
-            "ByteToBreach utilisait une reconnaissance automatisée ; les hôtes ARTEX menaient un balayage distribué avec environ 40 % de rotation d'infrastructure."
+            "ByteToBreach utilisait une reconnaissance automatisée avant d'exploiter des applications exposées",
+            "Les hôtes ARTEX menaient un balayage distribué avec environ 40 % de rotation d'infrastructure d'une semaine à l'autre",
+            "La banque centrale du Ghana a décrit des attaques « agent swarm » répartissant la reconnaissance entre plusieurs agents IA"
           ]
         }
       },
@@ -1740,10 +1824,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "GreedyRat resells bandwidth from more than 100,000 hijacked Android TV boxes through legitimate sharing SDKs."
+            "GreedyRat resells bandwidth from more than 100,000 hijacked Android TV boxes through legitimate sharing SDKs",
+            "Estimated monthly revenue of about RMB 500,000 from bandwidth, ad clicks, proxy resale and cloud phones"
           ],
           "fr": [
-            "GreedyRat revend la bande passante de plus de 100 000 boîtiers Android TV détournés via des SDK de partage légitimes."
+            "GreedyRat revend la bande passante de plus de 100 000 boîtiers Android TV détournés via des SDK de partage légitimes",
+            "Revenus mensuels estimés à environ 500 000 RMB via bande passante, clics publicitaires, revente de proxy et cloud phones"
           ]
         }
       },
@@ -1758,10 +1844,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "Hijacked Android TV devices become residential proxies, exposing corporate IP ranges to abuse reports."
+            "Hijacked Android TV devices become residential proxies, exposing corporate IP ranges to abuse reports",
+            "Cloud phone farms and spoofed MAC/IMEI/GPS values mask the origin of fraudulent activity"
           ],
           "fr": [
-            "Les appareils Android TV détournés deviennent des proxys résidentiels, exposant les plages IP d'entreprise à des signalements d'abus."
+            "Les appareils Android TV détournés deviennent des proxys résidentiels, exposant les plages IP d'entreprise à des signalements d'abus",
+            "Des fermes de cloud phones et des valeurs MAC/IMEI/GPS usurpées masquent l'origine des activités frauduleuses"
           ]
         }
       },
@@ -1776,10 +1864,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "Registration of images.google.com.bd to imitate Google Images; free Blogspot subdomains used as phishing hosts."
+            "Registration of images.google.com.bd to imitate Google Images with a Bangladesh country TLD",
+            "Free Blogspot subdomains such as instagram-jennifer.blogspot.com used as phishing hosts"
           ],
           "fr": [
-            "Enregistrement de images.google.com.bd pour imiter Google Images ; sous-domaines Blogspot gratuits utilisés comme hébergement de phishing."
+            "Enregistrement de images.google.com.bd pour imiter Google Images avec un TLD bangladais",
+            "Sous-domaines Blogspot gratuits comme instagram-jennifer.blogspot.com utilisés comme hébergement de phishing"
           ]
         }
       },
@@ -1794,10 +1884,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "The Hugging Face loader downloaded a native executable decoded in memory; TryCloudflare pages served kit.sh and a.ps1."
+            "The Hugging Face loader downloaded a native executable decoded in memory",
+            "TryCloudflare pages served kit.sh, a.ps1 and verify.cmd from attacker-controlled tunnels"
           ],
           "fr": [
-            "Le loader Hugging Face téléchargeait un exécutable natif décodé en mémoire ; les pages TryCloudflare servaient kit.sh et a.ps1."
+            "Le loader Hugging Face téléchargeait un exécutable natif décodé en mémoire",
+            "Les pages TryCloudflare servaient kit.sh, a.ps1 et verify.cmd depuis des tunnels contrôlés par l'attaquant"
           ]
         }
       },
@@ -1812,10 +1904,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "A Google Forms page was flagged as a credential-collection lure; the FBI warned of public information gathering on startup founders."
+            "A Google Forms page was flagged as a credential-collection lure",
+            "FBI warned that fraudsters gather public information on startup founders before in-person crypto theft"
           ],
           "fr": [
-            "Une page Google Forms a été signalée comme leurre de collecte d'identifiants ; le FBI alerte sur la collecte d'informations publiques sur les fondateurs de startups."
+            "Une page Google Forms a été signalée comme leurre de collecte d'identifiants",
+            "Le FBI alerte sur la collecte d'informations publiques sur les fondateurs de startups avant un vol de crypto en personne"
           ]
         }
       },
@@ -1830,10 +1924,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "The DWP attack left millions of benefit claimants without online access for days; GreedyRat supports DDoS from hijacked Android TV nodes."
+            "The DWP attack left millions of benefit claimants without online access for days",
+            "GreedyRat's command channel supports DDoS launch from hijacked Android TV nodes"
           ],
           "fr": [
-            "L'attaque du DWP a privé des millions de bénéficiaires d'accès en ligne pendant plusieurs jours ; GreedyRat permet de lancer des DDoS depuis les nœuds Android TV détournés."
+            "L'attaque du DWP a privé des millions de bénéficiaires d'accès en ligne pendant plusieurs jours",
+            "Le canal de commande de GreedyRat permet de lancer des DDoS depuis les nœuds Android TV détournés"
           ]
         }
       },
@@ -1848,10 +1944,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "MopsStealer bypasses UAC to gain elevated execution on developer workstations, enabling persistent credential theft."
+            "MopsStealer bypasses UAC to gain elevated execution on developer workstations",
+            "Combined with Defender exclusions, this enables persistent credential theft without admin prompts"
           ],
           "fr": [
-            "MopsStealer contourne l'UAC pour obtenir une exécution élevée sur les postes de développeurs, permettant un vol d'identifiants persistant."
+            "MopsStealer contourne l'UAC pour obtenir une exécution élevée sur les postes de développeurs",
+            "Combiné aux exclusions Defender, cela permet un vol d'identifiants persistant sans invite administrateur"
           ]
         }
       },
@@ -1866,10 +1964,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "FreeBSD-SA-26:103 covers abuse of ptrace to execute system calls inside a target process; HardenedBSD mitigates by default."
+            "FreeBSD-SA-26:103 covers abuse of ptrace to execute system calls inside a target process",
+            "HardenedBSD mitigates by default with security.bsd.unprivileged_proc_debug=0 and hardening.prohibit_ptrace_syscall=1"
           ],
           "fr": [
-            "FreeBSD-SA-26:103 couvre l'abus de ptrace pour exécuter des appels système dans un processus cible ; HardenedBSD atténue par défaut."
+            "FreeBSD-SA-26:103 couvre l'abus de ptrace pour exécuter des appels système dans un processus cible",
+            "HardenedBSD atténue par défaut avec security.bsd.unprivileged_proc_debug=0 et hardening.prohibit_ptrace_syscall=1"
           ]
         }
       },
@@ -1884,10 +1984,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "Defacements were claimed under a fabricated 'Gothic Panda Enterprises' identity; the FBI warned of fraudsters impersonating investors."
+            "Defacements were claimed under a fabricated 'Gothic Panda Enterprises' identity modelled on a Chinese espionage group",
+            "FBI warned of fraudsters impersonating investors and partners to steal cryptocurrency from startup founders"
           ],
           "fr": [
-            "Des défacements ont été revendiqués sous une identité fabriquée, « Gothic Panda Enterprises » ; le FBI alerte sur des fraudeurs usurpant l'identité d'investisseurs."
+            "Des défacements ont été revendiqués sous une identité fabriquée, « Gothic Panda Enterprises », calquée sur un groupe d'espionnage chinois",
+            "Le FBI alerte sur des fraudeurs usurpant l'identité d'investisseurs et de partenaires pour voler des cryptomonnaies à des fondateurs de startups"
           ]
         }
       },
@@ -1902,10 +2004,12 @@
         "severity": "medium",
         "context": {
           "en": [
-            "Fraudsters collect public data on startup founders from funding announcements and social media before in-person cryptocurrency theft."
+            "Fraudsters collect public data on startup founders from funding announcements, conferences and social media",
+            "The collected profile is used to build trust before an in-person cryptocurrency theft"
           ],
           "fr": [
-            "Les fraudeurs collectent des données publiques sur les fondateurs de startups via les annonces de levée de fonds et les réseaux sociaux avant un vol de cryptomonnaies en personne."
+            "Les fraudeurs collectent des données publiques sur les fondateurs de startups via les annonces de levée de fonds, les conférences et les réseaux sociaux",
+            "Le profil collecté sert à établir la confiance avant un vol de cryptomonnaies en personne"
           ]
         }
       }
@@ -1913,8 +2017,8 @@
   },
   "vulnerabilities": {
     "analyse": {
-      "en": "Vulnerability volume peaked at 69 publications on 3 December, and the defining feature is the concentration of exploitable, Internet-facing flaws. Seven entries are in CISA KEV: Rejetto HFS (CVE-2026-61500, weak PRNG enabling admin cookie forgery, FCEB deadline 3 December) and TYPO3 (CVE-2026-125160, deadline 14 December), plus five Mitel MiCollab AWV flaws (CVE-2026-133323, 133303, 133324, 133311, 133275) actively exploited to reach Active Directory. Beyond KEV, three clusters demand immediate action: Java4Shell (CVE-2026-114938, CVSS 9.2) in OpenJDK's hardware-accelerated Base64 decoder affecting Atlassian Bamboo, Bitbucket, Confluence and Jira Data Center; CI/CD and identity infrastructure (TeamCity CVE-2026-136858, PingIDM CVE-2026-80325/80326, Devolutions Server CVE-2026-138114/137601, Nexus Repository CVE-2026-136954/136957/113367); and edge or OT appliances (HPE Networking Central On-Premises with two CVSS 10.0 hardcoded credentials, Honeywell Experion PKS CVE-2026-5431/5432, Cisco Expressway CVE-2026-76466). Active exploitation is confirmed for WP Rocket (CVE-2026-125812), Drupal install.php (CVE-2026-132165/136716), Movable Type (CVE-2026-125615) and React2Shell (CVE-2025-55182), the last having yielded more than 50,000 stolen credentials across 19,000 hosts. Prioritisation must combine KEV membership, EPSS and real exposure rather than CVSS alone.",
-      "fr": "Le volume de vulnérabilités culmine à 69 publications le 3 décembre, et le fait marquant est la concentration de failles exploitables exposées sur Internet. Sept entrées figurent au catalogue KEV : Rejetto HFS (CVE-2026-61500, PRNG faible permettant la forge de cookie administrateur, échéance FCEB au 3 décembre) et TYPO3 (CVE-2026-125160, échéance au 14 décembre), plus cinq failles Mitel MiCollab AWV (CVE-2026-133323, 133303, 133324, 133311, 133275) activement exploitées pour atteindre Active Directory. Au-delà du KEV, trois grappes exigent une action immédiate : Java4Shell (CVE-2026-114938, CVSS 9,2) dans le décodeur Base64 accéléré matériellement d'OpenJDK, affectant Atlassian Bamboo, Bitbucket, Confluence et Jira Data Center ; les infrastructures CI/CD et d'identité (TeamCity CVE-2026-136858, PingIDM CVE-2026-80325/80326, Devolutions Server CVE-2026-138114/137601, Nexus Repository CVE-2026-136954/136957/113367) ; et les appliances de bordure ou OT (HPE Networking Central On-Premises avec deux identifiants codés en dur à 10,0, Honeywell Experion PKS CVE-2026-5431/5432, Cisco Expressway CVE-2026-76466). L'exploitation active est confirmée pour WP Rocket (CVE-2026-125812), Drupal install.php (CVE-2026-132165/136716), Movable Type (CVE-2026-125615) et React2Shell (CVE-2025-55182), ce dernier ayant permis le vol de plus de 50 000 identifiants sur 19 000 hôtes. La priorisation doit combiner appartenance au KEV, EPSS et exposition réelle plutôt que le seul CVSS."
+      "en": "Vulnerability volume peaked at 69 publications on 3 December, and the week's defining feature is not the count but the concentration of exploitable, Internet-facing flaws. Seven entries are in CISA KEV: Rejetto HFS (CVE-2026-61500, weak PRNG enabling admin cookie forgery, FCEB deadline 3 December) and TYPO3 (CVE-2026-125160, deadline 14 December), plus five Mitel MiCollab AWV flaws (CVE-2026-133323, 133303, 133324, 133311, 133275) actively exploited to reach Active Directory. Beyond KEV, three clusters demand immediate action: Java4Shell (CVE-2026-114938, CVSS 9.2) in OpenJDK's hardware-accelerated Base64 decoder affecting Atlassian Bamboo, Bitbucket, Confluence and Jira Data Center; CI/CD and identity infrastructure (TeamCity CVE-2026-136858, PingIDM CVE-2026-80325/80326, Devolutions Server CVE-2026-138114/137601, Nexus Repository CVE-2026-136954/136957/113367); and edge or OT appliances (HPE Networking Central On-Premises with two CVSS 10.0 hardcoded credentials, Honeywell Experion PKS CVE-2026-5431/5432, Cisco Expressway CVE-2026-76466). Active exploitation is confirmed for WP Rocket (CVE-2026-125812), Drupal install.php (CVE-2026-132165/136716), Movable Type (CVE-2026-125615) and React2Shell (CVE-2025-55182), the last having yielded more than 50,000 stolen credentials across 19,000 hosts. Prioritisation must combine KEV membership, EPSS and real exposure rather than CVSS alone.",
+      "fr": "Le volume de vulnérabilités culmine à 69 publications le 3 décembre, et le fait marquant de la semaine n'est pas le décompte mais la concentration de failles exploitables exposées sur Internet. Sept entrées figurent au catalogue KEV : Rejetto HFS (CVE-2026-61500, PRNG faible permettant la forge de cookie administrateur, échéance FCEB au 3 décembre) et TYPO3 (CVE-2026-125160, échéance au 14 décembre), plus cinq failles Mitel MiCollab AWV (CVE-2026-133323, 133303, 133324, 133311, 133275) activement exploitées pour atteindre Active Directory. Au-delà du KEV, trois grappes exigent une action immédiate : Java4Shell (CVE-2026-114938, CVSS 9,2) dans le décodeur Base64 accéléré matériellement d'OpenJDK, affectant Atlassian Bamboo, Bitbucket, Confluence et Jira Data Center ; les infrastructures CI/CD et d'identité (TeamCity CVE-2026-136858, PingIDM CVE-2026-80325/80326, Devolutions Server CVE-2026-138114/137601, Nexus Repository CVE-2026-136954/136957/113367) ; et les appliances de bordure ou OT (HPE Networking Central On-Premises avec deux identifiants codés en dur à 10,0, Honeywell Experion PKS CVE-2026-5431/5432, Cisco Expressway CVE-2026-76466). L'exploitation active est confirmée pour WP Rocket (CVE-2026-125812), Drupal install.php (CVE-2026-132165/136716), Movable Type (CVE-2026-125615) et React2Shell (CVE-2025-55182), ce dernier ayant permis le vol de plus de 50 000 identifiants sur 19 000 hôtes. La priorisation doit combiner appartenance au KEV, EPSS et exposition réelle plutôt que le seul CVSS."
     },
     "list": [
       {
@@ -2951,12 +3055,14 @@
         "en": [
           "Device-to-email mappings",
           "Mobile advertising identifiers",
-          "Hashed email addresses"
+          "Hashed email addresses",
+          "Marketing export datasets"
         ],
         "fr": [
           "Mappings appareil-email",
           "Identifiants publicitaires mobiles",
-          "Adresses e-mail hachées"
+          "Adresses e-mail hachées",
+          "Jeux d'export marketing"
         ]
       },
       "threat_actor": "n0n",
@@ -2970,20 +3076,22 @@
       "records_count": 153000000,
       "data_types": {
         "en": [
-          "Driver's licence scans",
+          "Driver's licence scans (front, back, infrared, ultraviolet)",
           "Full name",
           "Date of birth",
           "Address",
           "Licence number",
-          "Photograph"
+          "Photograph",
+          "Verification metadata"
         ],
         "fr": [
-          "Scans de permis de conduire",
+          "Scans de permis de conduire (recto, verso, infrarouge, ultraviolet)",
           "Nom complet",
           "Date de naissance",
           "Adresse",
           "Numéro de permis",
-          "Photographie"
+          "Photographie",
+          "Métadonnées de vérification"
         ]
       },
       "threat_actor": null,
@@ -3000,13 +3108,15 @@
           "Protected health information",
           "Medical records",
           "Insurance information",
-          "Billing data"
+          "Billing data",
+          "Government identifiers"
         ],
         "fr": [
           "Informations de santé protégées",
           "Dossiers médicaux",
           "Informations d'assurance",
-          "Données de facturation"
+          "Données de facturation",
+          "Identifiants gouvernementaux"
         ]
       },
       "threat_actor": null,
@@ -3044,13 +3154,17 @@
           "Patient records",
           "Prescriptions",
           "Medical images",
-          "Identity and contact data"
+          "DXCare documents",
+          "Identity and contact data",
+          "Health and administrative data"
         ],
         "fr": [
           "Fiches patients",
           "Prescriptions",
           "Images médicales",
-          "Données d'identité et de contact"
+          "Documents DXCare",
+          "Données d'identité et de contact",
+          "Données de santé et administratives"
         ]
       },
       "threat_actor": "ScarlettGroup",
@@ -3108,11 +3222,13 @@
         "en": [
           "Personal data",
           "Health data",
+          "Plan administrative information",
           "Claims data"
         ],
         "fr": [
           "Données personnelles",
           "Données de santé",
+          "Informations administratives de plan",
           "Données de réclamation"
         ]
       },
@@ -3130,12 +3246,24 @@
           "Email addresses",
           "Names",
           "Phone numbers",
+          "Care providers",
+          "Health insurers",
+          "Appointment dates",
+          "Survey responses",
+          "Patient reviews",
+          "Support tickets",
           "Health data"
         ],
         "fr": [
           "Adresses e-mail",
           "Noms",
           "Numéros de téléphone",
+          "Prestataires de soins",
+          "Assureurs santé",
+          "Dates de rendez-vous",
+          "Réponses à des enquêtes",
+          "Avis de patients",
+          "Tickets de support",
           "Données de santé"
         ]
       },
@@ -3152,15 +3280,19 @@
         "en": [
           "Names",
           "Contact details",
-          "Medical records",
+          "Medical and clinical records",
           "Health insurance information",
+          "Billing and financial account data",
+          "Driver's licence numbers",
           "Social Security numbers"
         ],
         "fr": [
           "Noms",
           "Coordonnées",
-          "Dossiers médicaux",
+          "Dossiers médicaux et cliniques",
           "Informations d'assurance maladie",
+          "Données de facturation et de comptes financiers",
+          "Numéros de permis de conduire",
           "Numéros de sécurité sociale"
         ]
       },
@@ -3177,13 +3309,17 @@
         "en": [
           "Customer identities",
           "Contact details",
-          "Payment metadata",
+          "Payment metadata for 39,292 customers",
+          "Email addresses (customers and employees)",
+          "Phone numbers",
           "Internal AWS S3, GitHub, Confluence and Jira data"
         ],
         "fr": [
           "Identités clients",
           "Coordonnées",
-          "Métadonnées de paiement",
+          "Métadonnées de paiement pour 39 292 clients",
+          "Adresses e-mail (clients et employés)",
+          "Numéros de téléphone",
           "Données internes AWS S3, GitHub, Confluence et Jira"
         ]
       },
@@ -3201,13 +3337,19 @@
           "Card numbers (PAN)",
           "Expiry dates",
           "CVV cryptograms",
-          "Cardholder names"
+          "Cardholder names and contact details",
+          "Customer email addresses",
+          "Sales exports",
+          "AI agent activity logs"
         ],
         "fr": [
           "Numéros de carte (PAN)",
           "Dates d'expiration",
           "Cryptogrammes CVV",
-          "Noms des titulaires"
+          "Noms et coordonnées des titulaires",
+          "Adresses e-mail clients",
+          "Exports de ventes",
+          "Journaux d'activité d'agents IA"
         ]
       },
       "threat_actor": null,
@@ -3224,13 +3366,15 @@
           "Email addresses",
           "Account identifiers",
           "Pseudonyms",
-          "Password hashes"
+          "Password hashes",
+          "Registration metadata"
         ],
         "fr": [
           "Adresses e-mail",
           "Identifiants de compte",
           "Pseudonymes",
-          "Empreintes de mots de passe"
+          "Empreintes de mots de passe",
+          "Métadonnées d'inscription"
         ]
       },
       "threat_actor": null,
@@ -3245,11 +3389,11 @@
       "data_types": {
         "en": [
           "Email addresses",
-          "Names"
+          "Names (for about 20% of addresses)"
         ],
         "fr": [
           "Adresses e-mail",
-          "Noms"
+          "Noms (pour environ 20 % des adresses)"
         ]
       },
       "threat_actor": null,
@@ -3263,11 +3407,11 @@
       "records_count": 500000,
       "data_types": {
         "en": [
-          "School tablet user data",
+          "School tablet user data (students, possibly staff and parents)",
           "Scope not yet confirmed"
         ],
         "fr": [
-          "Données des utilisateurs de tablettes scolaires",
+          "Données des utilisateurs de tablettes scolaires (élèves, éventuellement personnels et parents)",
           "Périmètre non encore confirmé"
         ]
       },
@@ -3323,15 +3467,25 @@
           "Patient names",
           "Dates of birth",
           "NHS numbers",
-          "Contact details",
-          "Prescription history"
+          "Email addresses",
+          "Phone numbers",
+          "Addresses and postcodes",
+          "Care accounts",
+          "CRM contacts",
+          "GP information",
+          "Order and prescription history"
         ],
         "fr": [
           "Noms de patients",
           "Dates de naissance",
           "Numéros NHS",
-          "Coordonnées",
-          "Historique de prescriptions"
+          "Adresses e-mail",
+          "Numéros de téléphone",
+          "Adresses et codes postaux",
+          "Comptes de soins",
+          "Contacts CRM",
+          "Informations sur les médecins traitants",
+          "Historique de commandes et de prescriptions"
         ]
       },
       "threat_actor": null,
@@ -3347,14 +3501,18 @@
         "en": [
           "Names",
           "Contact details",
-          "Medical device information",
-          "Treatment data"
+          "Dates of birth",
+          "Medical device information (serial numbers)",
+          "Treatment data",
+          "Government identifiers and financial account data for a limited number of people"
         ],
         "fr": [
           "Noms",
           "Coordonnées",
-          "Informations sur les dispositifs médicaux",
-          "Données de traitement"
+          "Dates de naissance",
+          "Informations sur les dispositifs médicaux (numéros de série)",
+          "Données de traitement",
+          "Identifiants gouvernementaux et données de comptes financiers pour un nombre limité de personnes"
         ]
       },
       "threat_actor": null,
@@ -3370,12 +3528,14 @@
         "en": [
           "Export licence data",
           "Applicant company information",
-          "Applicant personal data"
+          "Applicant personal data",
+          "Commercial and regulatory documentation"
         ],
         "fr": [
           "Données de licences d'exportation",
           "Informations sur les entreprises déclarantes",
-          "Données personnelles des demandeurs"
+          "Données personnelles des demandeurs",
+          "Documentation commerciale et réglementaire"
         ]
       },
       "threat_actor": null,
@@ -3390,13 +3550,21 @@
       "data_types": {
         "en": [
           "Names",
+          "Postal addresses",
           "Email addresses",
+          "Phone and fax numbers",
+          "Last four card digits and expiry dates",
+          "Billing addresses",
           "Customer AWS API keys",
           "Unsalted SHA-256 password hashes"
         ],
         "fr": [
           "Noms",
+          "Adresses postales",
           "Adresses e-mail",
+          "Numéros de téléphone et de fax",
+          "Quatre derniers chiffres de carte et dates d'expiration",
+          "Adresses de facturation",
           "Clés API AWS clients",
           "Hachages SHA-256 non salés de mots de passe"
         ]
@@ -3412,16 +3580,24 @@
       "records_count": 10800,
       "data_types": {
         "en": [
-          "Internal meeting recordings",
+          "Internal meeting recordings and videos",
           "Employee names",
-          "Source code",
-          "Data lake configurations"
+          "Chat logs",
+          "Compensation and PII data",
+          "Go and TypeScript source code",
+          "Data lake configurations",
+          "Brand strategy documents",
+          "Personal photos and videos"
         ],
         "fr": [
-          "Enregistrements de réunions internes",
+          "Enregistrements et vidéos de réunions internes",
           "Noms d'employés",
-          "Code source",
-          "Configurations de lac de données"
+          "Journaux de discussion",
+          "Données de rémunération et PII",
+          "Code source Go et TypeScript",
+          "Configurations de lac de données",
+          "Documents de stratégie de marque",
+          "Photos et vidéos personnelles"
         ]
       },
       "threat_actor": null,
@@ -3541,13 +3717,15 @@
           "Names",
           "Business phone numbers",
           "Business email addresses",
-          "Agenda documents"
+          "Agenda documents",
+          "System registration data"
         ],
         "fr": [
           "Noms",
           "Numéros de téléphone professionnels",
           "Adresses e-mail professionnelles",
-          "Documents d'ordre du jour"
+          "Documents d'ordre du jour",
+          "Données d'inscription aux systèmes"
         ]
       },
       "threat_actor": null,
@@ -3587,13 +3765,15 @@
           "Student names",
           "Email addresses",
           "Account identifiers",
-          "Institution affiliation"
+          "Institution affiliation",
+          "Submission metadata"
         ],
         "fr": [
           "Noms d'étudiants",
           "Adresses e-mail",
           "Identifiants de compte",
-          "Établissement de rattachement"
+          "Établissement de rattachement",
+          "Métadonnées de soumission"
         ]
       },
       "threat_actor": null,
@@ -3665,8 +3845,8 @@
       ]
     },
     "narrative": {
-      "en": "- **Healthcare & Life Sciences:** CHU de Bordeaux confirmed theft of patient record data after ScarlettGroup claimed 1.1 TB including ~4 million patient records, 71 million prescriptions and 23 million medical images; Shivam Medisoft confirmed an extortion demand over 13.6 million alleged patient records; LifeStance Health (1,683,676), Prism Medical Products (1,326,066), Pacific Blue Cross (1,700,000), Fittleworth Medical (185,491) and Boston Scientific (177,789) all disclosed exposures, while US HHS OCR recorded 660 breaches covering 91.3 million individuals in 2026.\n- **Government & Defense:** ByteToBreach claimed 740 GB from Kenya's eCitizen portal including KYC documents for 32,128,394 people; Global Affairs Canada confirmed a breach of its NEXCOL military export permit system with ~125,000 files; the US Air Force Cloud One platform was accessed; Cook County Circuit Court and the Alabama pension system went offline; the Czech citizen portal, Andorran police site and Porto municipal council were defaced under a fabricated 'Gothic Panda' identity.\n- **Finance:** Osaic Wealth exposed 3,336,120 clients' SSNs and account numbers; BRED Banque Populaire suspended its website and app after an attack; Buda crypto exchange lost 190,000 customer records to a guessed password; NH Investment & Securities (5,102) and Korea Exchange/KOFIA (154) disclosed exposures; three payment processors leaked 737,793 structurally valid card numbers, 184,965 with CVV.\n- **Critical Infrastructure & Industry:** JERA, Japan's largest power producer, confirmed unauthorised access; TGR-STA-1128 targeted US water PLCs and UK energy HMIs for 18 months; French authorities attributed October refrigeration attacks (~700 sites, at least 15 fires) to the IRGC's Shahid Kaveh unit; Honeywell Experion PKS carried two CVSS 8.1 flaws.\n- **Technology & Telecom:** easyDNS exposed customer AWS keys and 28,941 unsalted SHA-256 hashes; GoDaddy had ~37.5 GB claimed including source code and data-lake configurations; IIJ exposed 309,342 ISP mail credentials; Docker Sandboxes (CVE-2026-136998) leaked AI API keys; TrojanPony poisoned 487 GitHub repositories; RubyGems patched a CVSS 9.0 regexp injection.\n- **Retail, Hospitality & Consumer:** Inception claimed Delta Air Lines (144 GB, 138,594 passports, 1.16 million SkyMiles IDs), Hilton (~101 GB), Vail Resorts (270 GB) and Texas Roadhouse (70 GB, 57 million orders); New Balance Japan exposed 3.74 million records via KARTE; McDonald's had 781,014 customers claimed; Bazaarvoice exposed HEMA, dm, Hornbach and Noel Leeming customer data.\n- **Education & Research:** Turnitin confirmed student data exposure and was reportedly accessed for 54 days; College Board took CSS Profile offline after unauthorised password changes; COM Network exposed data on ~500,000 French school tablet users; PowerSchool litigation continued over student data.\n- **Geopolitical significance:** The period marks the formal recognition of AI-enabled offence by CISA, the FBI and the UK NCSC, alongside the first EU enforcement of AI Act prohibitions on nudification systems. Iran-linked cyber-physical operations against water and refrigeration, Chinese-nexus agentic intrusions against a European telecom operator, and Russian proxy-based influence operations together show that critical infrastructure, identity data and information integrity are now contested on the same operational timeline.",
-      "fr": "- **Santé et sciences de la vie :** le CHU de Bordeaux a confirmé le vol de données de dossiers patients après la revendication de ScarlettGroup portant sur 1,1 To, dont ~4 millions de fiches patients, 71 millions de prescriptions et 23 millions d'images médicales ; Shivam Medisoft a confirmé une demande d'extorsion sur 13,6 millions de dossiers patients allégués ; LifeStance Health (1 683 676), Prism Medical Products (1 326 066), Pacific Blue Cross (1 700 000), Fittleworth Medical (185 491) et Boston Scientific (177 789) ont divulgué des expositions, tandis que le HHS OCR américain recense 660 violations couvrant 91,3 millions de personnes en 2026.\n- **Gouvernement et défense :** ByteToBreach revendique 740 Go issus du portail kényan eCitizen, dont des documents KYC de 32 128 394 personnes ; Affaires mondiales Canada confirme une brèche dans son portail NEXCOL de permis d'exportation militaire avec ~125 000 fichiers ; la plateforme Cloud One de l'US Air Force a été accédée ; la Cour de circuit du comté de Cook et le système de retraite de l'Alabama ont été mis hors ligne ; le portail citoyen tchèque, le site de la police andorrane et le conseil municipal de Porto ont été défacés sous une identité fabriquée « Gothic Panda ».\n- **Finance :** Osaic Wealth a exposé les numéros de sécurité sociale et de comptes de 3 336 120 clients ; BRED Banque Populaire a suspendu son site et son application après une attaque ; la plateforme Buda a perdu 190 000 dossiers clients à cause d'un mot de passe deviné ; NH Investment & Securities (5 102) et Korea Exchange/KOFIA (154) ont divulgué des expositions ; trois processeurs de paiement ont laissé fuiter 737 793 numéros de carte structurellement valides, dont 184 965 avec CVV.\n- **Infrastructures critiques et industrie :** JERA, premier producteur d'électricité japonais, a confirmé un accès non autorisé ; TGR-STA-1128 a ciblé pendant 18 mois des automates d'eau américains et des HMI du secteur énergétique britannique ; les autorités françaises ont attribué les attaques d'octobre contre la réfrigération (~700 sites, au moins 15 incendies) à l'unité Shahid Kaveh de l'IRGC ; Honeywell Experion PKS présentait deux failles à 8,1.\n- **Technologie et télécoms :** easyDNS a exposé des clés AWS clients et 28 941 hachages SHA-256 non salés ; GoDaddy a fait l'objet d'une revendication de ~37,5 Go incluant du code source et des configurations de lac de données ; IIJ a exposé 309 342 identifiants de messagerie ; Docker Sandboxes (CVE-2026-136998) a fuité des clés API d'IA ; TrojanPony a empoisonné 487 dépôts GitHub ; RubyGems a corrigé une injection regexp à 9,0.\n- **Commerce, hôtellerie et consommation :** Inception revendique Delta Air Lines (144 Go, 138 594 passeports, 1,16 million d'identifiants SkyMiles), Hilton (~101 Go), Vail Resorts (270 Go) et Texas Roadhouse (70 Go, 57 millions de commandes) ; New Balance Japan a exposé 3,74 millions d'enregistrements via KARTE ; McDonald's a 781 014 clients revendiqués ; Bazaarvoice a exposé les données clients de HEMA, dm, Hornbach et Noel Leeming.\n- **Éducation et recherche :** Turnitin a confirmé l'exposition de données d'étudiants et aurait été accédé pendant 54 jours ; College Board a mis hors ligne CSS Profile après des changements de mot de passe non autorisés ; COM Network a exposé les données d'environ 500 000 utilisateurs de tablettes scolaires françaises ; le contentieux PowerSchool se poursuit sur les données d'élèves.\n- **Portée géopolitique :** la période marque la reconnaissance officielle de l'offensive assistée par IA par la CISA, le FBI et le NCSC britannique, parallèlement à la première application des interdictions de l'AI Act sur les systèmes de nudification. Les opérations cyber-physiques liées à l'Iran contre l'eau et la réfrigération, les intrusions agentiques sinophones contre un opérateur télécom européen et les opérations d'influence russes via des proxys montrent que les infrastructures critiques, les données d'identité et l'intégrité de l'information sont désormais contestées sur la même temporalité opérationnelle."
+      "en": "- **Healthcare & Life Sciences:** CHU de Bordeaux confirmed theft of patient record data after ScarlettGroup claimed 1.1 TB including ~4 million patient records, 71 million prescriptions and 23 million medical images; Shivam Medisoft confirmed an extortion demand over 13.6 million alleged patient records; LifeStance Health (1,683,676), Prism Medical Products (1,326,066), Pacific Blue Cross (1,700,000), Fittleworth Medical (185,491) and Boston Scientific (177,789) all disclosed exposures, while US HHS OCR recorded 660 breaches covering 91.3 million individuals in 2026.\n- **Government & Defense:** ByteToBreach claimed 740 GB from Kenya's eCitizen portal including KYC documents for 32,128,394 people; Global Affairs Canada confirmed a breach of its NEXCOL military export permit system with ~125,000 files; the US Air Force Cloud One platform was accessed; Cook County Circuit Court and the Alabama pension system went offline; the Czech citizen portal, Andorran police site and Porto municipal council were defaced under a fabricated 'Gothic Panda' identity.\n- **Finance:** Osaic Wealth exposed 3,336,120 clients' SSNs and account numbers; BRED Banque Populaire suspended its website and app after an attack; Buda crypto exchange lost 190,000 customer records to a guessed password; NH Investment & Securities (5,102) and Korea Exchange/KOFIA (154) disclosed exposures; three payment processors leaked 737,793 structurally valid card numbers, 184,965 with CVV.\n- **Critical Infrastructure & Industry:** JERA, Japan's largest power producer, confirmed unauthorised access; TGR-STA-1128 targeted US water PLCs and UK energy HMIs for 18 months; French authorities attributed October refrigeration attacks (~700 sites, at least 15 fires) to the IRGC's Shahid Kaveh unit; Honeywell Experion PKS carried two CVSS 8.1 flaws.\n- **Technology & Telecom:** easyDNS exposed customer AWS keys and 28,941 unsalted SHA-256 hashes; GoDaddy had ~37.5 GB claimed including source code and data-lake configurations; IIJ exposed 309,342 ISP mail credentials; Docker Sandboxes (CVE-2026-136998) leaked AI API keys; TrojanPony poisoned 487 GitHub repositories; RubyGems patched a CVSS 9.0 regexp injection.\n- **Retail, Hospitality & Consumer:** Inception claimed Delta Air Lines (144 GB, 138,594 passports, 1.16 million SkyMiles IDs), Hilton (~101 GB), Vail Resorts (270 GB) and Texas Roadhouse (70 GB, 57 million orders); New Balance Japan exposed 3.74 million records via KARTE; McDonald's had 781,014 customers claimed; Bazaarvoice exposed HEMA, dm, Hornbach and Noel Leeming customer data.\n- **Education & Research:** Turnitin confirmed student data exposure and was reportedly accessed for 54 days; College Board took CSS Profile offline after unauthorised password changes; COM Network exposed data on ~500,000 French school tablet users; PowerSchool litigation continued over student data.\n- **Geopolitical significance:** The week marks the formal recognition of AI-enabled offence by CISA, the FBI and the UK NCSC, alongside the first EU enforcement of AI Act prohibitions on nudification systems. Iran-linked cyber-physical operations against water and refrigeration, Chinese-nexus agentic intrusions against a European telecom operator, and Russian proxy-based influence operations together show that critical infrastructure, identity data and information integrity are now contested on the same operational timeline.",
+      "fr": "- **Santé et sciences de la vie :** le CHU de Bordeaux a confirmé le vol de données de dossiers patients après la revendication de ScarlettGroup portant sur 1,1 To, dont ~4 millions de fiches patients, 71 millions de prescriptions et 23 millions d'images médicales ; Shivam Medisoft a confirmé une demande d'extorsion sur 13,6 millions de dossiers patients allégués ; LifeStance Health (1 683 676), Prism Medical Products (1 326 066), Pacific Blue Cross (1 700 000), Fittleworth Medical (185 491) et Boston Scientific (177 789) ont divulgué des expositions, tandis que le HHS OCR américain recense 660 violations couvrant 91,3 millions de personnes en 2026.\n- **Gouvernement et défense :** ByteToBreach revendique 740 Go issus du portail kényan eCitizen, dont des documents KYC de 32 128 394 personnes ; Affaires mondiales Canada confirme une brèche dans son portail NEXCOL de permis d'exportation militaire avec ~125 000 fichiers ; la plateforme Cloud One de l'US Air Force a été accédée ; la Cour de circuit du comté de Cook et le système de retraite de l'Alabama ont été mis hors ligne ; le portail citoyen tchèque, le site de la police andorrane et le conseil municipal de Porto ont été défacés sous une identité fabriquée « Gothic Panda ».\n- **Finance :** Osaic Wealth a exposé les numéros de sécurité sociale et de comptes de 3 336 120 clients ; BRED Banque Populaire a suspendu son site et son application après une attaque ; la plateforme Buda a perdu 190 000 dossiers clients à cause d'un mot de passe deviné ; NH Investment & Securities (5 102) et Korea Exchange/KOFIA (154) ont divulgué des expositions ; trois processeurs de paiement ont laissé fuiter 737 793 numéros de carte structurellement valides, dont 184 965 avec CVV.\n- **Infrastructures critiques et industrie :** JERA, premier producteur d'électricité japonais, a confirmé un accès non autorisé ; TGR-STA-1128 a ciblé pendant 18 mois des automates d'eau américains et des HMI du secteur énergétique britannique ; les autorités françaises ont attribué les attaques d'octobre contre la réfrigération (~700 sites, au moins 15 incendies) à l'unité Shahid Kaveh de l'IRGC ; Honeywell Experion PKS présentait deux failles à 8,1.\n- **Technologie et télécoms :** easyDNS a exposé des clés AWS clients et 28 941 hachages SHA-256 non salés ; GoDaddy a fait l'objet d'une revendication de ~37,5 Go incluant du code source et des configurations de lac de données ; IIJ a exposé 309 342 identifiants de messagerie ; Docker Sandboxes (CVE-2026-136998) a fuité des clés API d'IA ; TrojanPony a empoisonné 487 dépôts GitHub ; RubyGems a corrigé une injection regexp à 9,0.\n- **Commerce, hôtellerie et consommation :** Inception revendique Delta Air Lines (144 Go, 138 594 passeports, 1,16 million d'identifiants SkyMiles), Hilton (~101 Go), Vail Resorts (270 Go) et Texas Roadhouse (70 Go, 57 millions de commandes) ; New Balance Japan a exposé 3,74 millions d'enregistrements via KARTE ; McDonald's a 781 014 clients revendiqués ; Bazaarvoice a exposé les données clients de HEMA, dm, Hornbach et Noel Leeming.\n- **Éducation et recherche :** Turnitin a confirmé l'exposition de données d'étudiants et aurait été accédé pendant 54 jours ; College Board a mis hors ligne CSS Profile après des changements de mot de passe non autorisés ; COM Network a exposé les données d'environ 500 000 utilisateurs de tablettes scolaires françaises ; le contentieux PowerSchool se poursuit sur les données d'élèves.\n- **Portée géopolitique :** la semaine marque la reconnaissance officielle de l'offensive assistée par IA par la CISA, le FBI et le NCSC britannique, parallèlement à la première application des interdictions de l'AI Act sur les systèmes de nudification. Les opérations cyber-physiques liées à l'Iran contre l'eau et la réfrigération, les intrusions agentiques sinophones contre un opérateur télécom européen et les opérations d'influence russes via des proxys montrent que les infrastructures critiques, les données d'identité et l'intégrité de l'information sont désormais contestées sur la même temporalité opérationnelle."
     }
   },
   "trends": {
@@ -3724,11 +3904,11 @@
       "en": [
         {
           "title": "Close the KEV backlog within 72 hours",
-          "detail": "Seven entries in this period are in CISA KEV: Rejetto HFS (CVE-2026-61500, FCEB deadline 3 December), TYPO3 (CVE-2026-125160, deadline 14 December) and five Mitel MiCollab AWV flaws (CVE-2026-133323, 133303, 133324, 133311, 133275) actively exploited to reach Active Directory. Mandate a 72-hour remediation SLA for KEV-listed and CVSS >= 9.0 vulnerabilities on Internet-facing assets, with automatic escalation to the CISO on breach. The risk mitigated is domain-wide compromise from a single unpatched collaboration or file-transfer appliance, as seen with MiCollab where stored directory credentials enable a fast pivot to the domain controller."
+          "detail": "Seven entries in this week's corpus are in CISA KEV: Rejetto HFS (CVE-2026-61500, FCEB deadline 3 December), TYPO3 (CVE-2026-125160, deadline 14 December) and five Mitel MiCollab AWV flaws (CVE-2026-133323, 133303, 133324, 133311, 133275) actively exploited to reach Active Directory. Mandate a 72-hour remediation SLA for KEV-listed and CVSS >= 9.0 vulnerabilities on Internet-facing assets, with automatic escalation to the CISO on breach. The risk mitigated is domain-wide compromise from a single unpatched collaboration or file-transfer appliance, as seen with MiCollab where stored directory credentials enable a fast pivot to the domain controller."
         },
         {
           "title": "Treat identity data as the primary loss driver",
-          "detail": "The largest exposures are identity-centric: 153 million driver's licence images via the Nexus service, 596 million records claimed against TransUnion, 13.6 million patient records at Shivam Medisoft and roughly 4 million at CHU de Bordeaux. Apply data minimisation and retention limits to identity documents, stop storing full licence or passport images where verification can be delegated to a certified provider, and require encryption at rest with per-tenant key separation from identity-verification vendors. The risk mitigated is mass identity fraud and the litigation exposure illustrated by the Dutch foundation seeking at least EUR 500 per victim from Odido."
+          "detail": "This week's largest exposures are identity-centric: 153 million driver's licence images via the Nexus service, 596 million records claimed against TransUnion, 13.6 million patient records at Shivam Medisoft and roughly 4 million at CHU de Bordeaux. Apply data minimisation and retention limits to identity documents, stop storing full licence or passport images where verification can be delegated to a certified provider, and require encryption at rest with per-tenant key separation from identity-verification vendors. The risk mitigated is mass identity fraud and the litigation exposure illustrated by the Dutch foundation seeking at least EUR 500 per victim from Odido."
         },
         {
           "title": "Assume machine-speed attacks in detection design",
@@ -3750,11 +3930,11 @@
       "fr": [
         {
           "title": "Résorber le stock KEV sous 72 heures",
-          "detail": "Sept entrées de la période figurent au catalogue KEV : Rejetto HFS (CVE-2026-61500, échéance FCEB au 3 décembre), TYPO3 (CVE-2026-125160, échéance au 14 décembre) et cinq failles Mitel MiCollab AWV (CVE-2026-133323, 133303, 133324, 133311, 133275) activement exploitées pour atteindre Active Directory. Imposer un SLA de remédiation de 72 heures pour les vulnérabilités listées KEV et de score CVSS >= 9,0 sur les actifs exposés à Internet, avec escalade automatique au RSSI en cas de dépassement. Le risque mitigé est la compromission de tout le domaine depuis une seule appliance de collaboration ou de transfert non corrigée, comme sur MiCollab où les identifiants d'annuaire stockés permettent un pivot rapide vers le contrôleur de domaine."
+          "detail": "Sept entrées du corpus de la semaine figurent au catalogue KEV : Rejetto HFS (CVE-2026-61500, échéance FCEB au 3 décembre), TYPO3 (CVE-2026-125160, échéance au 14 décembre) et cinq failles Mitel MiCollab AWV (CVE-2026-133323, 133303, 133324, 133311, 133275) activement exploitées pour atteindre Active Directory. Imposer un SLA de remédiation de 72 heures pour les vulnérabilités listées KEV et de score CVSS >= 9,0 sur les actifs exposés à Internet, avec escalade automatique au RSSI en cas de dépassement. Le risque mitigé est la compromission de tout le domaine depuis une seule appliance de collaboration ou de transfert non corrigée, comme sur MiCollab où les identifiants d'annuaire stockés permettent un pivot rapide vers le contrôleur de domaine."
         },
         {
           "title": "Traiter les données d'identité comme le principal facteur de perte",
-          "detail": "Les plus grandes expositions sont centrées sur l'identité : 153 millions d'images de permis via le service Nexus, 596 millions d'enregistrements revendiqués contre TransUnion, 13,6 millions de dossiers patients chez Shivam Medisoft et environ 4 millions au CHU de Bordeaux. Appliquer la minimisation et des limites de rétention aux documents d'identité, cesser de stocker des images complètes de permis ou de passeports lorsque la vérification peut être déléguée à un prestataire certifié, et exiger le chiffrement au repos avec séparation des clés par locataire chez les fournisseurs de vérification d'identité. Le risque mitigé est la fraude massive à l'identité et l'exposition contentieuse illustrée par la fondation néerlandaise réclamant au moins 500 euros par victime à Odido."
+          "detail": "Les plus grandes expositions de la semaine sont centrées sur l'identité : 153 millions d'images de permis via le service Nexus, 596 millions d'enregistrements revendiqués contre TransUnion, 13,6 millions de dossiers patients chez Shivam Medisoft et environ 4 millions au CHU de Bordeaux. Appliquer la minimisation et des limites de rétention aux documents d'identité, cesser de stocker des images complètes de permis ou de passeports lorsque la vérification peut être déléguée à un prestataire certifié, et exiger le chiffrement au repos avec séparation des clés par locataire chez les fournisseurs de vérification d'identité. Le risque mitigé est la fraude massive à l'identité et l'exposition contentieuse illustrée par la fondation néerlandaise réclamant au moins 500 euros par victime à Odido."
         },
         {
           "title": "Concevoir la détection pour des attaques à vitesse machine",
