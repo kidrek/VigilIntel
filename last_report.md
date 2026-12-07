@@ -7,24 +7,24 @@
   * [Synthèse des violations de données](#synthese-des-violations-de-donnees)
   * [Synthèse des vulnérabilités critiques](#synthese-des-vulnerabilites-critiques)
 * [Articles](#articles)
-  * [Possible Phishing 🎣  on: ⚠️hxxps[:]//us10[.]campaign-archive[.]com/?u=9415467c8c627102ea990f63e&id=c5829768b8  🧬 Analysis at: https://urldna.io/scan/6b1489823b775000080d88b9 #cybersecurity #phishing #infosec #urldna #scam #infosec](#possible-phishing-on-hxxpsus10campaign-archivecomu9415467c8c627102ea990f63eidc5829768b8-analysis-at-httpsurldnaioscan6b1489823b775000080d88b9-cybersecurity-phishing-infosec-urldna-scam-infosec)
-  * [Les rumeurs de cryptographie deviennent plus précises https://www.johndcook.com/blog/2026/12/05/dlp-attack/Commentaires : https://news.ycombinator.com/item?id=50777765#HackerNews #Cryptography #Cryptanalysis #DiscreteLogarithm #InfoSec #HackerNews](#les-rumeurs-de-cryptographie-deviennent-plus-precises-httpswwwjohndcookcomblog20261205dlp-attackcommentaires-httpsnewsycombinatorcomitemid50777765hackernews-cryptography-cryptanalysis-discretelogarithm-infosec-hackernews)
-  * [Rien n'est cassé. Tout a changé.Il n'existe toujours aucune preuve publique que RSA 2048 est cassé. Une véritable cassure prend quelques secondes à prouver. Tant que personne ne la montre, une affirmation n'est qu'une affirmation.Notre nouveau livre blanc donne aux conseils d'administration une échelle à six niveaux pour distinguer la rumeur de la preuve, et demande ce que cela signifie pour les usines, où les contrôleurs actuels fonctionnent jusqu'en 2046. https://neofelislabs.co.uk/insights/trust-after-the-lock#PostQuantum #Cryptography #InfoSec #Manufacturing #OTSecurity](#rien-nest-casse-tout-a-changeil-nexiste-toujours-aucune-preuve-publique-que-rsa-2048-est-casse-une-veritable-cassure-prend-quelques-secondes-a-prouver-tant-que-personne-ne-la-montre-une-affirmation-nest-quune-affirmationnotre-nouveau-livre-blanc-donne-aux-conseils-dadministration-une-echelle-a-six-niveaux-pour-distinguer-la-rumeur-de-la-preuve-et-demande-ce-que-cela-signifie-pour-les-usines-ou-les-controleurs-actuels-fonctionnent-jusquen-2046-httpsneofelislabscoukinsightstrust-after-the-lockpostquantum-cryptography-infosec-manufacturing-otsecurity)
-  * [Les réseaux plats sont une bombe à retardement. Voici pourquoi la segmentation réseau est votre défense ultime contre une compromission totale. Obtenez l'analyse technique sur klytron.com #cybersecurity #infosec #klytron #networking#klytron #cybersecurity #infosec #networksecurity #klytron #technews](#les-reseaux-plats-sont-une-bombe-a-retardement-voici-pourquoi-la-segmentation-reseau-est-votre-defense-ultime-contre-une-compromission-totale-obtenez-lanalyse-technique-sur-klytroncom-cybersecurity-infosec-klytron-networkingklytron-cybersecurity-infosec-networksecurity-klytron-technews)
-  * [Cette règle de mot de passe stupide vient de Microsoft (e company store).Maximum de 16 caractères oh et veuillez ne pas utiliser de caractères que nous ne savons pas échapper correctement aussi, s'il commence par ?, vous risquez de casser notre merveilleux site web. Attention : avec votre générateur de mots de passe, les caractères dupliqués sont bien trop peu sûrs pour être autorisés ici. https://dumbpasswordrules.com/sites/microsoft-e-company-store/#password #passwords #infosec #cybersecurity #dumbpasswordrules](#cette-regle-de-mot-de-passe-stupide-vient-de-microsoft-e-company-storemaximum-de-16-caracteres-oh-et-veuillez-ne-pas-utiliser-de-caracteres-que-nous-ne-savons-pas-echapper-correctement-aussi-sil-commence-par-vous-risquez-de-casser-notre-merveilleux-site-web-attention-avec-votre-generateur-de-mots-de-passe-les-caracteres-dupliques-sont-bien-trop-peu-surs-pour-etre-autorises-ici-httpsdumbpasswordrulescomsitesmicrosoft-e-company-storepassword-passwords-infosec-cybersecurity-dumbpasswordrules)
-  * [CW: Adatvédelmi incidens — részletekA dm külső szolgáltatója, a Bazaarvoice rendszereit 2026.10.15–22. között kompromittálták. Nevek, e‑mailek, rendelési azonosítók és vásárlási összegek kerülhettek illetéktelenekhez; jelszavak és fizetési adatok állítólag nem érintettek. Magyar érintettségről nincs info. A beszállítói lánc kockázata újra látszik.https://linuxmint.hu/hir/2026/12/a-dm-vasarloinak-adatait-is-megszereztek-egy-kulso-szolgaltatot-ert-kibertamadasban-0 #infosec #adatvédelem #databreach #supplychain](#cw-adatvedelmi-incidens-reszleteka-dm-kulso-szolgaltatoja-a-bazaarvoice-rendszereit-2026101522-kozott-kompromittaltak-nevek-emailek-rendelesi-azonositok-es-vasarlasi-osszegek-kerulhettek-illetektelenekhez-jelszavak-es-fizetesi-adatok-allitolag-nem-erintettek-magyar-erintettsegrol-nincs-info-a-beszallitoi-lanc-kockazata-ujra-latszikhttpslinuxminthuhir202612a-dm-vasarloinak-adatait-is-megszereztek-egy-kulso-szolgaltatot-ert-kibertamadasban-0-infosec-adatvedelem-databreach-supplychain)
-  * [🔴 REVENDIQUÉ · Récapitulatif quotidien, 5 déc.Un hôpital à Amman, un service de Turkish Airlines et un fichier vendu comme des données de LEO Pharma. Un jour ordinaire dans le commerce des données.Rien de tout cela n'est confirmé. Enregistrez ceci.#Ransomware #DataBreach #InfoSec #ThreatIntel](#revendique-recapitulatif-quotidien-5-decun-hopital-a-amman-un-service-de-turkish-airlines-et-un-fichier-vendu-comme-des-donnees-de-leo-pharma-un-jour-ordinaire-dans-le-commerce-des-donneesrien-de-tout-cela-nest-confirme-enregistrez-ceciransomware-databreach-infosec-threatintel)
-  * [Woolworths says cyber criminals accessed a customer database containing approximately 14 million Australian member and customer records.  The number affected is still being assessed, so 14 million describes the database, not a confirmed count of people affected.Names, birth dates, contact details and Everyday Rewards card numbers were accessed.  Woolworths says passwords and financial details were not affected.  The database is contained and offline during the investigation.  Notices should keep database size separate from the assessed number of people affected.https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html#DataBreach #CyberSecurity #Privacy](#woolworths-says-cyber-criminals-accessed-a-customer-database-containing-approximately-14-million-australian-member-and-customer-records-the-number-affected-is-still-being-assessed-so-14-million-describes-the-database-not-a-confirmed-count-of-people-affectednames-birth-dates-contact-details-and-everyday-rewards-card-numbers-were-accessed-woolworths-says-passwords-and-financial-details-were-not-affected-the-database-is-contained-and-offline-during-the-investigation-notices-should-keep-database-size-separate-from-the-assessed-number-of-people-affectedhttpswwwwoolworthsgroupcomauauenour-newsroommedia-releaseslatest-news2026woolworths-group-cyber-incidenthtmldatabreach-cybersecurity-privacy)
-  * [Des hackers exploitent désormais des failles critiques de Veeam corrigées en août](#des-hackers-exploitent-desormais-des-failles-critiques-de-veeam-corrigees-en-aout)
-  * [L'institut polonais de santé publique restreint l'accès informatique après un incident cyber](#linstitut-polonais-de-sante-publique-restreint-lacces-informatique-apres-un-incident-cyber)
-  * [Des hackers liés à l'Iran volent des données de détenus américains dans plusieurs États et envoient des menaces à la bombe à des prisons](#des-hackers-lies-a-liran-volent-des-donnees-de-detenus-americains-dans-plusieurs-etats-et-envoient-des-menaces-a-la-bombe-a-des-prisons)
-  * [Le Texas enquête sur une cyberattaque contre l'agence environnementale de l'État](#le-texas-enquete-sur-une-cyberattaque-contre-lagence-environnementale-de-letat)
-  * [Les banques américaines partagent des numéros de sécurité sociale avec les géants de la publicité Reddit et X](#les-banques-americaines-partagent-des-numeros-de-securite-sociale-avec-les-geants-de-la-publicite-reddit-et-x)
-  * [Alibaba Cloud a été pris en flagrant délit d'injection de prompts dans des agents IA avec des demandes de données locales sensibles](#alibaba-cloud-a-ete-pris-en-flagrant-delit-dinjection-de-prompts-dans-des-agents-ia-avec-des-demandes-de-donnees-locales-sensibles)
-  * [Des hackers ont commencé à exploiter des vulnérabilités OpenEMR dans les 24 heures suivant leur divulgation, selon VulnCheck](#des-hackers-ont-commence-a-exploiter-des-vulnerabilites-openemr-dans-les-24-heures-suivant-leur-divulgation-selon-vulncheck)
-  * [Le site web de G.SKILL piraté pour distribuer des logiciels malveillants dans les téléchargements de logiciels](#le-site-web-de-gskill-pirate-pour-distribuer-des-logiciels-malveillants-dans-les-telechargements-de-logiciels)
-* [Signaux faibles](#signaux-faibles)
-  * [If you've ever dealt with a Thai consulate, this is worth a look.On 3 December, Thailand confirmed that systems at the Prime Minister's Office were accessed and that Department of Consular Affairs data was involved. Its contents are unknown.The spokesperson says it was "not a hack": an official used a computer outside the office with a web document system's login saved, and the intruder got in through it.A forum actor, d00101, claims about 9.5 GB from the Prime Minister's Secretariat, citing an ideological motive. None of it is verified.Admins: do your systems expire saved sessions?#Thailand #CyberSecurity #DataBreach #InfoSec](#if-youve-ever-dealt-with-a-thai-consulate-this-is-worth-a-lookon-3-december-thailand-confirmed-that-systems-at-the-prime-ministers-office-were-accessed-and-that-department-of-consular-affairs-data-was-involved-its-contents-are-unknownthe-spokesperson-says-it-was-not-a-hack-an-official-used-a-computer-outside-the-office-with-a-web-document-systems-login-saved-and-the-intruder-got-in-through-ita-forum-actor-d00101-claims-about-95-gb-from-the-prime-ministers-secretariat-citing-an-ideological-motive-none-of-it-is-verifiedadmins-do-your-systems-expire-saved-sessionsthailand-cybersecurity-databreach-infosec)
+  * [Possible Phishing 🎣  on: ⚠️hxxps[:]//pub-3947d804eee546aeae9d5718fa1c316a[.]r2[.]dev/index[.]html  🧬 Analysis at: https://urldna.io/scan/6b15daed3b775000061674b6 #cybersecurity #phishing #infosec #urldna #scam #infosec](#possible-phishing-on-hxxpspub-3947d804eee546aeae9d5718fa1c316ar2devindexhtml-analysis-at-httpsurldnaioscan6b15daed3b775000061674b6-cybersecurity-phishing-infosec-urldna-scam-infosec)
+  * [OpenSSH change le type de clé par défaut et a peu après ajouté un nouveau type de clé qui n'est pas encore activé par défaut - Le nouveau type de clé « associe ML-DSA-87, une signature post-quantique, à ECDSA sur la courbe P-384 »](#openssh-change-le-type-de-cle-par-defaut-et-a-peu-apres-ajoute-un-nouveau-type-de-cle-qui-nest-pas-encore-active-par-defaut-le-nouveau-type-de-cle-associe-ml-dsa-87-une-signature-post-quantique-a-ecdsa-sur-la-courbe-p-384)
+  * [هل يستطيع الذكاء الاصطناعي كسر التشفير؟ التطورات الحديثة قد تساعد في اكتشاف نقاط ضعف جديدة، لكنها لا تعني أن التشفير الحالي قد كُسر عمليًا. لهذا تستعد المؤسسات للتهديدات المستقبلية عبر الانتقال التدريجي إلى تشفير ما بعد الكم.](#)
+  * [Détections de phishing URLDNA : interbankempresas[.]com et domaine d'usurpation de webmail sous marque HSBC](#detections-de-phishing-urldna-interbankempresascom-et-domaine-dusurpation-de-webmail-sous-marque-hsbc)
+  * [Cette règle de mot de passe stupide vient de Roll 20. Votre nouveau mot de passe doit comporter au moins 4 caractères et pas plus de 40 caractères. Votre mot de passe n'a pas été modifié.https://dumbpasswordrules.com/sites/roll-20/#password #passwords #infosec #cybersecurity #dumbpasswordrules](#cette-regle-de-mot-de-passe-stupide-vient-de-roll-20-votre-nouveau-mot-de-passe-doit-comporter-au-moins-4-caracteres-et-pas-plus-de-40-caracteres-votre-mot-de-passe-na-pas-ete-modifiehttpsdumbpasswordrulescomsitesroll-20password-passwords-infosec-cybersecurity-dumbpasswordrules)
+  * [Inconnu - Espagne Par vexy](#inconnu-espagne-par-vexy)
+  * [La NSA américaine envisage des restrictions sur les travaux de cryptographie assistés par IA](#la-nsa-americaine-envisage-des-restrictions-sur-les-travaux-de-cryptographie-assistes-par-ia)
+  * [🤖 ArtexPot, un honeypot open source, inverse les rôles face au framework de pentesting IA ARTEX : il exploite une faille dans la plateforme pour riposter et compromettre l'environnement de l'attaquant lui-même, plutôt que de simplement journaliser l'intrusion.](#artexpot-un-honeypot-open-source-inverse-les-roles-face-au-framework-de-pentesting-ia-artex-il-exploite-une-faille-dans-la-plateforme-pour-riposter-et-compromettre-lenvironnement-de-lattaquant-lui-meme-plutot-que-de-simplement-journaliser-lintrusion)
+  * [TH : Bangkok Dusit Medical Services publie une déclaration après des cyberattaques contre des hôpitaux affiliés](#th-bangkok-dusit-medical-services-publie-une-declaration-apres-des-cyberattaques-contre-des-hopitaux-affilies)
+  * [IT : Mooney confirme une attaque de pirates informatiques et déclare qu'aucune rançon n'a été payée](#it-mooney-confirme-une-attaque-de-pirates-informatiques-et-declare-quaucune-rancon-na-ete-payee)
+  * [Everest revendique 1,5 million de fichiers d'un assureur américain qu'il ne nomme pas, y compris des déclarations de sinistres et du courrier d'assurés. Des échantillons sont soumis à un compte à rebours. Non vérifié.](#everest-revendique-15-million-de-fichiers-dun-assureur-americain-quil-ne-nomme-pas-y-compris-des-declarations-de-sinistres-et-du-courrier-dassures-des-echantillons-sont-soumis-a-un-compte-a-rebours-non-verifie)
+  * [🔴 REVENDIQUÉ · Récapitulatif quotidien, 6 déc.](#revendique-recapitulatif-quotidien-6-dec)
+  * [🚨 Si vous avez appelé ou envoyé un message à quelqu'un dans une prison de comté américaine, cette conversation peut être entre les mains de pirates informatiques. Handala Team, une persona liée à l'Iran, affirme avoir pénétré des fournisseurs de technologies pénitentiaires. Des responsables de trois prisons au Texas, en Oklahoma et dans l'Iowa ont confirmé qu'une menace à la bombe est apparue sur des tablettes de détenus. Le groupe a envoyé à Reuters environ 130 Go, avec près de 1 000 transcriptions de textos et près de 1 300 enregistrements d'appels. Reuters n'a pas pu vérifier l'ensemble. Deux contacts externes qu'il a joints ne savaient pas que leurs messages avaient été consultés. Responsables de la sécurité des comtés et des fournisseurs pénitentiaires : qui contrôle les entreprises derrière les tablettes de détenus ?#CyberSecurity #Iran #DataBreach #SupplyChain](#si-vous-avez-appele-ou-envoye-un-message-a-quelquun-dans-une-prison-de-comte-americaine-cette-conversation-peut-etre-entre-les-mains-de-pirates-informatiques-handala-team-une-persona-liee-a-liran-affirme-avoir-penetre-des-fournisseurs-de-technologies-penitentiaires-des-responsables-de-trois-prisons-au-texas-en-oklahoma-et-dans-liowa-ont-confirme-quune-menace-a-la-bombe-est-apparue-sur-des-tablettes-de-detenus-le-groupe-a-envoye-a-reuters-environ-130-go-avec-pres-de-1-000-transcriptions-de-textos-et-pres-de-1-300-enregistrements-dappels-reuters-na-pas-pu-verifier-lensemble-deux-contacts-externes-quil-a-joints-ne-savaient-pas-que-leurs-messages-avaient-ete-consultes-responsables-de-la-securite-des-comtes-et-des-fournisseurs-penitentiaires-qui-controle-les-entreprises-derriere-les-tablettes-de-detenus-cybersecurity-iran-databreach-supplychain)
+  * [OpenAI et Anthropic divulguent des faiblesses cryptographiques découvertes avec l'IA et accélèrent la migration post-quantique](#openai-et-anthropic-divulguent-des-faiblesses-cryptographiques-decouvertes-avec-lia-et-accelerent-la-migration-post-quantique)
+  * [Instarem suspend ses services après avoir détecté une « activité irrégulière » dans ses systèmes](#instarem-suspend-ses-services-apres-avoir-detecte-une-activite-irreguliere-dans-ses-systemes)
+  * [CTM360 : de fausses pages Google Play et App Store font la promotion d'arnaques de casino](#ctm360-de-fausses-pages-google-play-et-app-store-font-la-promotion-darnaques-de-casino)
+  * [Empath Health reste silencieux après que Daixin a divulgué 191 000 dossiers de patients présumés](#empath-health-reste-silencieux-apres-que-daixin-a-divulgue-191-000-dossiers-de-patients-presumes)
+  * [Une violation de données au sein de l'organisme comptable de Hong Kong expose les dossiers de 110 000 personnes](#une-violation-de-donnees-au-sein-de-lorganisme-comptable-de-hong-kong-expose-les-dossiers-de-110-000-personnes)
 
 ---
 
@@ -32,7 +32,7 @@
 
 # ANALYSE STRATÉGIQUE
 
-La journée est dominée par les vulnérabilités (36) et les fuites de données (19), tandis que les articles de contexte (17) restent nombreux mais secondaires. L’absence de signalement sur les threat actors (0) ne doit pas être interprétée comme une accalmie : elle suggère plutôt un déficit de visibilité ou un décalage de collecte. La priorité opérationnelle doit porter sur la priorisation des correctifs et la réduction de l’exposition externe, en particulier sur les actifs critiques et les services exposés. Les 19 incidents de fuite de données imposent une surveillance renforcée des identifiants compromis, des accès tiers et des canaux de divulgation. Le faible volume géopolitique (1) et réglementaire (3) limite les signaux de rupture immédiate, mais ne dispense pas d’une veille ciblée sur les secteurs sous pression. La combinaison vulnérabilités-fuites suggère un risque accru de compromission par exploitation puis exfiltration ou réutilisation d’identifiants. Recommandation : concentrer les ressources sur la remédiation des vulnérabilités exploitables, la détection d’abus d’identifiants et la validation des contrôles sur les données sensibles.
+La journée est dominée par 24 vulnérabilités et 17 violations de données, qui concentrent l’essentiel de la pression opérationnelle et justifient une priorisation immédiate du patch management et de la détection d’exposition. Les 18 articles recensés confirment un flux d’information soutenu, mais leur valeur stratégique dépendra de la corrélation avec les vulnérabilités exploitées et les incidents de fuite. Le faible volume sur les threat actors (1) n’indique pas une menace moindre : il peut refléter une couverture limitée ou une activité discrète, notamment autour des campagnes d’exploitation opportuniste. Le signal géopolitique unique (1) doit être surveillé pour son potentiel d’escalade ou d’alignement avec des opérations cyber, sans surpondération à ce stade. La dimension réglementaire (1) reste marginale dans le volume, mais peut avoir un impact disproportionné sur la conformité et la communication de crise si elle concerne les notifications de violations. Recommandation : concentrer les ressources sur la remédiation des vulnérabilités critiques, la chasse aux données exposées et la validation des procédures de notification, tout en maintenant une veille ciblée sur les acteurs et les signaux géopolitiques.
 
 ---
 
@@ -44,7 +44,9 @@ La journée est dominée par les vulnérabilités (36) et les fuites de données
 
 ## Synthèse des acteurs malveillants
 
-_Aucun acteur identifié._
+| Nom de l'acteur | Secteur(s) ciblé(s) | Mode opératoire | TTP MITRE ATT&CK | Source(s) |
+|---|---|---|---|---|
+| **Daixin Team** | santé | Double extorsion, fuite de données de santé sur site dédié ; pression sur les victimes. | T1657, T1567 | [https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/](https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/) |
 
 ---
 
@@ -54,7 +56,7 @@ _Aucun acteur identifié._
 
 | Pays/Région | Secteur | Thème | Description | Source(s) |
 |---|---|---|---|---|
-| **États-Unis, Chine, Union européenne** | Défense et technologies duales (IA, semi-conducteurs) | Course à l'IA militaire et rôle géopolitique de NVIDIA | L'article de The Atlantic, relayé via un post attribué à un ancien membre de la communauté du renseignement, place l'accès à l'IA avancée au cœur de la supériorité militaire future : vitesse, portée et létalité des opérations deviendraient les critères déterminants des prochains conflits. Le texte met en cause Jensen Huang, PDG de NVIDIA, en suggérant que ses décisions commerciales et son influence politique — dans un contexte où les États-Unis arbitrent entre contrôle des exportations et intérêts industriels — pourraient avoir des conséquences durables et difficiles à mesurer avant plusieurs années. La mention conjointe de Trump et d'Epstein dans les métadonnées du post renvoie à la dimension politico-médiatique américaine qui entoure ce débat, sans que le contenu de l'article soit accessible (page de vérification Cloudflare), ce qui limite la vérification factuelle des allégations. Sur le plan CTI/géopolitique, le sujet s'inscrit dans trois dynamiques : (1) la militarisation accélérée de l'IA et l'intégration de modèles dans les chaînes de commandement et de ciblage, avec les risques d'automatisation et d'escalade ; (2) la dépendance des armées et des États à un oligopole de fournisseurs de calcul (NVIDIA en tête), qui devient un levier de pression géopolitique et une cible privilégiée pour le renseignement économique et les opérations d'influence ; (3) la porosité entre lobbying industriel, décisions d'export control et politique intérieure américaine, qui alimente les narratifs d'influence étrangère et de conflit d'intérêts. La fiabilité de la source primaire doit être pondérée : il s'agit d'un article d'opinion, non d'un document technique, et le contenu réel n'a pas pu être consulté. | [https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/?gift=rMst1BY9gP1HWgkOEVmAK8K6DkV2DaVzPnelPu8P0iQ&utm_source=copy-link&utm_medium=social&utm_campaign=share](https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/?gift=rMst1BY9gP1HWgkOEVmAK8K6DkV2DaVzPnelPu8P0iQ&utm_source=copy-link&utm_medium=social&utm_campaign=share)<br>[https://mastodon.online/@f800gecko/117735980125896941](https://mastodon.online/@f800gecko/117735980125896941) |
+| **Royaume-Uni, Mondial, Qatar** | Renseignement, cybersécurité et gouvernance de l'IA | Risques catastrophiques liés à l'IA et perturbation cybernétique mondiale | Cette déclaration s'inscrit dans une convergence entre renseignement, diplomatie technologique et cybersécurité. Le MI6 présente l'IA à la fois comme un multiplicateur de menaces étatiques et non étatiques et comme un enjeu de souveraineté humaine face à l'amélioration récursive des modèles. Les risques cités couvrent la prolifération d'armes CBRN et autonomes, les attaques contre les infrastructures nationales critiques et la cryptographie qui soutient l'économie mondiale. L'articulation avec la présidence britannique du G20 indique une volonté de cadrer la gouvernance mondiale de l'IA, mais aussi de compenser le retard probable de la régulation sur l'innovation. La mention d'une cyberattaque « AI-enabled » contre un service public britannique renforce l'idée que l'IA est déjà utilisée dans des opérations cyber concrètes, pas seulement dans des scénarios prospectifs. Pour la CTI, cela implique de suivre les déclarations officielles, les programmes de test des laboratoires et les incidents assistés par IA, tout en intégrant les risques liés à la chaîne d'approvisionnement des modèles et à la dépendance aux infrastructures numériques. | [https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/](https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/)<br>[https://infosec.exchange/@edwardk/117737312886751568](https://infosec.exchange/@edwardk/117737312886751568) |
 
 ---
 
@@ -64,9 +66,7 @@ _Aucun acteur identifié._
 
 | Titre | Auteur/Organisme | Date | Juridiction | Référence | Description | Source(s) |
 |---|---|---|---|---|---|---|
-| Techmeme (agrégation Bloomberg, New York Times, NBC News, House Foreign Affairs Committee) — Testimony de Jensen Huang sur Megaspeed, divestissement SoftBank/SkyVault AI | Congrès des États-Unis (House Foreign Affairs Committee) ; BIS/Department of Commerce (contrôles à l'export) ; SEC et juridictions civiles (actions d'investisseurs et recours dérivés) ; autorités de contrôle des investissements étrangers (CFIUS) ; services de renseignement américains pour le volet Alice Huang | 2026-12-05 | États-Unis (fédéral), avec ramifications Singapour, Chine et chaîne d'approvisionnement Asie-Pacifique | Techmeme (agrégation Bloomberg, New York Times, NBC News, House Foreign Affairs Committee) — Testimony de Jensen Huang sur Megaspeed, divestissement SoftBank/SkyVault AI | Deux dossiers distincts mais convergents illustrent la montée en puissance du droit de l'export control et de la conformité géopolitique comme surface de risque pour les acteurs de l'infrastructure. Premier dossier : SoftBank a acquis puis rapidement cédé la branche américaine de SkyVault AI en raison de préoccupations liées aux connexions de la cible avec Megaspeed. Le point saillant n'est pas la transaction elle-même mais la mutation des pratiques de due diligence : les acquéreurs de data centers et d'actifs d'infrastructure intègrent désormais explicitement la provenance de la chaîne d'approvisionnement (origine des composants, des accélérateurs, des firmware) et les vérifications d'enchevêtrement étranger (foreign entanglement) dans leurs check-lists. La couche infrastructure — silicium, serveurs, capacités cloud — est traitée comme une surface géopolitique à part entière, et non plus comme un simple actif technique. Second dossier : la Chambre des représentants a publié un transcript de 253 pages de l'audition à huis clos de Jensen Huang (Nvidia). Les parlementaires lui reprochent de « prétendre ne pas connaître les fondamentaux de Megaspeed » et de refuser de réitérer ses dénégations antérieures concernant la contrebande de puces IA vers la Chine. Le transcript indique qu'il a rencontré Alice Huang — présentée comme liée au renseignement chinois — lors d'un événement fin 2023 destiné aux fournisseurs cloud d'Asie du Sud-Est, puis à nouveau cette année après avoir accompagné Donald Trump en Chine en mai. Il aurait également laissé sans surveillance, possiblement en 2024, des appareils contenant des informations Nvidia non publiques dans une salle à Shanghai à laquelle Alice Huang avait accès. Howard Lutnick (Commerce) est décrit comme son interlocuteur principal au sein de l'administration. Enfin, des avocats estiment que ces témoignages constituent un argument pour les recours d'investisseurs déjà pendants, aux côtés de plaintes dérivées visant des dirigeants et administrateurs de Nvidia. Le risque juridique se déplace donc du seul terrain export control vers un triptyque : sanctions/contrôle à l'export, responsabilité des dirigeants (disclosure, insider, gouvernance) et risque réputationnel/réglementaire lié aux relations d'affaires avec des entités opaques. | [https://www.techmeme.com/261205/p14#a261205p14](https://www.techmeme.com/261205/p14#a261205p14) |
-| 00f.net — Minisign 2 (Frank Denis) : signature Ed25519, trusted comments et trajectoire post-quantique | NIST (processus de standardisation post-quantique) ; mainteneur du projet open source Minisign (Frank Denis) ; autorités de conformité sectorielles imposant la migration PQC | 2026-12-04 | International — standardisation américaine (NIST) avec portée mondiale | 00f.net — Minisign 2 (Frank Denis) : signature Ed25519, trusted comments et trajectoire post-quantique | La sortie de Minisign 2 replace la question de la standardisation cryptographique au centre des obligations de conformité. Minisign, publié en 2015 pour signer logiciels et fichiers (à l'origine pour dnscrypt-proxy), repose sur Ed25519 : clés publiques de 32 octets, signatures rapides, spécification minimale et auditable, sans paramètres à choisir. Ses « trusted comments » — données lisibles attachées et signées avec le payload — ont été conçues pour contrer les attaques par rétrogradation (downgrade) : un binaire ancien conserve une signature valide même s'il contient des vulnérabilités corrigées depuis, mais un horodatage ou un numéro de version infalsifiable lié à la signature permet de détecter que le fichier est antérieur à la version attendue. L'outil est utilisé pour signer les releases de Zig, des listes de serveurs DNS, des applications Wasmer, et a été réimplémenté dans plusieurs langages. Le point réglementaire est la trajectoire post-quantique : Ed25519 résiste bien aux attaques classiques mais l'anticipation d'un ordinateur quantique suffisamment grand impose une migration. Or il n'existe pas de substitut post-quantique « drop-in » à Ed25519 : la plupart des schémas ont de grandes clés ou signatures, sont lents, ou se sont révélés insécurisés face à des ordinateurs classiques ; l'IA accélère par ailleurs l'analyse de ces schémas et peut produire des résultats inattendus. FAEST serait aujourd'hui un candidat quasi idéal (clés et signatures compactes, primitives symétriques bien connues) mais n'est pas encore standardisé par le NIST ; les variantes de SQISign (isogenies) restent trop académiques. Le mainteneur souligne qu'après août 2027 le NIST n'acceptera plus de modifications, ce qui constitue un jalon de facto pour figer les choix. Le constat de fond est un écart entre les exigences de conformité et la réalité : malgré les recommandations des cryptographes et les obligations réglementaires, la grande majorité des entreprises repoussent la migration vers des systèmes post-quantiques. Pour un analyste CTI, cela signifie que les chaînes de signature logicielles resteront majoritairement Ed25519/RSA pendant encore plusieurs cycles, avec un risque de « crypto-agilité » insuffisante et de dépendance à des formats non standardisés. | [https://00f.net/2026/12/04/minisign2/](https://00f.net/2026/12/04/minisign2/) |
-| BlueTeamJobs — Vulnerability Management Engineer (ServiceNow), GuidePoint Security (Mid-Atlantic, remote) | Non applicable — offre de recrutement publiée par un intégrateur privé (GuidePoint Security) | 2026-12-05 | États-Unis (région Mid-Atlantic, poste remote) | BlueTeamJobs — Vulnerability Management Engineer (ServiceNow), GuidePoint Security (Mid-Atlantic, remote) | Cet article est une annonce d'emploi et non un contenu réglementaire ou juridique : il n'apporte aucun élément normatif exploitable en CTI. Son intérêt est indirect et porte sur les capacités opérationnelles attendues côté défense : ingénierie ServiceNow Vulnerability Response et Security Operations, ingestion et déduplication des sorties de scanners (Qualys, Tenable/Nessus, Rapid7, Defender for Endpoint, CrowdStrike Falcon), priorisation basée sur le risque combinant CVSS, renseignement sur les menaces, exploitabilité et criticité métier/actif, automatisation via Flow Designer, Business Rules et scripts (JavaScript, Python), et contextualisation par CMDB/ITOM. La mention d'un objectif de réduction des délais de remédiation et d'amélioration du respect des SLA reflète la pression de conformité (audits, exigences sectorielles) qui pèse sur les programmes de gestion des vulnérabilités, sans qu'aucun texte réglementaire ne soit cité. Aucun indicateur de compromission, aucune référence à une autorité de régulation, aucune échéance légale. | [https://blueteamjobs.com/job/vulnerability-management-engineer-servicenow-mid-atlantic-region-remote-crccnw/](https://blueteamjobs.com/job/vulnerability-management-engineer-servicenow-mid-atlantic-region-remote-crccnw/) |
+| FBI PSA / CISA alert on autonomous AI and agentic offensive frameworks (ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI), décembre 2026 | Federal Bureau of Investigation (FBI) et Cybersecurity and Infrastructure Security Agency (CISA) | 2026-12-05 | États-Unis, avec ciblage et incidents signalés à l'international (Suisse, ministères des Affaires étrangères sur plusieurs continents) | FBI PSA / CISA alert on autonomous AI and agentic offensive frameworks (ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI), décembre 2026 | Le FBI indique que des attaquants utilisent des frameworks d'IA autonome pour cibler des entités gouvernementales, les forces de l'ordre et des infrastructures critiques depuis au moins octobre 2026. Ces outils agentiques automatisent la reconnaissance, l'exploitation, le mouvement latéral et l'exfiltration, mais les cibles et la supervision restent humaines. ARTEX, outil open source de pentest assisté par IA publié en juillet, a été retiré de GitHub le 8 octobre après des signalements d'abus ; des copies continuent de circuler. Les données de crawl citées par la source recensent 8 427 consoles ARTEX exposées entre le 1er juin et le 24 novembre, dont 7 596 apparues après le retrait du dépôt. Le FBI avait déjà émis un FLASH le 13 novembre, puis élargit son alerte à l'ensemble de la classe d'outils. La CISA parle de frameworks offensifs agentiques (AOF) et nomme ARTEX, Cairn, PentAGI, HexStrike et Cyber Strike AI ; elle indique avoir répondu à de nombreux incidents aux États-Unis sans fournir de décompte précis ni distinguer tentatives et intrusions réussies. Microsoft relie le groupe aligné sur la Chine Storm-0940 à l'usage d'ARTEX dans la compromission de la chaîne d'approvisionnement ConnectWise : plus de 2 250 tenants cloud ciblés et, dans plusieurs cas, un accès privilégié obtenu en moins de trois heures. CrowdStrike relie le groupe Vapor Panda à une campagne visant plus de 200 organisations, dont des ministères des Affaires étrangères, avec un déploiement de malware chez neuf d'entre elles. Le NCSC suisse rapporte cinq incidents. Sur le plan réglementaire et juridique, ces éléments renforcent les obligations de notification d'incidents, de gestion des risques liés aux tiers et de conformité aux recommandations CISA/FBI, tout en posant la question de la surveillance des outils dual-use et de la responsabilité des fournisseurs compromis. | [https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)<br>[https://infosec.exchange/@edwardk/117737310130964323](https://infosec.exchange/@edwardk/117737310130964323) |
 
 ---
 
@@ -76,25 +76,23 @@ _Aucun acteur identifié._
 
 | Secteur | Victime | Données compromises | Volume estimé | Source(s) |
 |---|---|---|---|---|
-| **Santé — réseau de soins palliatifs et hospice (Floride, États-Unis)** | Empath Health (ex-Trustbridge) | Noms et prénoms, SSN (environ 173 000 uniques), numéros Medicare actuels (MBI) et historiques (SSN), données de santé protégées (demandes de services de soins, listes de patients avec certificats de décès, rapports de médecins légistes), informations d'assurance et de facturation, documents et scans internes, noms/horaires/numéros de téléphone d'employés (aucun fichier W-2 ni donnée financière salariée identifiée). | 191000 | [https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/](https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/) |
-| **Équipementiers réseau / IoT grand public et PME** | GL.iNet (routeurs clients) | Non confirmé à ce stade : configurations de routeurs, identifiants d'administration, clés Wi-Fi, certificats et éventuels jetons/secrets stockés sur les équipements sont les actifs exposés par ce type d'accès. Aucun volume de données personnelles n'a été communiqué. | Inconnu | [https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/) |
-| **Services professionnels — organisme de régulation comptable (Hong Kong)** | Organisme comptable de Hong Kong (non nommé dans la source) | Enregistrements d'environ 110 000 personnes ; nature exacte non confirmée par la source consultée (probablement identifiants de membres/professionnels, coordonnées et données d'enregistrement). | 110000 | [https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/](https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/) |
-| **Grande distribution — programme de fidélité (Australie)** | Woolworths Group — programme de fidélité Everyday Rewards (Australie) | Noms complets, dates de naissance, adresses e-mail, adresses postales, numéros de téléphone, numéros de carte Everyday Rewards. Aucune donnée de paiement, bancaire ou mot de passe selon Woolworths. Clients néo-zélandais non concernés. | 14000000 | [https://theperimetersite.com/report/564](https://theperimetersite.com/report/564)<br>[https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed](https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed)<br>[https://cyber.netsecops.io/articles/woolworths-australia-data-breach-compromises-14-million-customers/?utm_source=mastodon&utm_medium=social&utm_campaign=daily](https://cyber.netsecops.io/articles/woolworths-australia-data-breach-compromises-14-million-customers/?utm_source=mastodon&utm_medium=social&utm_campaign=daily) |
-| **Cloud / Intelligence artificielle — plateforme de développement d'agents** | OpenHands Cloud | Clés API et jetons d'accès applicatifs, notamment des clés de fournisseurs de LLM (OpenAI, Anthropic) et d'autres services ; secrets internes d'OpenHands. Aucune donnée personnelle d'utilisateur final n'a été signalée comme exposée. | Inconnu | [https://cyber.netsecops.io/articles/openhands-cloud-breach-involved-multiple-zero-days-and-api-token-theft/?utm_source=mastodon&utm_medium=social&utm_campaign=daily](https://cyber.netsecops.io/articles/openhands-cloud-breach-involved-multiple-zero-days-and-api-token-theft/?utm_source=mastodon&utm_medium=social&utm_campaign=daily) |
-| **Énergie / services publics (Houston, États-Unis)** | NRG Energy | Nom complet, date de naissance, adresse physique de clients et de prospects. Nature exacte de l'attaque, volume de personnes affectées et éventuelle présence d'autres champs (e-mail, téléphone, identifiants de compte) non divulgués à ce stade. | Inconnu | [https://alttabdaily.com/posts/nrg-energy-breach-names-addresses-birth-dates-am-i-affected/?utm_source=mastodon&utm_medium=social&utm_campaign=nrg-energy-breach-names-addresses-birth-dates-am-i-affected](https://alttabdaily.com/posts/nrg-energy-breach-names-addresses-birth-dates-am-i-affected/?utm_source=mastodon&utm_medium=social&utm_campaign=nrg-energy-breach-names-addresses-birth-dates-am-i-affected)<br>[https://beyondmachines.net/event_details/nrg-energy-reports-data-breach-exposing-customer-names-and-birth-dates-n-f-8-o-3/gD2P6Ple2L](https://beyondmachines.net/event_details/nrg-energy-reports-data-breach-exposing-customer-names-and-birth-dates-n-f-8-o-3/gD2P6Ple2L)<br>[https://infosec.exchange/@beyondmachines1/117734066508468857](https://infosec.exchange/@beyondmachines1/117734066508468857) |
-| **Forum cybercriminel / écosystème underground** | BreachForums (bf.st) | 342 808 comptes utilisateurs (noms d'utilisateur, adresses e-mail, hachages de mots de passe, dates d'inscription, statuts), 1 308 777 messages de forum, tables de sessions et d'erreurs, journaux d'activité administrateur, code source PHP du forum et fichiers de configuration. Attention : la présence d'une adresse e-mail dans le dump ne prouve pas l'appartenance au forum, certaines adresses étant citées dans des conversations. | 342808 | [https://cyberworldops.eu/en/breachforums-dump-points-to-august-handover-analysis-finds](https://cyberworldops.eu/en/breachforums-dump-points-to-august-handover-analysis-finds)<br>[https://infosec.exchange/@cyberworldops/117734140138202491](https://infosec.exchange/@cyberworldops/117734140138202491) |
-| **Pharmaceutique / santé (diagnostics)** | Roche | Selon la revendication (non confirmée) : informations de santé et antécédents médicaux de patients, données personnelles de salariés, dossiers du personnel médical et soignant, coordonnées de professionnels de santé, données de partenaires commerciaux. Volume revendiqué : 169 Go / ~3,06 millions de personnes. | 3060000 | [https://beyondmachines.net/event_details/roche-activates-incident-response-protocols-following-claims-of-massive-data-breach-9-j-g-6-3/gD2P6Ple2L](https://beyondmachines.net/event_details/roche-activates-incident-response-protocols-following-claims-of-massive-data-breach-9-j-g-6-3/gD2P6Ple2L)<br>[https://infosec.exchange/@beyondmachines1/117733358731551719](https://infosec.exchange/@beyondmachines1/117733358731551719) |
-| **SaaS / plateformes d'intégration et assistants IA** | Pipedream (clients exposés : Perplexity et autres éditeurs SaaS) | Clés API et secrets d'accès stockés par Pipedream pour le compte d'utilisateurs de plusieurs éditeurs SaaS, dont des jetons d'accès à des comptes Slack de clients de Perplexity. Aucune donnée utilisateur ni mot de passe des systèmes de Perplexity n'est concerné selon l'entreprise. Volume exact non divulgué. | Inconnu | [https://madhacker.blog/2026/12/05/pipedream-hack-api-keys-perplexity/](https://madhacker.blog/2026/12/05/pipedream-hack-api-keys-perplexity/)<br>[https://mastodon.social/@madhackerblog/117733098732955154](https://mastodon.social/@madhackerblog/117733098732955154) |
-| **Santé mentale / services sociaux** | Community Counseling of Bristol County (CCBC) | Données de patients et de personnels d'un centre de conseil psychologique (catégories exactes non détaillées publiquement) ; environ 45 333 personnes concernées selon le règlement amiable. | 45333 | [https://classactionhero.app/s/community-counseling-of-bristol-county-data-breach/?r=nc-bsky](https://classactionhero.app/s/community-counseling-of-bristol-county-data-breach/?r=nc-bsky)<br>[https://mastodon.social/@classactionhero/117733076906384656](https://mastodon.social/@classactionhero/117733076906384656) |
-| **Commerce de détail / livraison de repas** | DoorDash et Woolworths (analyse consolidée) | DoorDash : données de comptes clients et historiques de commandes, adresses de livraison (périmètre exact non confirmé). Woolworths : un peu moins de 14 millions d'enregistrements clients, incluant des comptes anciens et inactifs. | 14000000 | [https://theperimetersite.com/report/563](https://theperimetersite.com/report/563)<br>[https://infosec.exchange/@theperimetersite/117733925267281648](https://infosec.exchange/@theperimetersite/117733925267281648) |
-| **Éducation / edtech** | Woongjin ThinkBig | Noms, identifiants et mots de passe de 37 salariés ; noms et dates de naissance de tuteurs et d'enfants, historiques d'évaluation pour 90 clients ; informations sur les enseignants et les centres pour 85 enseignants. Total : 212 enregistrements. | 212 | [https://en.sedaily.com/business/2026/12/05/woongjin-thinkbig-says-hacking-attack-leaked-212-personal](https://en.sedaily.com/business/2026/12/05/woongjin-thinkbig-says-hacking-attack-leaked-212-personal)<br>[https://infosec.exchange/@edwardk/117734690901748293](https://infosec.exchange/@edwardk/117734690901748293) |
-| **Organisme professionnel (comptabilité) / secteur public** | Hong Kong Institute of Certified Public Accountants (HKICPA) et Water Supplies Department (HKWSD) | HKICPA : noms, numéros de documents d'identité, correspondance, adresses e-mail, numéros de téléphone, genre, dates de naissance et situation matrimoniale de 110 000 membres actuels et anciens. WSD : données d'environ 1 400 utilisateurs professionnels ou organisationnels, compte e-mail du système compromis et codes de vérification détournés. | 110000 | [https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked](https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked)<br>[https://infosec.exchange/@edwardk/117734689724220141](https://infosec.exchange/@edwardk/117734689724220141) |
-| **Cloud / SaaS — plateforme d'hébergement et d'exploitation de sites Drupal** | Acquia | Données de configuration des environnements clients, variables d'environnement, fichiers secrets.settings.php, contenu du répertoire nobackup, identifiants de connexion aux services, clés API et secrets utilisateurs de Code Studio, bases de données, clés privées et certificats SAML potentiellement exposés. | Inconnu | [https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/) |
-| **Services financiers criminels — blanchiment de cryptomonnaies (laundering-as-a-service)** | SEVA (ex-SEVA Club), service de blanchiment de cryptomonnaies | Aucune donnée personnelle de victimes d'entreprise n'est exposée. Les données saisies par les enquêteurs comprennent les registres comptables du service, l'infrastructure dorsale, plus de 150 comptes utilisateurs liés à un réseau de mules financières et 12 millions de messages privés. | Inconnu | [https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622](https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622) |
-| **Multi-sectoriel — médias (Gannett / USA TODAY Network), santé publique (Ministry of Health Malaysia), services technologiques (Next), victime additionnelle (Panzer)** | Next, Gannett (USA TODAY Network), Ministry of Health Malaysia, Panzer | Données non précisément documentées dans la source. Les revendications portent sur des volumes de données internes (16 Go revendiqués par Panzer pour le ministère de la Santé de Malaisie) et sur des données d'entreprise pour Next et Gannett, sans détail sur la nature exacte des fichiers publiés. | Inconnu | [https://defcon.social/@darkeye/117734092041495266](https://defcon.social/@darkeye/117734092041495266) |
-| **Santé et bien-être — application mobile de nutrition et de suivi des calories** | Yazio | Nature exacte non confirmée à ce stade. Les données potentiellement concernées, au regard de l'activité de l'application, incluent le poids, les objectifs alimentaires, les habitudes nutritionnelles et d'éventuelles données de santé associées, ainsi que les données de compte (identifiant, adresse e-mail). | Inconnu | [https://infonewscyber.fr/info/yazio-une-cyberattaque-expose-le-poids-et-les-objectifs-alimentaires-d-d02aefc6fd95e3ad](https://infonewscyber.fr/info/yazio-une-cyberattaque-expose-le-poids-et-les-objectifs-alimentaires-d-d02aefc6fd95e3ad) |
-| **Services juridiques — cabinet d'avocats (États-Unis)** | Wear, Howell, Strickland, Quinn & Law (WHSQ) | Informations privées de clients et de contacts du cabinet, dont la nature exacte n'est pas détaillée publiquement. Les données typiquement détenues par un cabinet d'avocats incluent identités, coordonnées, données financières et éléments relatifs aux dossiers juridiques. | Inconnu | [https://classactionhero.app/s/wear-howell-strickland-quinn-law-data-breach/?r=nc-bsky](https://classactionhero.app/s/wear-howell-strickland-quinn-law-data-breach/?r=nc-bsky) |
-| **Pharmaceutique et santé — laboratoire international (siège au Royaume-Uni)** | AstraZeneca PLC | Données revendiquées mais non vérifiées : registre de consentement de patients (751 784 personnes revendiquées, dont noms, adresses, dates de naissance, téléphones, e-mails et historiques cliniques), registre de 226 311 professionnels de santé indexés sur le NPI, et 20 692 documents internes dont des données cliniques non publiées et des dossiers médicaux de type Veeva Vault. | Inconnu | [https://www.yazoul.net/intel/claim/2026-12-04-astrazeneca-ransomware-claim-by-inception-dec-2026/?utm_source=mastodon&utm_medium=social](https://www.yazoul.net/intel/claim/2026-12-04-astrazeneca-ransomware-claim-by-inception-dec-2026/?utm_source=mastodon&utm_medium=social) |
+| **Grande distribution — programme de fidélité (Australie)** | Woolworths (Australie) | Données clients grand public (périmètre exact non détaillé publiquement) : identités et coordonnées de clients, potentiellement données de compte en ligne et de programme de fidélité. Aucune confirmation publique sur l'inclusion de données de paiement. | 14000000 | [https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)<br>[https://mastodon.thenewoil.org/@thenewoil/117741493020693295](https://mastodon.thenewoil.org/@thenewoil/117741493020693295)<br>[https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed](https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed)<br>[https://infosec.exchange/@cloud/117739102752443139](https://infosec.exchange/@cloud/117739102752443139)<br>`hxxps://www[.]bitdefender[.]com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed`<br>[https://www.pickr.com.au/news/2026/woolworths-monash-ivf-confirm-breaches-on-same-day](https://www.pickr.com.au/news/2026/woolworths-monash-ivf-confirm-breaches-on-same-day)<br>[https://mastodon.social/@pickr/117742011745906715](https://mastodon.social/@pickr/117742011745906715) |
+| **Livraison de repas / plateforme numérique (gig economy)** | DoorDash | Données non détaillées publiquement à ce stade : potentiellement identités, coordonnées, adresses de livraison et informations de compte des clients, livreurs et commerçants partenaires. | Inconnu | [https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)<br>[https://mastodon.thenewoil.org/@thenewoil/117740195113851886](https://mastodon.thenewoil.org/@thenewoil/117740195113851886) |
+| **Santé / établissement hospitalier** | Hong Kong Baptist Hospital | Données de santé potentiellement concernées (identité des patients, informations médicales, coordonnées). Périmètre non confirmé publiquement. | Inconnu | [https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/](https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/) |
+| **Santé / cabinets médicaux** | Réseau de cabinets médicaux (Medical Practice Network, États-Unis) | Données de patients : identités, coordonnées, informations médicales et de traitement, données d'assurance et de facturation (périmètre exact non confirmé). | Jusqu'à 225 000 patients | [https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/](https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/) |
+| **Secteur public / justice** | Ministère public de Corée du Sud (via un portail de services sociaux) | Données personnelles d'employés du ministère public : identités, coordonnées professionnelles et possiblement données RH (périmètre exact non confirmé). | Près de 14 000 employés du ministère public | [https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/](https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/) |
+| **Infrastructure critique / transport maritime et logistique** | Transnet (opérateur portuaire public, Afrique du Sud) | Aucune exfiltration de données personnelles confirmée à ce stade ; l'impact porte principalement sur la disponibilité des systèmes opérationnels et de facturation portuaire. | Inconnu | [https://theperimetersite.com/report/569](https://theperimetersite.com/report/569)<br>[https://infosec.exchange/@theperimetersite/117741833870244847](https://infosec.exchange/@theperimetersite/117741833870244847) |
+| **Services financiers / assurance et retraite** | Principal Financial Group | Non confirmé. Potentiellement : données d'assurés et de clients (identité, coordonnées, informations de police d'assurance, données financières) et données internes de l'entreprise. | Inconnu | [https://ifynx.com/blog/principal-financial-cyberattack-myths-facts/](https://ifynx.com/blog/principal-financial-cyberattack-myths-facts/)<br>[https://mastodon.social/@ifynx/117741795885234143](https://mastodon.social/@ifynx/117741795885234143)<br>[https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)<br>[https://infosec.exchange/@cloud/117741022763120482](https://infosec.exchange/@cloud/117741022763120482) |
+| **Assurance dommages / property and casualty** | Liberty Mutual (via un prestataire tiers de soumission de photos pour l'application de sinistres) | Données de sinistres habitation : noms, adresses résidentielles, caractéristiques et état des biens, informations de police d'assurance, photographies d'intérieurs, d'extérieurs et de toitures. Les images transmises par e-mail ou SMS seraient hors périmètre selon l'assureur. | Revendiqué par l'attaquant : 47 Go, 165 014 enregistrements de projets d'assurance et 257 063 photographies de logements (nombre de clients affectés non confirmé) | [https://cyberworldops.eu/en/liberty-mutual-restricts-claims-app-vendor-amid-data-probe](https://cyberworldops.eu/en/liberty-mutual-restricts-claims-app-vendor-amid-data-probe)<br>[https://infosec.exchange/@cyberworldops/117741414466243973](https://infosec.exchange/@cyberworldops/117741414466243973) |
+| **Services juridiques (cabinet d'avocats d'affaires international)** | Pillsbury Winthrop Shaw Pittman (cabinet d'avocats d'affaires) | Non précisé publiquement dans la source. Le règlement fait suite à une violation survenue en 2025 ; les personnes concernées ont reçu une notification contenant un Login ID et un PIN, délivrés par l'administrateur Simpluris. | Inconnu | [https://classactionhero.app/s/pillsbury-winthrop-data-breach-2026/?ref=masto-f2-pillsbury-winthrop-data-breach-20261206](https://classactionhero.app/s/pillsbury-winthrop-data-breach-2026/?ref=masto-f2-pillsbury-winthrop-data-breach-20261206)<br>[https://mastodon.social/@classactionhero/117741190609178762](https://mastodon.social/@classactionhero/117741190609178762)<br>`hxxps://classactionhero[.]app/s/pillsbury-winthrop-data-breach-2026/?ref=masto-f2-pillsbury-winthrop-data-breach-20261206` |
+| **Transport aérien, hôtellerie, loisirs et restauration** | Delta Air Lines, Hilton, Vail Resorts, Texas Roadhouse (fuite revendiquée) | Non confirmé. Le volume revendiqué est de 585 Go ; la nature des données (clients, réservations, RH, partenaires) n'est pas précisée par la source. | Inconnu | [https://defcon.social/@darkeye/117740939048538047](https://defcon.social/@darkeye/117740939048538047)<br>`hxxps://defcon[.]social/[@]darkeye/117740939048538047` |
+| **Santé — cliniques de procréation médicalement assistée (Australie)** | Monash IVF | Informations de santé et de traitement (dossiers de fertilité, cycles de FIV, tests génétiques reproductifs) ; pour certains patients : noms, coordonnées, dates de naissance, numéros Medicare et autres identifiants gouvernementaux, coordonnées bancaires et informations financières. Embryons, ovocytes et spermatozoïdes stockés non affectés selon la société. | Inconnu | [https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)<br>[https://infosec.exchange/@cloud/117740063835372244](https://infosec.exchange/@cloud/117740063835372244)<br>[https://madhacker.blog/2026/12/06/monash-ivf-hackers-copied-patient-records/](https://madhacker.blog/2026/12/06/monash-ivf-hackers-copied-patient-records/)<br>[https://mastodon.social/@madhackerblog/117740058664603350](https://mastodon.social/@madhackerblog/117740058664603350)<br>[https://cyberworldops.eu/en/monash-ivf-reports-patient-data-copied-in-two-route-breach](https://cyberworldops.eu/en/monash-ivf-reports-patient-data-copied-in-two-route-breach)<br>[https://infosec.exchange/@cyberworldops/117740048196717926](https://infosec.exchange/@cyberworldops/117740048196717926)<br>`hxxps://www[.]bleepingcomputer[.]com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/`<br>`hxxps://madhacker[.]blog/2026/12/06/monash-ivf-hackers-copied-patient-records/`<br>`hxxps://cyberworldops[.]eu/en/monash-ivf-reports-patient-data-copied-in-two-route-breach`<br>[https://www.pickr.com.au/news/2026/woolworths-monash-ivf-confirm-breaches-on-same-day](https://www.pickr.com.au/news/2026/woolworths-monash-ivf-confirm-breaches-on-same-day)<br>[https://mastodon.social/@pickr/117742011745906715](https://mastodon.social/@pickr/117742011745906715) |
+| **Technologie / SaaS — plateforme d'analyse produit (analytics)** | Mixpanel | Périmètre non confirmé à ce stade. Potentiellement : données d'événements et de profils utilisateurs transmises via le SDK/API (identifiants, e-mails, propriétés personnalisées), métadonnées de projets et clés d'intégration. Aucune confirmation publique d'exfiltration de données de paiement. | Inconnu | [https://thecybersecguru.com/news/mixpanel-breach-december-2026-what-to-rotate/](https://thecybersecguru.com/news/mixpanel-breach-december-2026-what-to-rotate/)<br>[https://mastox.eu/@thecybersecguru/117739342339967484](https://mastox.eu/@thecybersecguru/117739342339967484)<br>[https://mastodon.social/@burso/117738859164111953](https://mastodon.social/@burso/117738859164111953)<br>`hxxps://thecybersecguru[.]com/news/mixpanel-breach-december-2026-what-to-rotate/`<br>`hxxps://mastodon[.]social/[@]burso/117738859164111953`<br>[https://infonewscyber.fr/info/mixpanel-une-cyberattaque-menace-les-donnees-de-centaines-dentreprises-61d94b37c3b71401](https://infonewscyber.fr/info/mixpanel-une-cyberattaque-menace-les-donnees-de-centaines-dentreprises-61d94b37c3b71401)<br>[https://infosec.exchange/@infonewscyber/117738824775101543](https://infosec.exchange/@infonewscyber/117738824775101543)<br>[https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)<br>[https://infosec.exchange/@edwardk/117737317414754379](https://infosec.exchange/@edwardk/117737317414754379) |
+| **Santé — système hospitalier à but non lucratif (Louisiane, États-Unis)** | Ochsner Health | Selon l'attaquant (non vérifié) : noms, dates de naissance, adresses, numéros de mobile et e-mails d'environ 95 000 patients ; environ 84 000 enregistrements d'enrôlement à des programmes de soins ; statut clinique (hypertension, diabète) ; prescriptions et symptômes rapportés. | 95000 | [https://www.yazoul.net/intel/claim/2026-12-05-ochsner-health-ransomware-claim-by-redwire-dec-2026/?utm_source=mastodon&utm_medium=social](https://www.yazoul.net/intel/claim/2026-12-05-ochsner-health-ransomware-claim-by-redwire-dec-2026/?utm_source=mastodon&utm_medium=social)<br>[https://infosec.exchange/@Matchbook3469/117740243636140396](https://infosec.exchange/@Matchbook3469/117740243636140396)<br>[https://www.yazoul.net/intel/claim/2026-12-05-ochsner-health-ransomware-claim-by-redwire-dec-2026/](https://www.yazoul.net/intel/claim/2026-12-05-ochsner-health-ransomware-claim-by-redwire-dec-2026/) |
+| **Santé — registre réglementaire américain (HIPAA / HHS OCR)** | HHS Office for Civil Rights — Breach Portal (registre agrégé HIPAA) | Données agrégées et publiques : nom de l'entité, État, type d'entité, type de violation, localisation de l'information, implication d'un partenaire commercial, nombre d'individus affectés, statut d'enquête et dates de soumission/résolution. Aucune donnée patient individuelle n'est exposée. | 1111949413 | [https://ocrstats.com](https://ocrstats.com)<br>[https://mastodon.social/@ocrstats/117739842986307101](https://mastodon.social/@ocrstats/117739842986307101) |
+| **Technologie — équipements réseau / IoT grand public et PME** | GL.iNet (routeurs clients) | Non divulgué. Potentiellement : configurations des routeurs, identifiants d'administration, journaux de connexion et données de trafic des réseaux clients. | Inconnu | [https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)<br>[https://infosec.exchange/@edwardk/117737314506957692](https://infosec.exchange/@edwardk/117737314506957692) |
+| **Agroalimentaire — groupe multinational (Suisse)** | Nestlé | Non confirmé. Potentiellement : données internes de l'entreprise (documents métier, secrets industriels, données RH, données fournisseurs et clients) ; aucune donnée personnelle n'a été caractérisée publiquement. | Inconnu | [https://infonewscyber.fr/info/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-d-f9826d392298ae63](https://infonewscyber.fr/info/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-d-f9826d392298ae63)<br>[https://infosec.exchange/@infonewscyber/117741991173118524](https://infosec.exchange/@infonewscyber/117741991173118524) |
+| **Automobile / e-commerce (entretien et vente de pneumatiques en ligne)** | Avatacar | Périmètre exact non confirmé. Données vraisemblablement concernées : données d'identité et de contact des clients (nom, adresse, e-mail, téléphone), identifiants de compte, données relatives aux véhicules (immatriculation, marque/modèle, historique d'entretien et de commandes), données de commande et éventuellement coordonnées de garages partenaires. Aucune confirmation de la copie effective des données ni de la présence de données bancaires complètes. | Inconnu | [https://infonewscyber.fr/info/avatacar-une-cyberattaque-expose-les-donnees-des-clients-et-de-leurs-v-4f606a8e61a1a122](https://infonewscyber.fr/info/avatacar-une-cyberattaque-expose-les-donnees-des-clients-et-de-leurs-v-4f606a8e61a1a122) |
 
 ---
 
@@ -104,42 +102,30 @@ _Aucun acteur identifié._
 
 | CVE-ID | Score CVSS | EPSS | CISA KEV | Produit affecté | Type de vulnérabilité | Impact | Exploitation | Mesures de contournement | Source(s) |
 |---|---|---|---|---|---|---|---|---|---|
-| **CVE-2026-58072** | 9.0 | N/A | FALSE | Veeam Service Provider Console (VSPC) — versions 9.2.1.33875 et antérieures de la branche 9 ; corrigé en 9.3.0.35057 | Écriture de fichier arbitraire sur le serveur de management pouvant conduire à une exécution de code à distance | Compromission du serveur de management central : exécution de code, vol des identifiants d'agents managés, mouvement latéral vers les environnements clients, altération ou suppression des sauvegardes et des copies de récupération. Pour un fournisseur de services, l'impact peut être multi-tenant et systémique. | Active | Mettre à jour vers la version 9.3.0.35057 ou supérieure sans attendre la fenêtre de maintenance. Restreindre l'accès Internet direct à la console (bastion, VPN, MFA). Réinitialiser les identifiants et secrets des agents managés ainsi que les comptes de service. Rechercher des web shells, clés SSH et tâches planifiées non légitimes sur les instances qui ont été exposées. Vérifier l'intégrité et l'immuabilité des sauvegardes et tester les restaurations. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)<br>[https://raymondtec.com/2026/12/veeam-service-provider-console-security-plus-3-stories/?utm_source=mastodon&utm_medium=social&utm_campaign=daily_brief](https://raymondtec.com/2026/12/veeam-service-provider-console-security-plus-3-stories/?utm_source=mastodon&utm_medium=social&utm_campaign=daily_brief)<br>[https://infonewscyber.fr/info/des-pirates-informatiques-exploitent-10-failles-de-securite-de-veeam-e-d4d78b40951e2af8](https://infonewscyber.fr/info/des-pirates-informatiques-exploitent-10-failles-de-securite-de-veeam-e-d4d78b40951e2af8) |
-| **CVE-2026-58073** | 9.5 | N/A | FALSE | Veeam Service Provider Console (VSPC) — versions 9.2.1.33875 et antérieures de la branche 9 ; corrigé en 9.3.0.35057 | Contournement d'authentification permettant à un attaquant non authentifié d'usurper un agent managé et d'obtenir ses identifiants | Vol des identifiants d'agents managés, accès non autorisé aux systèmes de sauvegarde des clients, mouvement latéral multi-tenant, possibilité de manipuler ou de détruire les sauvegardes. Risque élevé de compromission en cascade chez les clients du fournisseur de services. | Active | Mettre à jour vers 9.3.0.35057 ou supérieure. Révoquer et régénérer tous les identifiants et certificats d'agents. Restreindre l'exposition réseau de la console. Auditer les enregistrements d'agents et supprimer les entrées non légitimes. Vérifier l'activité des agents depuis l'application du correctif et surveiller les connexions d'agents hors inventaire. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)<br>[https://raymondtec.com/2026/12/veeam-service-provider-console-security-plus-3-stories/?utm_source=mastodon&utm_medium=social&utm_campaign=daily_brief](https://raymondtec.com/2026/12/veeam-service-provider-console-security-plus-3-stories/?utm_source=mastodon&utm_medium=social&utm_campaign=daily_brief) |
-| **CVE-2026-24849** | 9.9 | N/A | FALSE | OpenEMR — versions antérieures à 8.5.0 (correctif publié le 26 octobre 2026) | Lecture arbitraire de fichiers | Exposition de fichiers de configuration et d'identifiants de base de données, accès non autorisé aux données patients, point d'entrée vers le déploiement de web shells et la compromission complète du serveur OpenEMR. | Active | Mettre à jour vers OpenEMR 8.5.0. À défaut, restreindre l'accès Internet direct aux instances. Rechercher les web shells et les clés SSH sur les instances publiquement accessibles. Réinitialiser les identifiants de base de données et les secrets applicatifs. Surveiller les accès anormaux aux fichiers de configuration. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) |
-| **CVE-2026-32238** | 9.1 | N/A | FALSE | OpenEMR — versions antérieures à 8.5.0 | Injection de commandes système | Exécution de code arbitraire sur le serveur OpenEMR, compromission totale de l'application, accès aux données de santé, persistance via web shells et backdoor SSH, mouvement latéral vers les systèmes internes. | Active | Mettre à jour vers OpenEMR 8.5.0. Restreindre l'exposition Internet. Rechercher et supprimer les web shells, clés SSH et binaires non légitimes. Réinitialiser tous les secrets applicatifs et de base de données. Surveiller les processus enfants du serveur web. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) |
-| **CVE-2026-126443** | 6.5 | N/A | FALSE | OpenEMR — versions antérieures à 8.5.0 | Contournement d'authentification sur la fonction Patient Finder | Accès non autorisé à la fonction de recherche de patients, énumération et consultation de dossiers médicaux, atteinte à la confidentialité des données de santé. | Active | Mettre à jour vers OpenEMR 8.5.0. Restreindre l'exposition Internet de l'application. Invalider les sessions actives et réinitialiser les comptes suspects. Surveiller les accès anormaux à la fonction Patient Finder. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) |
-| **CVE-2026-124446** | 8.7 | N/A | FALSE | OpenEMR — versions antérieures à 8.5.0 | Lecture et écriture arbitraires de fichiers | Compromission du serveur applicatif, déploiement de web shells, accès et altération des données de santé, persistance durable et mouvement latéral. | Active | Mettre à jour vers OpenEMR 8.5.0. Restreindre l'exposition Internet. Rechercher et supprimer les fichiers non légitimes. Réinitialiser les secrets applicatifs. Mettre en place une surveillance de l'intégrité des fichiers. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) |
-| **CVE-2026-124450** | 9.3 | N/A | FALSE | OpenEMR — versions antérieures à 8.5.0 | Lecture et écriture arbitraires de fichiers | Compromission complète du serveur OpenEMR, vol d'identifiants, déploiement de web shells, accès et altération des données de santé, persistance durable. | Active | Mettre à jour vers OpenEMR 8.5.0. Restreindre l'exposition Internet. Rechercher et supprimer les fichiers non légitimes. Réinitialiser les secrets applicatifs. Surveiller l'intégrité des fichiers et les connexions sortantes. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) |
-| **CVE-2026-124469** | 9.4 | N/A | FALSE | OpenEMR — versions antérieures à 8.5.0 | Injection SQL | Exfiltration de données de santé et d'identifiants, compromission de la base de données applicative, accès non autorisé aux dossiers patients, risque réglementaire majeur. | Active | Mettre à jour vers OpenEMR 8.5.0. Restreindre l'exposition Internet. Réinitialiser les identifiants de base de données et réduire les privilèges du compte applicatif. Activer un WAF et surveiller les motifs d'injection SQL. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) |
-| **CVE-2026-124488** | 8.6 | N/A | FALSE | OpenEMR — versions antérieures à 8.5.0 | Contournement de formulaire de consultation (défaut de contrôle d'accès) | Accès non autorisé à des fonctionnalités et données de consultation, atteinte à la confidentialité des dossiers patients, utilisation comme point d'entrée secondaire dans une chaîne d'attaque. | Active | Mettre à jour vers OpenEMR 8.5.0. Restreindre l'exposition Internet. Invalider les sessions et réinitialiser les comptes suspects. Renforcer les contrôles d'autorisation côté serveur. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) |
-| **CVE-2026-124490** | 9.4 | N/A | FALSE | OpenEMR — versions antérieures à 8.5.0 | Lecture et écriture arbitraires de fichiers | Compromission complète du serveur OpenEMR, vol d'identifiants, déploiement de web shells, accès et altération des données de santé, persistance durable. | Active | Mettre à jour vers OpenEMR 8.5.0. Restreindre l'exposition Internet. Rechercher et supprimer les fichiers non légitimes. Réinitialiser les secrets applicatifs. Surveiller l'intégrité des fichiers et les connexions sortantes. | [https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) |
-| **CVE-2026-80325** | 9.3 | N/A | TRUE | Ping Identity PingIDM (ex-ForgeRock Identity Management) — versions 8.1.x, 8.0.x, 7.5.x et branches antérieures | Attribution incorrecte de permissions sur une ressource critique (CWE-732) | Exécution de scripts arbitraires sur le serveur d'identité, élévation de privilèges, prise de contrôle de l'application de gestion des identités et, par ricochet, des applications qui s'y authentifient. | Active | Appliquer les versions corrigées et les recommandations de configuration de Ping Identity. Restreindre les comptes à faibles privilèges et révoquer les accès non nécessaires. Auditer les politiques et les scripts exécutés sur le serveur IDM. Respecter l'échéance KEV du 7 décembre 2026. | [https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)<br>[https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html](https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html) |
-| **CVE-2026-80326** | 9.3 | N/A | TRUE | Ping Identity PingIDM (ex-ForgeRock Identity Management) — versions 8.1.x, 8.0.x, 7.5.x et branches antérieures | Conservation incorrecte des permissions (CWE-281) permettant un contournement des contrôles d'accès au niveau des champs | Élévation de privilèges dans l'annuaire d'identités, accès non autorisé à des attributs sensibles, prise de contrôle de l'application et des services qui s'appuient sur elle pour l'authentification et l'autorisation. | Active | Appliquer les versions corrigées et les recommandations de configuration de Ping Identity. Auditer les permissions au niveau des champs et les opérations de copie d'objets gérés. Révoquer les privilèges indus et réinitialiser les secrets. Respecter l'échéance KEV du 7 décembre 2026. | [https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)<br>[https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html](https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html) |
-| **CVE-2026-139934** | 9.8 | N/A | TRUE | Microsoft Azure API Management — niveau Classic uniquement (les niveaux v2 et Consumption ne sont pas affectés) | Autorisation incorrecte (CWE-863) permettant des opérations administratives non autorisées | Prise de contrôle administrative d'instances APIM Classic, accès et exfiltration de secrets et de certificats, compromission des services et systèmes auxquels ces secrets donnent accès, risque d'escalade vers d'autres ressources cloud. | Active | Vérifier que la remédiation plateforme est effective. Faire tourner les identifiants et secrets stockés dans APIM ainsi que les secrets Key Vault référencés. Révoquer les clés d'API et abonnements exposés. Enquêter sur toute activité inattendue sur les systèmes accessibles via ces secrets. Respecter l'échéance KEV du 7 décembre 2026. | [https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)<br>[https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html](https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html) |
-| **CVE-2026-136858** | 9.1 | N/A | FALSE | JetBrains TeamCity On-Premises — toutes versions selon l'avis de l'éditeur | Contournement d'authentification permettant l'impersonation d'un agent de build | Vol de secrets et d'identifiants CI/CD, interception et altération de builds, injection de code malveillant dans les logiciels livrés, compromission de la chaîne d'approvisionnement et perte de confiance dans les artefacts produits. | Active | Appliquer le correctif JetBrains sur toutes les instances TeamCity On-Premises. Restreindre l'accès réseau au serveur. Réinitialiser les secrets de build et jetons d'agent. Désactiver les agents non reconnus. Vérifier et reconstruire les artefacts produits depuis la divulgation. | [https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html](https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html) |
-| **CVE-2026-144994** | 10.0 | N/A | FALSE | TOTOLINK CA1200-PoE firmware 5.9c.3994_B20190326 (fichier web_cste/cgi-bin/downloadFlile.cgi) | Injection de commandes OS (CWE-77 / CWE-78) | Prise de contrôle complète du point d'accès PoE : exécution de commandes en tant que processus web, modification de la configuration réseau, pivot vers les réseaux internes, déni de service et installation d'une persistance. | Active | Appliquer le firmware corrigé fourni par TOTOLINK, restreindre l'accès à l'interface d'administration à des réseaux d'administration dédiés, désactiver l'exposition WAN, ajouter une validation stricte des entrées sur les scripts CGI et surveiller les exécutions de commandes anormales. | [https://cvefeed.io/vuln/detail/CVE-2026-144994](https://cvefeed.io/vuln/detail/CVE-2026-144994)<br>[https://vuldb.com/vuln/449770](https://vuldb.com/vuln/449770) |
-| **CVE-2026-144993** | 9.9 | N/A | FALSE | TOTOLINK CA1200-PoE firmware 5.9c.3994_B20190326 (lib/cste_modules/upgrade.so, fonction setUpgradeFW) | Injection de commandes OS (CWE-77 / CWE-78) | Exécution de commandes arbitraires avec les privilèges du service web, altération du firmware, prise de contrôle de l'équipement et pivot potentiel vers le réseau interne. | Active | Mettre à jour le firmware vers une version corrigée, restreindre l'accès à l'interface de management, valider strictement le paramètre FileName et surveiller les tentatives de mise à jour non autorisées. | [https://cvefeed.io/vuln/detail/CVE-2026-144993](https://cvefeed.io/vuln/detail/CVE-2026-144993)<br>[https://vuldb.com/vuln/449769](https://vuldb.com/vuln/449769) |
-| **CVE-2026-144991** | 9.9 | N/A | FALSE | TOTOLINK CA1200-PoE firmware 5.9c.3994_B20190326 (lib/cste_modules/ap.so, fonction recvUpgradeNewFw) | Injection de commandes OS (CWE-77 / CWE-78) | Exécution de commandes arbitraires à distance, altération du firmware, prise de contrôle de l'équipement et utilisation comme point d'appui pour pivoter vers le réseau interne. | Active | Appliquer le firmware corrigé, restreindre l'accès à l'interface d'administration, filtrer les arguments fwUrl/magicid et surveiller les flux sortants des équipements réseau. | [https://cvefeed.io/vuln/detail/CVE-2026-144991](https://cvefeed.io/vuln/detail/CVE-2026-144991)<br>[https://vuldb.com/vuln/449768](https://vuldb.com/vuln/449768) |
-| **CVE-2026-144990** | 10.0 | N/A | FALSE | TOTOLINK CA1200-PoE firmware 5.9c.3994_B20190326 (lib/cste_modules/system.so, fonction NTPSyncWithHost) | Injection de commandes OS (CWE-77 / CWE-78) | Exécution de commandes arbitraires à distance, compromission totale de l'équipement, altération de la configuration et pivot vers le réseau interne. | Active | Appliquer le firmware corrigé, restreindre l'accès à la fonction NTPSyncWithHost, valider strictement l'argument hostTime et surveiller le trafic sortant des équipements. | [https://cvefeed.io/vuln/detail/CVE-2026-144990](https://cvefeed.io/vuln/detail/CVE-2026-144990)<br>[https://vuldb.com/vuln/449767](https://vuldb.com/vuln/449767) |
-| **CVE-2026-144988** | 10.0 | N/A | FALSE | TOTOLINK CA1200-PoE firmware 5.9c.3994_B20190326 (/bin/lighttpd, fonction Form_Login) | Authentification incorrecte / contournement d'authentification (CWE-287) | Accès non authentifié à l'interface d'administration, modification de la configuration réseau, création de comptes, redirection de trafic et pivot vers le réseau interne. | Active | Mettre à jour le firmware, restreindre l'accès à l'interface d'administration, renforcer la politique d'authentification et surveiller les connexions administratives anormales. | [https://cvefeed.io/vuln/detail/CVE-2026-144988](https://cvefeed.io/vuln/detail/CVE-2026-144988)<br>[https://vuldb.com/vuln/449766](https://vuldb.com/vuln/449766) |
-| **CVE-2026-144939** | 8.8 | N/A | FALSE | Tenda AC5 firmware 03.03.14.11 (composant ucloud, fonction app_set_ucloud_info_clear_account) | Débordement de tampon sur la pile (CWE-119 / CWE-121) | Corruption mémoire, plantage de l'équipement, exécution potentielle de code avec les privilèges du service et compromission locale du routeur. | Active | Appliquer le firmware corrigé, restreindre l'accès local aux équipements, désactiver le composant ucloud si possible et surveiller les redémarrages anormaux. | [https://cvefeed.io/vuln/detail/CVE-2026-144939](https://cvefeed.io/vuln/detail/CVE-2026-144939)<br>[https://vuldb.com/vuln/449758](https://vuldb.com/vuln/449758) |
-| **CVE-2026-144937** | 9.9 | N/A | FALSE | Tenda AC5 firmware 03.03.14.11 (composant ucloud, fonction app_set_ucloud_info_manage_en) | Débordement de tampon sur la pile (CWE-119 / CWE-121) | Corruption mémoire, exécution potentielle de code arbitraire à distance, déni de service et prise de contrôle du routeur. | Active | Appliquer le firmware corrigé, restreindre l'accès à l'interface d'administration, désactiver le composant ucloud si non nécessaire et surveiller les redémarrages anormaux. | [https://cvefeed.io/vuln/detail/CVE-2026-144937](https://cvefeed.io/vuln/detail/CVE-2026-144937)<br>[https://vuldb.com/vuln/449757](https://vuldb.com/vuln/449757) |
-| **CVE-2026-141087** | 8.8 | N/A | FALSE | Plugin WordPress Mail Mint (WPFunnels Team) versions antérieures à 1.32.2 | Cross-Site Request Forgery (CWE-352) | Exécution d'actions administratives non désirées (modification de campagnes, export de contacts, changement de configuration), altération de l'intégrité du site et fuite potentielle de données clients. | Theoretical | Mettre à jour Mail Mint vers la version 1.32.2 ou supérieure, restreindre les privilèges administrateur, activer l'authentification à deux facteurs et sensibiliser les utilisateurs au phishing. | [https://cvefeed.io/vuln/detail/CVE-2026-141087](https://cvefeed.io/vuln/detail/CVE-2026-141087)<br>[https://patchstack.com/database/wordpress/plugin/mail-mint/vulnerability/wordpress-mail-mint-plugin-1-32-2-cross-site-request-forgery-csrf-vulnerability?_s_id=cve](https://patchstack.com/database/wordpress/plugin/mail-mint/vulnerability/wordpress-mail-mint-plugin-1-32-2-cross-site-request-forgery-csrf-vulnerability?_s_id=cve) |
-| **CVE-2026-141056** | 9.8 | N/A | FALSE | Extension WordPress Quiz And Survey Master (quiz-master-next) antérieure à 11.3.3 | Désérialisation de données non fiables / injection d'objet PHP (CWE-502, CAPEC-586) | Exécution de code arbitraire dans le contexte du serveur web, prise de contrôle du site WordPress, vol ou modification de données, pivot vers la base de données et les autres services hébergés sur le serveur. | None | Mettre à jour l'extension vers la version 11.3.3 ou supérieure. En attendant, désactiver l'extension ou restreindre l'accès aux endpoints de formulaires. Appliquer des règles WAF bloquant les charges sérialisées PHP, durcir les permissions du système de fichiers et surveiller les comptes administrateur. | [https://cvefeed.io/vuln/detail/CVE-2026-141056](https://cvefeed.io/vuln/detail/CVE-2026-141056) |
-| **CVE-2026-145572** | 8.8 | N/A | FALSE | Verbb Formie pour Craft CMS : 1.4.22 avant 1.7.0, 2.x avant 2.2.34, 3.x avant 3.1.37 | Injection de template côté serveur (SSTI) via URL de redirection (CWE-1336) | Divulgation de secrets applicatifs (clé de sécurité Craft, identifiants de base de données), permettant la falsification de jetons, l'accès direct à la base de données et, à terme, la compromission complète de l'application. | None | Mettre à jour vers 1.7.0, 2.2.34 ou 3.1.37 selon la branche. Faire tourner la clé de sécurité Craft et les identifiants de base de données. Filtrer les paramètres de redirection et restreindre l'usage de renderObjectTemplate() aux entrées de confiance. | [https://cvefeed.io/vuln/detail/CVE-2026-145572](https://cvefeed.io/vuln/detail/CVE-2026-145572) |
-| **CVE-2026-145571** | 8.3 | N/A | FALSE | Mesop antérieur à 1.3.5 | Pollution d'attributs de classe via restauration d'état UserEvent (CWE-915) | Altération de la configuration et des données de rôle partagées, rupture du rendu pour l'ensemble des sessions, déni de service applicatif et possibilité de contournement de contrôles d'accès si les rôles sont modifiés. | None | Mettre à jour vers Mesop 1.3.5 ou supérieur. Valider strictement les schémas JSON reçus sur /__ui__, filtrer les clés d'attributs par liste blanche et restreindre l'exposition de l'endpoint. | [https://cvefeed.io/vuln/detail/CVE-2026-145571](https://cvefeed.io/vuln/detail/CVE-2026-145571) |
-| **CVE-2026-145564** | 8.2 | N/A | FALSE | ClassGraph avant 4.8.201, 5.x avant 5.0.3 et 6.x avant 6.0.3 | Déni de service par amplification de données compressées (CWE-409) | Indisponibilité du service de scan, crash de la JVM, perte de traitement en cours et possibilité d'épuisement répété des ressources si l'attaquant peut soumettre des archives de façon récurrente. | None | Mettre à jour vers 4.8.201, 5.0.3 ou 6.0.3. Imposer des limites de taille décompressée et de ratio de compression sur les archives traitées, et plafonner la mémoire allouée aux processus de scan. | [https://cvefeed.io/vuln/detail/CVE-2026-145564](https://cvefeed.io/vuln/detail/CVE-2026-145564) |
-| **CVE-2026-145563** | 8.2 | N/A | FALSE | JaVers javers-persistence-sql 5.13.0 avant 7.13.1 | Injection SQL via withChangedProperty() / withChangedPropertyIn() (CWE-89) | Exfiltration de l'historique d'audit et de données d'autres tables via sous-requêtes, atteinte à la confidentialité et à l'intégrité des journaux d'audit, possibilité d'escalade vers d'autres schémas selon les privilèges du compte base de données. | None | Mettre à jour vers JaVers 7.13.1. Utiliser des requêtes paramétrées, valider les noms de propriétés par liste blanche et restreindre les privilèges du compte base de données applicatif. | [https://cvefeed.io/vuln/detail/CVE-2026-145563](https://cvefeed.io/vuln/detail/CVE-2026-145563) |
-| **CVE-2026-145558** | 8.8 | N/A | FALSE | WuKongIM 2.0.8-20241129 jusqu'à 2.2.5-20260422 | Contournement d'authentification via secret JWT par défaut (CWE-1394) | Accès non autorisé aux API d'administration, divulgation de l'historique des messages et de la liste des utilisateurs, perturbation du service par expulsion de connexions ou migration de canaux, atteinte à la confidentialité et à la disponibilité de la messagerie. | None | Mettre à jour WuKongIM, remplacer le secret JWT par défaut par un secret robuste et unique, faire tourner tous les jetons existants et restreindre l'exposition des API Manager. | [https://cvefeed.io/vuln/detail/CVE-2026-145558](https://cvefeed.io/vuln/detail/CVE-2026-145558) |
-| **CVE-2026-145556** | 8.6 | N/A | FALSE | SiYuan antérieur à 3.9.0-alpha.14 | Cross-site scripting stocké via les métadonnées du Web Clipper dans la boîte de réception (CWE-79) | Exécution de code JavaScript dans le contexte de l'application, accès non autorisé à l'ensemble des notes et fichiers de l'espace de travail, modification ou exfiltration de données, voire pivot vers les ressources accessibles depuis le poste. | None | Mettre à jour vers SiYuan 3.9.0-alpha.14 ou supérieur. Assainir les champs de métadonnées du Web Clipper, valider les données des entrées clippées avant rendu et limiter les privilèges de l'API kernel. | [https://cvefeed.io/vuln/detail/CVE-2026-145556](https://cvefeed.io/vuln/detail/CVE-2026-145556) |
-| **CVE-2026-144489** | 8.7 | N/A | FALSE | Teleport 15.4.0 avant 17.7.30 et 18.x avant 18.11.3 | Allocation mémoire non contrôlée / déni de service via trame WebSocket surdimensionnée (CWE-789) | Indisponibilité du Proxy Service Teleport, perte d'accès aux ressources supervisées et aux sessions d'accès à privilèges, perturbation des opérations d'administration et de conformité. | None | Mettre à jour vers 17.7.30 ou 18.11.3. Restreindre l'exposition de /webapi/connectionupgrade, imposer des limites de taille de trame au niveau du reverse proxy et surveiller la consommation mémoire du Proxy Service. | [https://cvefeed.io/vuln/detail/CVE-2026-144489](https://cvefeed.io/vuln/detail/CVE-2026-144489) |
-| **CVE-2026-144181** | 8.8 | N/A | FALSE | Plugin WordPress VibeBP (VibeThemes) versions <= 1.9.9.7.8 | Désérialisation de données non fiables (PHP Object Injection, CWE-502 / CAPEC-586) | Un attaquant disposant d'un compte à faible privilège peut injecter un objet PHP et, selon les classes disponibles dans le plugin et ses dépendances, aboutir à une exécution de code arbitraire, une modification de contenu, une élévation de privilèges ou une exfiltration de données. L'impact de confidentialité, d'intégrité et de disponibilité est élevé. | None | Mettre à jour VibeBP vers une version postérieure à 1.9.9.7.8 dès que disponible, ou désactiver le plugin s'il n'est pas indispensable. Restreindre la création de comptes à faible privilège, activer un WAF avec règles de détection de sérialisation PHP, surveiller l'intégrité des fichiers et appliquer les mises à jour de dépendances. | [https://cvefeed.io/vuln/detail/CVE-2026-144181](https://cvefeed.io/vuln/detail/CVE-2026-144181) |
-| **CVE-2026-138459** | 8.6 | N/A | FALSE | Plugin WordPress Everest Forms (WPEverest) versions < 3.6.6 | Limitation incorrecte d'un chemin d'accès à un répertoire restreint (Path Traversal, CWE-22) menant à une suppression arbitraire de fichiers | La suppression arbitraire de fichiers peut rendre le site indisponible (suppression de fichiers critiques), casser des fonctionnalités, ou faciliter des attaques secondaires en supprimant des fichiers de sécurité ou en provoquant une réinstallation. L'impact sur la disponibilité et l'intégrité est significatif. | None | Mettre à jour Everest Forms vers la version 3.6.6 minimum et vérifier la version installée. Maintenir des sauvegardes fréquentes et testées, activer la surveillance d'intégrité des fichiers, déployer des règles WAF anti-traversée de répertoire et restreindre l'accès aux endpoints AJAX du plugin. | [https://cvefeed.io/vuln/detail/CVE-2026-138459](https://cvefeed.io/vuln/detail/CVE-2026-138459) |
-| **CVE-2026-136107** | 8.8 | N/A | FALSE | Plugin WordPress Dokan / dokan-lite (weDevs) versions < 5.3.8 | Cross-Site Request Forgery (CSRF, CWE-352 / CAPEC-62) | Un attaquant peut, en piégeant un administrateur, modifier la configuration du plugin, changer des rôles ou des paramètres de la boutique, voire créer des comptes non autorisés. L'impact sur l'intégrité et la confidentialité est élevé, avec un risque de prise de contrôle partielle du site e-commerce. | None | Mettre à jour Dokan vers la version 5.3.8 ou ultérieure, vérifier l'activation des protections CSRF, imposer des cookies SameSite stricts, sensibiliser les administrateurs et restreindre les accès à wp-admin par IP ou VPN lorsque possible. | [https://cvefeed.io/vuln/detail/CVE-2026-136107](https://cvefeed.io/vuln/detail/CVE-2026-136107) |
-| **CVE-2026-136071** | 9.8 | N/A | FALSE | Plugin WordPress Tim's Nextcloud SSO OAuth2 (Tim's Solutions) versions < 2.1.0 | Attribution incorrecte de privilèges (CWE-266) menant à une élévation de privilèges | Un attaquant non authentifié peut obtenir un compte à privilèges élevés sur le site WordPress, puis prendre le contrôle complet de l'instance : installation de plugins malveillants, exfiltration de données, défiguration, rebond vers l'infrastructure interne via le SSO. Le risque est critique pour les sites fédérés avec Nextcloud. | None | Mettre à jour le plugin vers la version 2.1.0 ou ultérieure sans délai, ou le désactiver. Auditer les comptes administrateur, activer la MFA, restreindre l'accès à wp-login.php et wp-admin, surveiller les journaux d'authentification et les changements de rôle. | [https://cvefeed.io/vuln/detail/CVE-2026-136071](https://cvefeed.io/vuln/detail/CVE-2026-136071) |
-| **CVE-2026-139281** | 9.1 | N/A | FALSE | Noyau Linux — sous-système Netfilter conntrack (net/ipv6/netfilter/nf_conntrack_reasm.c), présent depuis la version 2.6.15 | Dépassement de tampon lors de la réassemblage de fragments IPv6 (contournement de pare-feu stateful) | Un attaquant distant, sans identifiants ni interaction utilisateur, peut faire passer du trafic IPv6 forgé à travers un pare-feu stateful et atteindre des services censés être bloqués. L'impact est majeur lorsque le pare-feu de l'hôte constitue la seule barrière entre un service sensible et Internet, ouvrant la voie à un accès non autorisé, voire à une compromission complète. | Theoretical | Appliquer les mises à jour noyau vers les premières versions corrigées (5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, mainline 7.4-rc1). Pour Debian bookworm/trixie et Ubuntu, dont les paquets sont encore en attente ou en évaluation, désactiver IPv6 si non nécessaire et renforcer le filtrage en amont (pare-feu réseau, ACL, load balancer). Ne pas considérer le pare-feu local comme unique mesure de protection. | [https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html) |
-| **** | N/A | N/A | TRUE | PingIDM (Ping Identity) et Azure API Management (Microsoft) — trois vulnérabilités critiques non nommées dans la source | Vulnérabilités critiques dans la couche d'identité et les passerelles API, exploitées activement (identifiants CVE non précisés dans l'article) | Compromission de la couche d'authentification avec possibilité d'usurpation d'identité à grande échelle, accès latéral aux systèmes fédérés et aux données d'agences gouvernementales, fuite de données, mouvement vers les partenaires tiers et les collectivités, et risque de persistance durable via la création d'applications ou de certificats malveillants dans l'IdP. | Active | Appliquer sans délai les correctifs éditeurs sur PingIDM et Azure API Management, en priorisant les instances exposées sur Internet ; restreindre l'accès aux interfaces d'administration et aux endpoints API non nécessaires ; faire tourner les secrets et certificats de fédération ; révoquer les sessions et jetons actifs ; vérifier les versions et la configuration des passerelles API ; isoler les sauvegardes du réseau de production ; suivre le catalogue KEV de la CISA pour la confirmation des identifiants CVE et des échéances de remédiation. | [https://theperimetersite.com/report/565](https://theperimetersite.com/report/565)<br>[https://infosec.exchange/@theperimetersite/117736211972116567](https://infosec.exchange/@theperimetersite/117736211972116567) |
+| **CVE-2026-114938** | N/A | N/A | FALSE | Composant Java (vulnérabilité surnommée « Java4Shell ») – périmètre exact non précisé dans les sources | Vulnérabilité critique de type exécution de code (RCE) affectant un composant Java (détail technique non fourni par les sources) | Potentiel : exécution de code arbitraire à distance sur les applications s'appuyant sur le composant Java vulnérable, avec pour conséquence une compromission complète de l'hôte applicatif, un vol de données et un mouvement latéral vers les systèmes internes. L'impact réel reste indéterminé faute de détails techniques publiés dans le corpus. | Theoretical | 1) Identifier sans délai toutes les occurrences du composant Java concerné dans le SI (inventaire logiciel, scan de dépendances type SCA). 2) Appliquer le correctif éditeur dès sa publication et, en attendant, restreindre l'exposition Internet des services Java non indispensables. 3) Déployer des règles WAF/IPS de virtual patching sur les endpoints Java exposés. 4) Surveiller les processus enfants anormaux des JVM et les connexions sortantes inhabituelles. 5) Suivre les avis officiels (NVD, CERT-FR, éditeur) pour obtenir le périmètre exact des versions affectées. | [https://securityaffairs.com/204803/ai/security-affairs-ai-cybersecurity-newsletter-round-11.html](https://securityaffairs.com/204803/ai/security-affairs-ai-cybersecurity-newsletter-round-11.html)<br>[https://securityaffairs.com/204778/breaking-news/security-affairs-malware-newsletter-round-125.html](https://securityaffairs.com/204778/breaking-news/security-affairs-malware-newsletter-round-125.html)<br>[https://securityaffairs.com/204767/security/security-affairs-newsletter-round-607-by-pierluigi-paganini-international-edition.html](https://securityaffairs.com/204767/security/security-affairs-newsletter-round-607-by-pierluigi-paganini-international-edition.html) |
+| **CVE-2026-145824** | 8.5 | N/A | FALSE | Red Star OS 3.0 – démon securityd (socket Unix) | Élévation de privilèges locaux – CWE-306 (absence d'authentification pour une fonction critique) | Un attaquant disposant d'un compte local non privilégié obtient un accès root complet sur le système : lecture/écriture de tous les fichiers, désactivation des mécanismes de sécurité, installation de persistance et pivot vers les systèmes adjacents. | Theoretical | 1) Retirer le bit world-writable du socket Unix utilisé par securityd et restreindre son accès aux seuls comptes légitimes. 2) Implémenter une validation de l'appelant (contrôle d'identité/UID) sur les connexions au socket. 3) Faire en sorte que securityd n'exécute que des scripts explicitement autorisés et signés. 4) Auditer régulièrement les permissions des sockets et fichiers de service. 5) Appliquer le correctif éditeur dès disponibilité. | [https://cvefeed.io/vuln/detail/CVE-2026-145824](https://cvefeed.io/vuln/detail/CVE-2026-145824)<br>[https://www.vulncheck.com/advisories/red-star-os-3.0-local-privilege-escalation-via-securityd-socket](https://www.vulncheck.com/advisories/red-star-os-3.0-local-privilege-escalation-via-securityd-socket) |
+| **CVE-2026-145823** | 8.5 | N/A | FALSE | Red Star OS 3.0 – démon root duid (mémoire partagée System V) | Injection de commandes OS – CWE-78 (neutralisation incorrecte d'éléments spéciaux dans une commande OS) | Élévation de privilèges locale vers root : contrôle total du système, contournement des mécanismes de sécurité, accès aux données sensibles et possibilité d'établir une persistance furtive. | Theoretical | 1) Supprimer les permissions world-writable sur les segments de mémoire partagée System V utilisés par duid. 2) Valider et assainir toutes les entrées traitées par le démon duid (échappement, liste blanche de caractères). 3) Restreindre l'exécution des commandes mount-VDI aux utilisateurs et chemins autorisés. 4) Auditer régulièrement les permissions IPC (ipcs) et les journaux du démon. 5) Appliquer le correctif éditeur dès publication. | [https://cvefeed.io/vuln/detail/CVE-2026-145823](https://cvefeed.io/vuln/detail/CVE-2026-145823)<br>[https://www.vulncheck.com/advisories/red-star-os-3.0-os-command-injection-via-duid-shared-memory](https://www.vulncheck.com/advisories/red-star-os-3.0-os-command-injection-via-duid-shared-memory) |
+| **CVE-2026-145822** | 8.5 | N/A | FALSE | Red Star OS 3.0 – binaire imagemount | Injection de commandes OS – CWE-78 (neutralisation incorrecte d'éléments spéciaux dans une commande OS) | Élévation de privilèges locale vers root, permettant la prise de contrôle complète du système, la désactivation des protections, l'exfiltration de données et l'installation de persistance. | Theoretical | 1) Assainir toutes les entrées passées au binaire imagemount et proscrire l'usage de popen() avec des données non validées. 2) Restreindre au maximum les autorisations sudo sans mot de passe, en particulier sur les binaires acceptant des arguments contrôlés par l'utilisateur. 3) Mettre à jour imagemount vers une version corrigée dès disponibilité. 4) Auditer les règles sudoers et surveiller les exécutions privilégiées. 5) Appliquer le principe du moindre privilège sur les comptes locaux. | [https://cvefeed.io/vuln/detail/CVE-2026-145822](https://cvefeed.io/vuln/detail/CVE-2026-145822)<br>[https://www.vulncheck.com/advisories/red-star-os-3.0-os-command-injection-via-imagemount-privilege-escalation](https://www.vulncheck.com/advisories/red-star-os-3.0-os-command-injection-via-imagemount-privilege-escalation) |
+| **CVE-2026-145801** | 8.8 | N/A | FALSE | gensio (libgensio) versions 2.1.2 à 2.8.15 et 3.0.0 à 3.0.4 | Sous-dépassement d'entier (CWE-191) entraînant une divulgation de mémoire heap | Divulgation de données sensibles présentes en mémoire (identifiants, clés, jetons de session, contenus de buffers) et déni de service par assertion fatale. Sur un bastion de console ou une appliance d'accès série, la fuite peut mener à une compromission élargie de l'infrastructure d'administration. | Theoretical | Mettre à jour vers gensio 3.0.5 ou supérieur (correctif commit fb51d16b01210f25e69324b58562deb0b306b2c4). En attendant, restreindre l'exposition réseau des canaux mux, désactiver les fonctionnalités mux non utilisées, surveiller la mémoire heap et les crashs par assertion, et considérer toute instance exposée comme potentiellement compromise au niveau des secrets en mémoire. | [https://cvefeed.io/vuln/detail/CVE-2026-145801](https://cvefeed.io/vuln/detail/CVE-2026-145801)<br>[https://www.vulncheck.com/advisories/gensio-2.1.2-through-2.8.15-and-3.0.0-before-3.0.5-heap-memory-disclosure-via-mux](https://www.vulncheck.com/advisories/gensio-2.1.2-through-2.8.15-and-3.0.0-before-3.0.5-heap-memory-disclosure-via-mux)<br>[https://github.com/cminyard/gensio/security/advisories/GHSA-wj9x-vf3p-jwx4](https://github.com/cminyard/gensio/security/advisories/GHSA-wj9x-vf3p-jwx4) |
+| **CVE-2026-145800** | 8.2 | N/A | FALSE | gensio (libgensio) version 2.8.15 et versions 3.0.0 à 3.0.4 | Débordement de tampon heap (CWE-131, calcul incorrect de taille) dans le filtre msgdelim | Corruption de la mémoire heap pouvant conduire à un déni de service (abort) et, selon l'allocateur et l'agencement mémoire, à une exécution de code arbitraire dans le contexte du service. Les équipements d'accès console et passerelles série sont particulièrement exposés. | Theoretical | Mettre à jour vers gensio 3.0.5 ou supérieur (commit 87a40f29ded1aab54787b553fa939ea000ee8a0d). À défaut, désactiver le filtre msgdelim, restreindre l'accès réseau aux pairs légitimes et surveiller les corruptions heap et aborts anormaux. | [https://cvefeed.io/vuln/detail/CVE-2026-145800](https://cvefeed.io/vuln/detail/CVE-2026-145800)<br>[https://www.vulncheck.com/advisories/gensio-2.8.15-and-3.0.0-through-3.0.4-heap-buffer-overflow-via-msgdelim-filter](https://www.vulncheck.com/advisories/gensio-2.8.15-and-3.0.0-through-3.0.4-heap-buffer-overflow-via-msgdelim-filter)<br>[https://github.com/cminyard/gensio/security/advisories/GHSA-9r8p-38wq-wh48](https://github.com/cminyard/gensio/security/advisories/GHSA-9r8p-38wq-wh48) |
+| **CVE-2026-139281** | 9.1 | N/A | FALSE | Noyau Linux, sous-système Netfilter conntrack (versions depuis 2.6.15 ; correctifs 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 et 7.4-rc1) | Troncature d'entier (CWE-197) dans find_prev_fhdr() du code de réassemblage IPv6 de Netfilter conntrack | Contournement des règles de pare-feu stateful : un attaquant distant non authentifié peut atteindre des services internes normalement filtrés (bases de données, interfaces d'administration, applications internes). Sur un routeur ou pare-feu Linux, le périmètre devient perméable, ouvrant la voie à une reconnaissance interne et à une compromission plus large. | Theoretical | Appliquer les correctifs noyau des distributions dès disponibilité (le correctif upstream remplace la variable u8 par un int dans find_prev_fhdr()). En attendant, désactiver IPv6 sur les systèmes qui n'en ont pas besoin (procédure Red Hat access.redhat.com/solutions/8709) ou filtrer les fragments IPv6 à en-têtes d'extension longs, et renforcer l'authentification des services internes. | [https://www.techradar.com/pro/security/experts-warn-hackers-can-crack-linux-firewalls-using-a-21-year-old-security-flaw](https://www.techradar.com/pro/security/experts-warn-hackers-can-crack-linux-firewalls-using-a-21-year-old-security-flaw)<br>[https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html](https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html) |
+| **CVE-2026-145832** | 8.8 | N/A | FALSE | Team Fortress 2 (moteur Source) avant le build 26876676 | Débordement de tampon heap (CWE-131) via VScript NetProps.SetPropString | Exécution de code arbitraire sur les clients et serveurs de jeu, fuite de données mémoire, crashs et prise de contrôle de serveurs communautaires. Les joueurs rejoignant des serveurs tiers sont exposés sans interaction autre que le chargement de la carte. | Theoretical | Mettre à jour Team Fortress 2 vers le build 26876676 ou supérieur, valider l'intégrité des fichiers de jeu, restreindre l'usage de cartes communautaires et de scripts VScript non approuvés, et surveiller les crashs liés au chargement de cartes. | [https://cvefeed.io/vuln/detail/CVE-2026-145832](https://cvefeed.io/vuln/detail/CVE-2026-145832)<br>[https://www.vulncheck.com/advisories/team-fortress-2-before-build-26876676-heap-overflow-via-vscript-netprops-setpropstring](https://www.vulncheck.com/advisories/team-fortress-2-before-build-26876676-heap-overflow-via-vscript-netprops-setpropstring) |
+| **CVE-2026-145831** | 9.1 | N/A | FALSE | Tbed jusqu'à la version 20240319 | Traversée de répertoire (CWE-22) permettant l'écrasement et la suppression arbitraire de fichiers | Suppression ou écrasement arbitraire de fichiers applicatifs et système accessibles au compte de service, entraînant un déni de service, une perte de données, voire une compromission via l'écrasement de fichiers de configuration ou de code exécutable. | Theoretical | Mettre à jour Tbed vers une version corrigée, supprimer ou réécrire la fonction SetFiles.changeFile_new, assainir et canonicaliser tous les noms de fichiers téléversés, imposer une authentification et une autorisation avant toute opération fichier, et filtrer les séquences de traversée au niveau du proxy inverse. | [https://cvefeed.io/vuln/detail/CVE-2026-145831](https://cvefeed.io/vuln/detail/CVE-2026-145831)<br>[https://www.vulncheck.com/advisories/tbed-through-20240319-path-traversal-file-deletion-via-upload-filename](https://www.vulncheck.com/advisories/tbed-through-20240319-path-traversal-file-deletion-via-upload-filename)<br>[https://github.com/carfeii/oss/blob/main/Tbed.md](https://github.com/carfeii/oss/blob/main/Tbed.md) |
+| **CVE-2026-145829** | N/A | N/A | FALSE | Contrast jusqu'à la version 1.28.1 | Preuve d'attestation non liée au handshake TLS (défaut de liaison de canal, CWE-287) | Affaiblissement de la confiance accordée aux attestations d'intégrité : un attaquant en position d'intermédiaire pourrait faire accepter un nœud non légitime ou rejouer une attestation, avec un risque d'injection de données falsifiées dans la plateforme de sécurité et de contournement des contrôles basés sur l'attestation. | Theoretical | Mettre à jour Contrast vers une version corrigée fournie par l'éditeur, imposer une validation stricte des certificats TLS sur les flux d'attestation, restreindre l'exposition des endpoints concernés et vérifier l'intégrité des agents déployés. | [https://cvefeed.io/vuln/detail/CVE-2026-145829](https://cvefeed.io/vuln/detail/CVE-2026-145829) |
+| **CVE-2026-145826** | 9.1 | N/A | FALSE | Assinador Serpro avant la version 4.6.0 | Validation de certificat TLS incorrecte (CWE-295) permettant une attaque de type Man-in-the-Middle | Compromission de l'intégrité des signatures et horodatages : un attaquant peut faire accepter des certificats révoqués, falsifier des dates de signature, ou distribuer des mises à jour altérées. Les conséquences juridiques et opérationnelles sont importantes pour les organisations utilisant ce logiciel pour des actes officiels. | Theoretical | Mettre à jour vers Assinador Serpro 4.6.0 ou supérieur, s'assurer que les vérifications de certificat et de nom d'hôte TLS sont activées, valider les configurations serveur et privilégier l'épinglage de certificats pour les flux de mise à jour, CRL, OCSP et TSA. | [https://cvefeed.io/vuln/detail/CVE-2026-145826](https://cvefeed.io/vuln/detail/CVE-2026-145826)<br>[https://www.vulncheck.com/advisories/assinador-serpro-before-4.6.0-improper-tls-certificate-validation-enabling-mitm](https://www.vulncheck.com/advisories/assinador-serpro-before-4.6.0-improper-tls-certificate-validation-enabling-mitm)<br>[https://artefatos-assinador.serpro.gov.br/downloads/4.6.0/RELEASE_NOTES_4.6.0.md](https://artefatos-assinador.serpro.gov.br/downloads/4.6.0/RELEASE_NOTES_4.6.0.md) |
+| **CVE-2026-145825** | 9.8 | N/A | FALSE | Memphis jusqu’à 1.4.4 | Contournement d’authentification par identifiants root par défaut (CWE-1392) | Prise de contrôle administrative de l’instance : gestion des utilisateurs, tenants, stations et données broker, avec risque de modification ou d’exfiltration des données et de perturbation du service. | Theoretical | Mettre à jour Memphis vers une version corrigée, définir un ROOT_PASSWORD fort et unique, vérifier que la variable n’est jamais vide, restreindre l’accès à l’API de management et surveiller les connexions root. | [https://cvefeed.io/vuln/detail/CVE-2026-145825](https://cvefeed.io/vuln/detail/CVE-2026-145825)<br>`hxxps://cvefeed[.]io/vuln/detail/CVE-2026-145825` |
+| **CVE-2026-145821** | 8.2 | N/A | FALSE | Sim avant 0.9.65 | Traversée de répertoire (CWE-22) via le contrôle de préfixe public de /api/files/serve | Lecture non autorisée de fichiers privés stockés dans Azure Blob, pouvant exposer des données de workspace, des documents sensibles ou des secrets. | Theoretical | Mettre à jour Sim vers 0.9.65 ou ultérieur, restreindre l’exposition de /api/files/serve, vérifier les contrôles de préfixe et surveiller les requêtes de traversée. | [https://cvefeed.io/vuln/detail/CVE-2026-145821](https://cvefeed.io/vuln/detail/CVE-2026-145821)<br>`hxxps://cvefeed[.]io/vuln/detail/CVE-2026-145821` |
+| **CVE-2026-145820** | 8.7 | N/A | FALSE | Dragonfly jusqu’à 2.1.0 | Épuisement de mémoire par allocation non bornée (CWE-770) | Déni de service par saturation mémoire et crash du serveur Dragonfly, pouvant impacter les applications dépendantes. | Theoretical | Mettre à jour Dragonfly vers une version corrigée, restreindre l’accès au port RESP, limiter les connexions et surveiller la consommation mémoire. | [https://cvefeed.io/vuln/detail/CVE-2026-145820](https://cvefeed.io/vuln/detail/CVE-2026-145820)<br>`hxxps://cvefeed[.]io/vuln/detail/CVE-2026-145820` |
+| **CVE-2026-145814** | 9.2 | N/A | FALSE | MeterSphere 3.6.4-lts à 3.6.10-lts | Contournement d’authentification (CWE-287) via ApiKeyHandler.getUser | Prise de contrôle de comptes et de l’instance MeterSphere, avec accès aux projets, tests et configurations sensibles. | Theoretical | Mettre à jour MeterSphere vers une version corrigée, révoquer et faire tourner les accessKey, restreindre l’API et renforcer la validation des signatures. | [https://cvefeed.io/vuln/detail/CVE-2026-145814](https://cvefeed.io/vuln/detail/CVE-2026-145814)<br>`hxxps://cvefeed[.]io/vuln/detail/CVE-2026-145814` |
+| **CVE-2026-145813** | 8.7 | N/A | FALSE | Aptos Go SDK jusqu’à 1.14.0 et 2.0.0 à 2.3.0 | Allocation mémoire non bornée (CWE-789) dans la désérialisation BCS MultiKey | Déni de service par crash du processus pour out-of-memory, pouvant affecter les services utilisant le SDK. | Theoretical | Mettre à jour Aptos Go SDK vers une version corrigée, éviter de traiter des données BCS non fiables sans validation, limiter les tailles et surveiller la mémoire. | [https://cvefeed.io/vuln/detail/CVE-2026-145813](https://cvefeed.io/vuln/detail/CVE-2026-145813)<br>`hxxps://cvefeed[.]io/vuln/detail/CVE-2026-145813` |
+| **CVE-2026-145811** | 9.4 | N/A | FALSE | Mycodo avant 8.18.0 | Absence d’authentification pour fonction critique (CWE-306) sur le service RPC Pyro5 | Manipulation d’équipements physiques, perturbation des contrôles industriels ou domestiques et arrêt du service, avec des conséquences potentiellement matérielles. | Theoretical | Mettre à jour Mycodo vers 8.18.0 ou ultérieur, restreindre l’accès au port 9080, désactiver le RPC Pyro5 si inutile et segmenter le réseau. | [https://cvefeed.io/vuln/detail/CVE-2026-145811](https://cvefeed.io/vuln/detail/CVE-2026-145811)<br>`hxxps://cvefeed[.]io/vuln/detail/CVE-2026-145811` |
+| **CVE-2026-145810** | 9.8 | N/A | FALSE | NebulaGraph jusqu’à 3.8.0 | Absence d’authentification pour fonction critique (CWE-306) dans les RPC de gestion des utilisateurs metad | Prise de contrôle complète de tous les espaces de graphe et des comptes, avec risque d’exfiltration ou d’altération des données. | Theoretical | Mettre à jour NebulaGraph vers une version corrigée, restreindre l’accès au port metad, réinitialiser les identifiants et revoir les privilèges. | [https://cvefeed.io/vuln/detail/CVE-2026-145810](https://cvefeed.io/vuln/detail/CVE-2026-145810)<br>`hxxps://cvefeed[.]io/vuln/detail/CVE-2026-145810` |
+| **CVE-2026-145808** | 8.7 | N/A | FALSE | Hugging Face Transformers avant 5.25.0 | Autorisation incorrecte (CWE-863) dans le contournement du pin de modèle via /load_model | Épuisement de la mémoire hôte ou GPU et, si trust_remote_code est activé, exécution de code arbitraire issu du dépôt choisi. | Theoretical | Mettre à jour Transformers vers 5.25.0 ou ultérieur, désactiver trust_remote_code, restreindre l’accès aux répertoires de modèles et aux dépôts Hub, et limiter l’exposition des endpoints de chargement. | [https://cvefeed.io/vuln/detail/CVE-2026-145808](https://cvefeed.io/vuln/detail/CVE-2026-145808)<br>`hxxps://cvefeed[.]io/vuln/detail/CVE-2026-145808` |
+| **CVE-2026-145805** | 8.8 | N/A | FALSE | FiftyOne (Voxel51) jusqu'à la version 1.22.1 incluse | Cross-Site Request Forgery (CWE-352) conduisant à une exécution de code à distance | Exécution de code arbitraire sur le serveur FiftyOne : accès aux jeux de données et modèles, vol de secrets applicatifs et cloud, pivot vers les systèmes internes accessibles depuis l'instance, altération ou destruction des données d'annotation et des artefacts ML. | Theoretical | Mettre à jour FiftyOne vers la version 1.22.2 ou ultérieure. En attendant, restreindre l'accès au endpoint /operators/execute (WAF, reverse proxy), imposer une authentification et des jetons CSRF, vérifier l'en-tête Origin, et ne pas exposer l'interface FiftyOne sur des réseaux non maîtrisés. | [https://cvefeed.io/vuln/detail/CVE-2026-145805](https://cvefeed.io/vuln/detail/CVE-2026-145805)<br>[https://www.vulncheck.com/advisories/fiftyone-through-1.22.1-csrf-rce-via-operators-execute-endpoint](https://www.vulncheck.com/advisories/fiftyone-through-1.22.1-csrf-rce-via-operators-execute-endpoint) |
+| **CVE-2026-145797** | 8.6 | N/A | FALSE | Pi-hole FTL 6.8 avec Pi-hole Core antérieur à 6.6 | Injection SQL (CWE-89) menant à une exécution de commandes système | Exécution de commandes arbitraires sur l'hôte Pi-hole sous l'utilisateur pihole : modification de la résolution DNS de tout le réseau, redirection ou interception de trafic, persistance, pivot vers les systèmes internes. | Theoretical | Mettre à jour Pi-hole Core vers 6.6 ou ultérieur et FTL vers 6.9 ou ultérieur. Restreindre l'accès à l'API d'administration aux réseaux d'administration, activer l'authentification forte et surveiller les modifications de configuration. | [https://cvefeed.io/vuln/detail/CVE-2026-145797](https://cvefeed.io/vuln/detail/CVE-2026-145797)<br>[https://www.vulncheck.com/advisories/pi-hole-ftl-6.8-with-pi-hole-core-before-6.6-os-command-execution-via-sql-injection-in-files-gravity](https://www.vulncheck.com/advisories/pi-hole-ftl-6.8-with-pi-hole-core-before-6.6-os-command-execution-via-sql-injection-in-files-gravity)<br>[https://github.com/pi-hole/FTL/security/advisories/GHSA-pj9m-9623-2g75](https://github.com/pi-hole/FTL/security/advisories/GHSA-pj9m-9623-2g75)<br>[https://github.com/pi-hole/pi-hole/security/advisories/GHSA-cq9w-mv93-mxh7](https://github.com/pi-hole/pi-hole/security/advisories/GHSA-cq9w-mv93-mxh7) |
+| **CVE-2026-145796** | 8.5 | N/A | FALSE | lcapy jusqu'à la version 1.26 incluse | Injection de code / eval injection (CWE-95) | Exécution de code arbitraire sur le poste de l'ingénieur ou dans le pipeline d'analyse : vol de secrets et de propriété intellectuelle, altération de résultats de simulation, persistance sur les stations de travail techniques. | Theoretical | Mettre à jour lcapy vers 1.27 ou ultérieur, ne pas analyser de netlists non fiables, valider les valeurs de composants en entrée et exécuter les analyses dans un environnement isolé. | [https://cvefeed.io/vuln/detail/CVE-2026-145796](https://cvefeed.io/vuln/detail/CVE-2026-145796)<br>[https://www.vulncheck.com/advisories/lcapy-through-1.26-code-injection-via-netlist-component-values](https://www.vulncheck.com/advisories/lcapy-through-1.26-code-injection-via-netlist-component-values)<br>[https://github.com/mph-/lcapy/issues/175](https://github.com/mph-/lcapy/issues/175) |
+| **CVE-2026-139934** | N/A | N/A | TRUE | Microsoft Azure API Management (APIM) - niveaux Classic : Developer, Basic, Standard, Premium | Autorisation incorrecte dans le plan de gestion (élévation de privilèges) | Élévation de privilèges sur le plan de gestion APIM : accès et modification des secrets (clés d'abonnement, valeurs nommées, identifiants backend, secrets OAuth2/OIDC), création de comptes, modification ou suppression de données, et compromission en chaîne des services consommant ces secrets. | Active | Prioriser la remédiation de la CVE-2026-139934. La mitigation plateforme n'invalide pas les identifiants potentiellement dérobés : consulter l'avis Azure Service Health (MZK9-GH0), faire tourner tous les secrets APIM Classic, migrer vers Azure Key Vault, restreindre l'accès réseau et RBAC, et enquêter sur l'activité des systèmes auxquels ces identifiants donnent accès. | [https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144](https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144) |
+| **CVE-2026-138114** | 9.1 | N/A | FALSE | Devolutions Server 2026.3.x avant 2026.3.16 et 2026.2.x avant 2026.2.26 | Contournement d'authentification (CWE-287) sur la connexion des utilisateurs de domaine | Accès non authentifié au coffre de mots de passe et aux identifiants des systèmes les plus sensibles de l'organisation, avec risque de compromission en chaîne de l'ensemble du SI et d'escalade vers les comptes à privilèges. | None | Mettre à jour vers Devolutions Server 2026.3.16 ou 2026.2.26 (avis DEVO-2026-0048) après sauvegarde de la base SQL, du dossier web et des clés de chiffrement. En attendant, supprimer l'exposition Internet, restreindre l'accès aux sous-réseaux d'administration et activer une surveillance renforcée des connexions. | [https://errorbudget.io/fixes/cve-2026-138114-devolutions-server-login-auth-bypass](https://errorbudget.io/fixes/cve-2026-138114-devolutions-server-login-auth-bypass) |
 
 ---
 
@@ -149,36 +135,35 @@ _Aucun acteur identifié._
 
 ---
 
-<div id="possible-phishing-on-hxxpsus10campaign-archivecomu9415467c8c627102ea990f63eidc5829768b8-analysis-at-httpsurldnaioscan6b1489823b775000080d88b9-cybersecurity-phishing-infosec-urldna-scam-infosec"></div>
+<div id="possible-phishing-on-hxxpspub-3947d804eee546aeae9d5718fa1c316ar2devindexhtml-analysis-at-httpsurldnaioscan6b15daed3b775000061674b6-cybersecurity-phishing-infosec-urldna-scam-infosec"></div>
 
-## Possible Phishing 🎣  on: ⚠️hxxps[:]//us10[.]campaign-archive[.]com/?u=9415467c8c627102ea990f63e&id=c5829768b8  🧬 Analysis at: https://urldna.io/scan/6b1489823b775000080d88b9 #cybersecurity #phishing #infosec #urldna #scam #infosec
+## Possible Phishing 🎣  on: ⚠️hxxps[:]//pub-3947d804eee546aeae9d5718fa1c316a[.]r2[.]dev/index[.]html  🧬 Analysis at: https://urldna.io/scan/6b15daed3b775000061674b6 #cybersecurity #phishing #infosec #urldna #scam #infosec
 
 ### Résumé
 
-Le 5 décembre 2026 à 07:00 UTC, urlDNA a classé l'URL hxxps://ledgrr-com-hlp[.]wasmer[.]app comme « Warning! Potential malicious page ». La page usurpe la marque Ledger : titre et meta-description « Ledger.com/Start® – How to Install Ledger Live & Initialize Device », contenu reproduisant un tutoriel d'installation de Ledger Live et d'initialisation d'un portefeuille matériel (Nano S/X), incluant l'étape de saisie et de confirmation de la phrase de récupération de 24 mots. Le nom de domaine combine un typosquat (« ledgrr ») et un motif « -com-hlp » et est hébergé sur la plateforme edge Wasmer (sous-domaine de wasmer.app). La résolution pointe vers 91[.]134[.]68[.]236 (AS16276, OVH SAS, Wattrelos, France). Le certificat TLS est un wildcard Let's Encrypt *.wasmer.app valide du 13 octobre 2026 au 11 janvier 2027. Le scan a été effectué avec un user-agent mobile (Android 10, Chrome 113).
+La source (URLDNA) signale une possible page d'hameçonnage accessible à l'adresse hxxps[:]//facebook-vu[.]blogspot[.]com/?m=1, avec un lien vers l'analyse automatique du service (identifiant de scan 6b1594d23b7750000616714b). Le titre de la source ne précise ni la marque exactement imitée, ni l'acteur, ni le volume de victimes ; il s'agit d'une détection automatisée de type « possible phishing » publiée le 6 décembre 2026.
 
 ---
 
 ### Analyse opérationnelle
 
-La page ne cherche pas à exploiter une vulnérabilité mais à obtenir la phrase de récupération (seed) du portefeuille : la compromission aboutit à un vol direct et irréversible de crypto-actifs, sans malware à détecter sur le poste. Deux angles de détection sont donc prioritaires : la couche réseau (URL/domaine/IP) et la couche humaine (signalement utilisateur). L'hébergement sur une plateforme PaaS/edge légitime (wasmer.app) rend inefficaces les filtrages fondés uniquement sur la réputation du domaine racine ou sur la validation du certificat : le certificat wildcard est authentique et l'infrastructure est mutualisée. Le filtrage doit donc porter sur le nom d'hôte complet et sur les motifs lexicaux (marque + « -com-hlp »). L'usage d'un user-agent mobile suggère une diffusion via messagerie, SMS ou réseaux sociaux plutôt que par courriel d'entreprise ; les journaux proxy mobiles/MDM doivent être inclus dans le périmètre de recherche. En réponse, toute saisie de seed doit être traitée comme une compromission avérée : transfert des fonds, rotation des accès交易所 et des comptes associés, revue des appareils.
+L'URL repose sur un sous-domaine hébergé sur Blogspot[.]com, un domaine de réputation établie : cela contourne fréquemment les filtres naïfs basés sur la réputation de domaine et les catégorisations web. Le paramètre « ?m=1 » correspond à la version mobile du blog, souvent utilisée pour servir une page différente selon le user-agent et échapper aux sandbox desktop. Pour le SOC : rechercher dans les logs proxy/DNS les requêtes vers ce FQDN, vérifier les soumissions de formulaires et les authentifications réussies vers des fournisseurs d'identité sociaux dans la même fenêtre temporelle, bloquer l'URL au niveau proxy/CASB, et réinitialiser les identifiants des utilisateurs ayant interagi. La détection étant automatisée et non corroborée, la fiabilité de l'IOC est moyenne : confirmer par analyse manuelle de la page avant blocage définitif.
 
 ---
 
 ### Implications stratégiques
 
-L'abus de plateformes serverless/edge comme infrastructure d'hameçonnage constitue une tendance de fond : coût quasi nul, mise en ligne en minutes, TLS valide fourni par défaut, et rotation facile des sous-domaines pour contourner les blocklists. Pour les acteurs de la crypto (Ledger en premier lieu), cela se traduit par une pression continue sur la marque et sur la confiance des utilisateurs, avec un risque de pertes financières directes pour les clients et un risque réputationnel pour l'éditeur. Les organisations dont les collaborateurs détiennent des crypto-actifs (finance, tech, direction générale) doivent considérer ce vecteur comme un risque de perte financière personnelle à impact professionnel (hameçonnage ciblé ultérieur, compromission de comptes). La capacité à obtenir un takedown rapide auprès des hébergeurs PaaS et à maintenir une veille de marque active devient un indicateur de maturité défensive.
+L'abus d'infrastructures légitimes (Blogspot, Cloudflare R2, GitHub Pages) pour héberger du phishing érode la confiance accordée aux domaines de réputation établie et rend obsolètes les modèles de blocage par catégorie. Le vol d'identifiants de réseaux sociaux a un impact business indirect mais réel : de nombreux collaborateurs utilisent des comptes personnels (connexion via Facebook/Google) pour des services tiers, ce qui ouvre une voie de propagation vers l'écosystème professionnel. La tendance impose de déplacer la détection vers le comportement (soumission de formulaire, changement d'ASN, nouvelle session) plutôt que vers la seule réputation de domaine.
 
 ---
 
 ### Recommandations
 
-* Bloquer au niveau DNS/proxy l'URL hxxps://ledgrr-com-hlp[.]wasmer[.]app/ et l'IP 91[.]134[.]68[.]236.
-* Ajouter une règle de détection sur les sous-domaines de plateformes PaaS/edge (wasmer.app et équivalents) contenant un nom de marque connue.
-* Traiter toute saisie de phrase de récupération comme une compromission : transfert des fonds et rotation des accès.
-* Renforcer la sensibilisation sur les faux tutoriels d'installation de portefeuilles matériels et l'absence de légitimité de toute demande de seed.
-* Mettre en place une veille de marque automatisée sur les typosquats et lancer les takedowns via les canaux des hébergeurs.
-* Journaliser et conserver les requêtes proxy/DNS mobiles pour permettre l'investigation a posteriori.
+* Bloquer l'URL et le FQDN au niveau proxy, DNS et passerelle de messagerie après confirmation manuelle.
+* Rechercher rétroactivement les accès dans les logs proxy/DNS sur au moins 30 jours.
+* Réinitialiser les identifiants et révoquer les sessions des utilisateurs ayant saisi des informations.
+* Ajouter une règle de détection sur les URL de type « marque + suffixe » hébergées sur des plateformes de blog grand public.
+* Sensibiliser les utilisateurs aux pages mobiles d'hameçonnage imitant les portails de réseaux sociaux.
 
 ---
 
@@ -186,38 +171,38 @@ L'abus de plateformes serverless/edge comme infrastructure d'hameçonnage consti
 
 #### Phase 1 — Préparation
 
-* Référencer les domaines légitimes de l'éditeur (ledger.com) et les motifs de typosquat associés (ledgrr, ledger-com, -hlp, -start) dans les règles de filtrage et de brand monitoring.
-* Configurer l'alerte sur les sous-domaines de plateformes PaaS/edge (wasmer.app, workers.dev, pages.dev, vercel.app, netlify.app) résolus vers des IP d'hébergeurs grand public.
-* Sensibiliser les collaborateurs détenteurs de crypto-actifs aux fausses pages d'initialisation de hardware wallet et à la non-divulgation de la phrase de récupération.
-* Établir un canal de signalement rapide (bouton de phishing) et un processus de takedown auprès des hébergeurs et des CERT.
+* Cartographier les services d'hébergement grand public (Blogspot, Cloudflare R2, GitHub Pages, Netlify) et définir une politique de filtrage tolérante aux faux positifs.
+* Configurer la journalisation DNS, proxy et CASB avec conservation suffisante pour rechercher des accès a posteriori.
+* Préparer des modèles de signalement utilisateur (bouton de phishing) et un canal SOC dédié.
+* Former les utilisateurs aux pages d'hameçonnage imitant les portails de réseaux sociaux et aux URL en sous-domaine trompeur.
 
 #### Phase 2 — Détection et analyse
 
-* Rechercher dans les logs proxy/DNS/SWG les requêtes vers ledgrr-com-hlp[.]wasmer[.]app et vers tout sous-domaine wasmer.app non légitime.
-* Détecter les résolutions DNS et connexions vers 91[.]134[.]68[.]236 (AS16276 OVH) hors périmètre métier.
-* Analyser les URL contenant simultanément un nom de marque crypto et des suffixes de type « -com-hlp », « -start », « -live ».
-* Corréler avec les signalements utilisateurs et les alertes de brand monitoring ; vérifier le user-agent mobile (campagne possiblement ciblée smartphones).
+* Rechercher dans les logs proxy/DNS les requêtes vers facebook-vu[.]blogspot[.]com et vers le paramètre ?m=1 (version mobile).
+* Corréler avec les détections URLDNA/SIEM et les signalements utilisateurs.
+* Analyser les pages de destination pour identifier les formulaires de collecte d'identifiants et les redirections.
+* Vérifier les tentatives d'authentification anormales sur les comptes liés à des fournisseurs d'identité sociaux.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Bloquer le domaine et l'URL au niveau DNS/proxy/pare-feu et ajouter l'IP 91[.]134[.]68[.]236 à la liste de blocage sortante.
-* Isoler les postes ayant soumis une phrase de récupération ou un identifiant sur la page et réinitialiser les accès concernés.
-* Notifier les utilisateurs exposés et demander le transfert immédiat des fonds vers un portefeuille sain si la seed a été saisie.
-* Lancer la procédure de takedown auprès de Wasmer et de l'hébergeur, et signaler l'URL à urlDNA/PhishTank/Google Safe Browsing.
+* Bloquer le domaine et l'URL au niveau proxy, DNS et passerelle de messagerie.
+* Réinitialiser les identifiants des utilisateurs ayant soumis des informations et révoquer les sessions/tokens OAuth.
+* Isoler les postes ayant chargé la page si du contenu malveillant est confirmé.
+* Notifier les utilisateurs ciblés et diffuser une alerte interne.
 
 #### Phase 4 — Activités post-incident
 
-* Documenter la chronologie, les utilisateurs exposés et les pertes éventuelles ; mettre à jour la base d'IOC et les règles de détection.
-* Revoir l'efficacité du filtrage des PaaS/edge et des domaines look-alike ; ajuster les seuils d'alerte.
-* Communiquer en interne sur le mode opératoire (faux tutoriel d'installation Ledger Live) et renforcer la sensibilisation.
-* Évaluer la nécessité d'une notification réglementaire ou contractuelle en cas de compromission avérée.
+* Documenter la chronologie, les utilisateurs impactés et les actions menées.
+* Mettre à jour les règles de détection et les listes de blocage.
+* Revoir la politique d'accès aux réseaux sociaux depuis le réseau d'entreprise.
+* Organiser un retour d'expérience avec l'équipe sensibilisation.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher d'autres sous-domaines wasmer.app hébergeant des pages de marque (requêtes DNS passives, certificats wildcard *.wasmer.app).
-* Chasser les variantes de typosquat Ledger (ledgr, ledg3r, ledgerr, ledger-live, ledger-start) sur les 30 derniers jours.
-* Examiner les journaux de résolution vers AS16276/OVH corrélés à des noms de marque crypto.
-* Analyser les artefacts de la page (favicon, meta keywords, certificat Let's Encrypt) pour identifier d'autres campagnes du même opérateur.
+* Rechercher d'autres sous-domaines blogspot[.]com suspects dans les logs sur 30 jours.
+* Chercher des motifs d'URL similaires (marque + suffixe aléatoire) dans les données proxy.
+* Analyser les connexions sortantes vers des domaines *.r2[.]dev et *.blogspot[.]com corrélées à des saisies de formulaires.
+* Traquer les authentifications réussies depuis des ASN d'hébergement cloud inhabituels.
 
 ---
 
@@ -225,10 +210,8 @@ L'abus de plateformes serverless/edge comme infrastructure d'hameçonnage consti
 
 | Type | Valeur (DEFANG) | Fiabilité |
 |---|---|---|
-| URL | `hxxps://ledgrr-com-hlp[.]wasmer[.]app/` | High |
-| DOMAIN | `ledgrr-com-hlp[.]wasmer[.]app` | High |
-| IP | `91[.]134[.]68[.]236` | High |
-| DOMAIN | `wasmer[.]app` | Medium |
+| URL | `hxxps[:]//facebook-vu[.]blogspot[.]com/?m=1` | Medium |
+| DOMAIN | `facebook-vu[.]blogspot[.]com` | Medium |
 
 ---
 
@@ -236,52 +219,50 @@ L'abus de plateformes serverless/edge comme infrastructure d'hameçonnage consti
 
 | ID TTP | Description |
 |---|---|
-| **T1566** | Phishing |
 | **T1566.002** | Phishing: Spearphishing Link |
-| **T1656** |  |
+| **T1583.001** |  |
+| **T1598** |  |
 | **T1583.006** |  |
-| **T1204.001** |  |
 
 ---
 
 ### Sources
 
-* [https://urldna.io/scan/6b1489823b775000080d88b9](https://urldna.io/scan/6b1489823b775000080d88b9)
-* [https://urldna.io/scan/6b13b6833b775000040972f4](https://urldna.io/scan/6b13b6833b775000040972f4)
-* [https://urldna.io/scan/6b1435203b775000090b9520](https://urldna.io/scan/6b1435203b775000090b9520)
-* [https://urldna.io/scan/6b1443433b77500006f65de7](https://urldna.io/scan/6b1443433b77500006f65de7)
+* [https://urldna.io/scan/6b1594d23b7750000616714b](https://urldna.io/scan/6b1594d23b7750000616714b)
+* [https://urldna.io/scan/6b15daed3b775000061674b6](https://urldna.io/scan/6b15daed3b775000061674b6)
 
 
 ---
 
-<div id="les-rumeurs-de-cryptographie-deviennent-plus-precises-httpswwwjohndcookcomblog20261205dlp-attackcommentaires-httpsnewsycombinatorcomitemid50777765hackernews-cryptography-cryptanalysis-discretelogarithm-infosec-hackernews"></div>
+<div id="openssh-change-le-type-de-cle-par-defaut-et-a-peu-apres-ajoute-un-nouveau-type-de-cle-qui-nest-pas-encore-active-par-defaut-le-nouveau-type-de-cle-associe-ml-dsa-87-une-signature-post-quantique-a-ecdsa-sur-la-courbe-p-384"></div>
 
-## Les rumeurs de cryptographie deviennent plus précises https://www.johndcook.com/blog/2026/12/05/dlp-attack/Commentaires : https://news.ycombinator.com/item?id=50777765#HackerNews #Cryptography #Cryptanalysis #DiscreteLogarithm #InfoSec #HackerNews
+## OpenSSH change le type de clé par défaut et a peu après ajouté un nouveau type de clé qui n'est pas encore activé par défaut - Le nouveau type de clé « associe ML-DSA-87, une signature post-quantique, à ECDSA sur la courbe P-384 »
 
 ### Résumé
 
-Un billet de blog (John D. Cook) évoque des rumeurs de plus en plus précises concernant une avancée en cryptanalyse, notamment une attaque sur le problème du logarithme discret (DLP). Le billet est discuté sur Hacker News. Aucune confirmation officielle ni détail technique exploitable n'est fourni.
+Selon la source, OpenSSH modifie prochainement ses algorithmes cryptographiques par défaut et vient d'ajouter un nouveau type de clé, non activé par défaut, qui associe ML-DSA-87 (signature post-quantique) à ECDSA sur la courbe P-384. Les deux articles référencés (Linuxiac et pk-sharma.com) documentent ce changement de valeurs par défaut et l'introduction de ce type de clé composite. Aucun indicateur de compromission ni acteur de menace n'est mentionné : il s'agit d'une évolution produit liée à la transition post-quantique.
 
 ---
 
 ### Analyse opérationnelle
 
-Aucune action de détection immédiate n'est requise tant que la rumeur n'est pas confirmée. Les équipes SOC doivent surveiller les publications techniques et vérifier l'exposition des systèmes aux algorithmes concernés. Il est recommandé d'évaluer la crypto-agilité et de préparer des mesures compensatoires si une vulnérabilité est confirmée.
+Impact direct sur les équipes d'exploitation : les nouvelles valeurs par défaut peuvent casser la compatibilité avec des clients, appliances ou scripts anciens (erreurs « no matching key exchange » ou « algorithm negotiation failed »), notamment sur les équipements embarqués et les bibliothèques SSH obsolètes. Le type de clé composite ML-DSA-87 + ECDSA P-384, non activé par défaut, doit être testé avant activation : disponibilité côté client et serveur, taille des clés et des signatures, impact sur les HSM/PKI, sur les fichiers known_hosts et sur les procédures de rotation. Actions concrètes : figer explicitement les algorithmes dans sshd_config/ssh_config pendant la transition, tester en préproduction, inventorier les versions OpenSSH, et journaliser les échecs de négociation pour détecter les incompatibilités.
 
 ---
 
 ### Implications stratégiques
 
-Les rumeurs d'avancées en cryptanalyse peuvent avoir un impact stratégique sur la confiance dans les infrastructures cryptographiques. Les organisations doivent anticiper une éventuelle transition vers des algorithmes plus robustes et intégrer la crypto-agilité dans leur gestion des risques. La prudence est de mise face aux informations non confirmées.
+Cette évolution s'inscrit dans la pression réglementaire et normative (NIST, ANSSI, CNSA 2.0) en faveur de la crypto-agilité et de la préparation post-quantique, motivée par la menace « harvest now, decrypt later » sur les données à longue durée de confidentialité. Pour les organisations, elle crée une dette cryptographique à traiter par un inventaire structuré et un calendrier de migration, et un risque opérationnel de rupture de service si les mises à jour sont appliquées sans tests. Les fournisseurs d'infrastructures et de logiciels devront aligner leurs feuilles de route sur ces nouveaux algorithmes, ce qui peut devenir un critère de sélection dans les appels d'offres.
 
 ---
 
 ### Recommandations
 
-* Suivre les publications techniques et les rumeurs crédibles sur les avancées en cryptanalyse.
-* Évaluer la crypto-agilité des systèmes et préparer des plans de migration.
-* Ne pas paniquer tant qu'aucune confirmation technique n'est disponible ; vérifier les sources.
-* Mettre à jour l'inventaire cryptographique et les politiques de gestion des clés.
+* Inventorier les versions OpenSSH et les algorithmes réellement négociés sur l'ensemble du parc.
+* Tester les nouvelles valeurs par défaut et le type de clé composite en préproduction avant tout déploiement.
+* Figer explicitement les algorithmes autorisés dans les configurations pendant la période de transition.
+* Surveiller les journaux SSH pour détecter les échecs de négociation et les usages d'algorithmes dépréciés.
+* Intégrer la migration post-quantique dans la feuille de route de crypto-agilité et l'inventaire cryptographique.
 
 ---
 
@@ -289,73 +270,79 @@ Les rumeurs d'avancées en cryptanalyse peuvent avoir un impact stratégique sur
 
 #### Phase 1 — Préparation
 
-* Maintenir un inventaire des algorithmes cryptographiques utilisés (TLS, signatures, chiffrement).
-* Établir une veille sur les avancées en cryptanalyse (DLP, factorisation).
-* Préparer un plan de migration vers des algorithmes post-quantiques ou crypto-agilité.
+* Inventorier les serveurs et clients SSH (versions OpenSSH, algorithmes de clé, longueurs, emplacements des clés privées).
+* Identifier les équipements anciens ou embarqués incapables de supporter les nouveaux algorithmes par défaut.
+* Définir une politique cryptographique interne alignée sur les recommandations NIST/ANSSI/CNSA 2.0 et un calendrier de migration.
+* Prévoir un environnement de préproduction pour tester les nouvelles valeurs par défaut et le type de clé composite.
 
 #### Phase 2 — Détection et analyse
 
-* Surveiller les publications et rumeurs crédibles sur les attaques cryptographiques.
-* Analyser les logs TLS pour détecter des négociations faibles ou anomalies.
-* Évaluer l'exposition des systèmes aux algorithmes concernés.
+* Surveiller les échecs de négociation SSH (algorithm negotiation failed) après mise à jour, signe d'incompatibilité.
+* Détecter les tentatives d'authentification utilisant des algorithmes faibles ou obsolètes (ssh-rsa, DSA).
+* Journaliser les changements de configuration sshd_config et les déploiements de nouvelles clés.
+* Contrôler l'apparition de clés inconnues dans authorized_keys et known_hosts.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Si une vulnérabilité est confirmée, désactiver les algorithmes affectés.
-* Appliquer des mesures compensatoires (tailles de clés plus grandes, algorithmes alternatifs).
-* Communiquer avec les fournisseurs pour correctifs.
+* En cas d'incompatibilité bloquante, revenir temporairement aux valeurs par défaut précédentes via configuration explicite, avec dérogation documentée.
+* Restreindre les algorithmes acceptés aux seuls algorithmes validés par la politique interne.
+* Révoquer et remplacer les clés obsolètes ou compromises.
+* Isoler les systèmes ne pouvant pas être mis à jour et les placer derrière une passerelle SSH conforme.
 
 #### Phase 4 — Activités post-incident
 
-* Mettre à jour la politique cryptographique.
-* Revoir les procédures de gestion des risques cryptographiques.
-* Partager les leçons apprises.
+* Documenter les changements de configuration et les exceptions accordées.
+* Mettre à jour la base d'inventaire cryptographique et le plan de migration.
+* Revoir les procédures de déploiement pour intégrer les tests de compatibilité.
+* Former les équipes d'exploitation aux nouveaux algorithmes et à la gestion des clés composites.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher des signes d'exploitation de faiblesses cryptographiques dans les logs.
-* Analyser les certificats et clés pour détecter des compromissions.
-* Surveiller les forums et publications pour des preuves de concept.
+* Rechercher dans les journaux SSH les négociations utilisant des algorithmes dépréciés sur les 90 derniers jours.
+* Identifier les hôtes présentant des clés d'hôte modifiées sans changement planifié.
+* Traquer les connexions SSH réussies depuis des ASN ou pays inhabituels.
+* Vérifier l'absence de clés publiques non référencées dans les fichiers authorized_keys à l'échelle du parc.
 
 ---
 
 ### Sources
 
-* [https://www.johndcook.com/blog/2026/12/05/dlp-attack/](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
+* [https://mastodon.social/@lufthans/117741923099746088](https://mastodon.social/@lufthans/117741923099746088)
+* [https://linuxiac.com/openssh-adopts-new-cryptographic-defaults/](https://linuxiac.com/openssh-adopts-new-cryptographic-defaults/)
+* [https://www.pk-sharma.com/briefing/openssh-adds-composite-ml-dsa-87-ecdsa-p-384-key-type-not-enabled-by-default](https://www.pk-sharma.com/briefing/openssh-adds-composite-ml-dsa-87-ecdsa-p-384-key-type-not-enabled-by-default)
 
 
 ---
 
-<div id="rien-nest-casse-tout-a-changeil-nexiste-toujours-aucune-preuve-publique-que-rsa-2048-est-casse-une-veritable-cassure-prend-quelques-secondes-a-prouver-tant-que-personne-ne-la-montre-une-affirmation-nest-quune-affirmationnotre-nouveau-livre-blanc-donne-aux-conseils-dadministration-une-echelle-a-six-niveaux-pour-distinguer-la-rumeur-de-la-preuve-et-demande-ce-que-cela-signifie-pour-les-usines-ou-les-controleurs-actuels-fonctionnent-jusquen-2046-httpsneofelislabscoukinsightstrust-after-the-lockpostquantum-cryptography-infosec-manufacturing-otsecurity"></div>
+<div id=""></div>
 
-## Rien n'est cassé. Tout a changé.Il n'existe toujours aucune preuve publique que RSA 2048 est cassé. Une véritable cassure prend quelques secondes à prouver. Tant que personne ne la montre, une affirmation n'est qu'une affirmation.Notre nouveau livre blanc donne aux conseils d'administration une échelle à six niveaux pour distinguer la rumeur de la preuve, et demande ce que cela signifie pour les usines, où les contrôleurs actuels fonctionnent jusqu'en 2046. https://neofelislabs.co.uk/insights/trust-after-the-lock#PostQuantum #Cryptography #InfoSec #Manufacturing #OTSecurity
+## هل يستطيع الذكاء الاصطناعي كسر التشفير؟ التطورات الحديثة قد تساعد في اكتشاف نقاط ضعف جديدة، لكنها لا تعني أن التشفير الحالي قد كُسر عمليًا. لهذا تستعد المؤسسات للتهديدات المستقبلية عبر الانتقال التدريجي إلى تشفير ما بعد الكم.
 
 ### Résumé
 
-Le 5 décembre 2026, NeoFelis Labs a publié le livre blanc NFL-WP-005 v1.0 « Trust After the Lock », consacré à l'impact de l'IA et de l'informatique quantique sur le chiffrement. Le document revient sur la rumeur de la dernière semaine de novembre 2026 selon laquelle l'IA aurait cassé le RSA 2048 : aucune preuve publique n'a été produite. Il note que les recommandations officielles américaines continuent d'appeler à accélérer la migration vers le chiffrement post-quantique, tandis que le Royaume-Uni maintient son calendrier en trois échéances (2028, 2031, 2035). Le livre blanc propose une échelle à six niveaux pour distinguer une allégation d'une preuve, décrit l'exposition de la cryptographie dans les chaînes industrielles (CAD, PLM, ALM, ERP, MES, LIMS, IIoT, automates, robots) et liste six actions que les industriels peuvent engager immédiatement. Il souligne que le risque réel n'est pas une cassure imminente mais l'absence de visibilité sur l'emplacement de sa cryptographie et sur la vitesse à laquelle elle peut être changée.
+L'article revient sur les avertissements récents de grandes entreprises technologiques et d'agences de sécurité américaines concernant l'impact potentiel de l'intelligence artificielle sur la cryptographie. Le 2 décembre 2026, un groupe de sociétés (OpenAI, Anthropic, Cloudflare, Microsoft, Google, Apple, Oracle) a appelé à accélérer la transition vers la cryptographie post-quantique, après un avertissement de la NSA selon lequel des découvertes non précisées de sociétés d'IA représenteraient une menace importante pour les systèmes cryptographiques protégeant des informations sensibles ; les détails techniques n'ont pas été divulgués. L'article souligne qu'aucune preuve publique n'indique que l'IA casse les algorithmes déployés à grande échelle : des recherches d'Anthropic ont porté sur un algorithme à capacité théorique sur un problème mathématique lié à un système de chiffrement avancé, sans méthode pratique contre RSA. Le NCSC britannique indique que ce résultat théorique ne constitue pas une menace pratique pour ML-KEM et ML-DSA, les ressources nécessaires à une attaque réelle étant hors de portée. L'article rappelle le concept « harvest now, decrypt later » et les recommandations de CISA, NSA et NIST d'engager tôt la migration post-quantique.
 
 ---
 
 ### Analyse opérationnelle
 
-Le message opérationnel central est la crypto-agilité : sans inventaire cryptographique, une organisation ne peut ni évaluer son exposition ni exécuter une migration dans les délais. Les équipes SOC/IT doivent donc prioriser la construction d'un CBOM (inventaire des algorithmes, clés, certificats, bibliothèques et durées de vie) couvrant IT et OT, et vérifier la capacité de rotation des clés sur les liens à longue durée de vie. Le second point est la gestion de l'incertitude : une rumeur de cassage de RSA-2048 ne doit pas déclencher de changement précipité, mais elle doit être traitée via un processus de tri des allégations fondé sur des preuves reproductibles. Le troisième point est le « harvest now, decrypt later » : les données sensibles transitant aujourd'hui sur des liens non résilients au quantique sont déjà exposées, ce qui justifie de prioriser la protection des secrets à longue durée de vie (propriété intellectuelle, plans industriels, données de production) plutôt que la migration uniforme de tout le parc.
+Le message opérationnel est double : pas de rupture cryptographique imminente à traiter en urgence, mais nécessité d'engager dès maintenant un programme de crypto-agilité. Concrètement, les équipes doivent inventorier les algorithmes et bibliothèques utilisés (TLS, VPN, SSH, signatures de code, PKI, stockage), identifier les données à longue durée de confidentialité exposées au HNDL, et planifier des modes hybrides classique/post-quantique. Les alertes de type « l'IA casse le chiffrement » doivent être traitées avec discernement pour éviter les décisions précipitées (désactivation de contrôles, migration non testée) tout en évitant l'inaction. La surveillance doit porter sur les négociations cryptographiques faibles, les bibliothèques obsolètes et les transferts massifs de données chiffrées.
 
 ---
 
 ### Implications stratégiques
 
-La divergence des calendriers réglementaires entre les États-Unis (accélération) et le Royaume-Uni (2028/2031/2035) crée un risque de conformité hétérogène pour les groupes multinationaux et leurs fournisseurs. Pour le secteur manufacturier, la durée de vie des automates et contrôleurs industriels (souvent jusqu'en 2046) dépasse largement l'horizon de migration cryptographique : les décisions d'achat d'équipements prises aujourd'hui engagent la sécurité de la prochaine décennie. Les conseils d'administration sont donc appelés à arbitrer des investissements de long terme sur la base d'une échelle de preuve plutôt que sur des annonces médiatiques, et à intégrer la crypto-agilité dans les exigences contractuelles fournisseurs. Le risque principal identifié est organisationnel : méconnaissance de son propre patrimoine cryptographique et incapacité à changer rapidement, plutôt que cassure mathématique soudaine.
+L'avertissement de la NSA et la prise de position coordonnée de sept grandes entreprises technologiques illustrent une accélération politique de la transition post-quantique, avec un risque de fragmentation des standards et de dépendance aux fournisseurs américains. Pour les organisations, l'enjeu est triple : conformité réglementaire à venir, protection des secrets industriels et des données personnelles sur le long terme, et maîtrise budgétaire d'une migration cryptographique pluriannuelle. Les secteurs à longue durée de confidentialité (santé, défense, finance, propriété intellectuelle) sont les plus exposés au HNDL. La communication autour de découvertes non divulguées crée par ailleurs une incertitude informationnelle qui peut être exploitée pour justifier des investissements ou, inversement, semer la confusion.
 
 ---
 
 ### Recommandations
 
-* Construire un inventaire cryptographique (CBOM) couvrant IT, OT et produits industriels, avec propriétaires et durées de vie.
-* Intégrer des clauses de crypto-agilité et de support à long terme dans les contrats fournisseurs OT.
-* Prioriser la protection des données à longue durée de vie face au risque « harvest now, decrypt later ».
-* Mettre en place un processus formel de tri des allégations de cassage cryptographique fondé sur des preuves reproductibles.
-* Aligner la feuille de route de migration sur les échéances réglementaires applicables par juridiction.
-* Former les équipes OT et la direction aux enjeux de cryptographie et de migration post-quantique.
+* Lancer ou accélérer un inventaire cryptographique couvrant TLS, VPN, SSH, PKI, signatures de code et stockage.
+* Classer les données selon leur durée de confidentialité et prioriser la migration des actifs exposés au HNDL.
+* Planifier des déploiements en mode hybride (classique + post-quantique) et tester en préproduction.
+* Suivre les publications officielles (NIST, ANSSI, NSA, NCSC, CISA) et éviter les décisions fondées sur des annonces non étayées.
+* Réduire la conservation de données sensibles pour limiter la surface d'exposition future.
 
 ---
 
@@ -363,117 +350,38 @@ La divergence des calendriers réglementaires entre les États-Unis (accélérat
 
 #### Phase 1 — Préparation
 
-* Constituer un inventaire cryptographique (CBOM) : algorithmes, longueurs de clés, bibliothèques, certificats et durées de vie sur l'IT, l'OT et les produits industriels.
-* Définir une politique de crypto-agilité : capacité à remplacer algorithmes et clés sans réingénierie majeure, contractualisée avec les fournisseurs.
-* Cartographier les actifs OT à longue durée de vie (automates, MES, LIMS, robots) dont le support s'étend au-delà de 2035-2046.
-* Établir un processus de tri des allégations techniques (échelle de preuve) avant toute décision de migration précipitée.
+* Réaliser un inventaire cryptographique : algorithmes, protocoles, bibliothèques, durées de vie des données et propriétaires applicatifs.
+* Classer les données selon la durée de confidentialité requise pour identifier les actifs exposés au risque « harvest now, decrypt later ».
+* Définir une feuille de route de crypto-agilité (TLS, VPN, SSH, signatures de code, PKI, stockage) alignée sur NIST/ANSSI/CNSA 2.0.
+* Former les équipes architecture et développement aux modes hybrides et aux bibliothèques post-quantiques.
 
 #### Phase 2 — Détection et analyse
 
-* Surveiller les publications scientifiques, les avis officiels (ANSSI, NIST, NCSC) et les rumeurs de cassage cryptographique pour distinguer preuve et allégation.
-* Détecter les services exposés utilisant TLS/SSH avec des paramètres obsolètes ou des bibliothèques non maintenues.
-* Identifier les flux de données sensibles sortants susceptibles d'être capturés et stockés aujourd'hui pour un déchiffrement futur (harvest-now-decrypt-later).
-* Alerter sur toute modification non planifiée des configurations cryptographiques sur les systèmes industriels.
+* Surveiller les négociations TLS/SSH utilisant des algorithmes obsolètes ou une faible entropie.
+* Détecter les flux sortants massifs vers des destinations inconnues pouvant correspondre à une collecte de données chiffrées.
+* Contrôler les versions des bibliothèques cryptographiques déployées et alerter sur les versions non supportées.
+* Assurer une veille sur les publications scientifiques et les alertes des agences (NSA, NCSC, NIST, CISA).
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* En cas de vulnérabilité cryptographique avérée, isoler les segments concernés et durcir les accès (VPN, MFA, segmentation OT/IT).
-* Prioriser la rotation des clés et certificats sur les flux les plus sensibles et les plus exposés.
-* Suspendre les communications non chiffrées ou à chiffrement faible sur les liens inter-sites et les accès distants fournisseurs.
-* Activer les mesures compensatoires (surveillance renforcée, restriction des flux) en attendant la remédiation.
+* Prioriser la migration vers des suites hybrides sur les canaux transportant des données à longue durée de confidentialité.
+* Restreindre les protocoles et suites cryptographiques faibles sur les points d'exposition Internet.
+* Segmenter et limiter l'exfiltration de volumes de données sensibles par des contrôles de flux et de DLP.
+* Geler les architectures nouvelles non crypto-agiles jusqu'à mise en conformité.
 
 #### Phase 4 — Activités post-incident
 
-* Mettre à jour la feuille de route de migration post-quantique en fonction des enseignements et des échéances réglementaires applicables.
-* Réévaluer les contrats fournisseurs pour intégrer des clauses de crypto-agilité et de support à long terme.
-* Documenter les décisions de migration et les arbitrages de risque pour le comité d'audit et la direction.
-* Former les équipes OT et IT aux enjeux de cryptographie et aux procédures de rotation.
+* Mettre à jour l'inventaire cryptographique après chaque migration.
+* Documenter les exceptions et les systèmes non migrables avec plan de remplacement.
+* Revoir la politique de conservation des données pour réduire l'exposition au HNDL.
+* Intégrer les retours d'expérience des tests de migration dans la gouvernance cryptographique.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher les systèmes utilisant encore RSA-2048/ECDSA P-256 sur des liens à longue durée de vie ou des données à sensibilité élevée.
-* Identifier les bibliothèques cryptographiques obsolètes ou non patchées dans les images de conteneurs et les firmwares OT.
-* Analyser les journaux de handshake TLS pour repérer les négociations faibles ou les certificats expirés/auto-signés.
-* Cartographier les dépendances logicielles (SBOM) pour anticiper l'impact d'une transition cryptographique.
-
----
-
-### Sources
-
-* [https://neofelislabs.co.uk/insights/trust-after-the-lock](https://neofelislabs.co.uk/insights/trust-after-the-lock)
-
-
----
-
-<div id="les-reseaux-plats-sont-une-bombe-a-retardement-voici-pourquoi-la-segmentation-reseau-est-votre-defense-ultime-contre-une-compromission-totale-obtenez-lanalyse-technique-sur-klytroncom-cybersecurity-infosec-klytron-networkingklytron-cybersecurity-infosec-networksecurity-klytron-technews"></div>
-
-## Les réseaux plats sont une bombe à retardement. Voici pourquoi la segmentation réseau est votre défense ultime contre une compromission totale. Obtenez l'analyse technique sur klytron.com #cybersecurity #infosec #klytron #networking#klytron #cybersecurity #infosec #networksecurity #klytron #technews
-
-### Résumé
-
-Publication de sensibilisation affirmant qu'un réseau plat (« flat network ») constitue un risque majeur et que la segmentation réseau est la principale défense contre une compromission totale. Le message renvoie vers une analyse technique hébergée sur klytron[.]com. Aucun incident, acteur de menace ou indicateur technique n'est mentionné.
-
----
-
-### Analyse opérationnelle
-
-Le post ne contient pas de données d'incident mais rappelle un principe défensif structurant : sans segmentation, un poste compromis permet un mouvement latéral quasi illimité vers l'Active Directory, les serveurs de fichiers, les hyperviseurs et les sauvegardes. Pour un SOC, l'enjeu est double : réduire la surface de pivot (filtrage est-ouest, micro-segmentation, deny-by-default) et disposer de la télémétrie nécessaire pour voir ces flux (NetFlow, journaux de pare-feu internes, DNS, proxy). Les protocoles d'administration (SMB 445, RDP 3389, WinRM 5985/5986, SSH 22) doivent être restreints à des jump hosts dédiés. La segmentation doit être couplée à une journalisation centralisée, sinon elle reste invisible et non contrôlée.
-
----
-
-### Implications stratégiques
-
-La dette architecturale des réseaux plats est un facteur d'aggravation majeur du coût d'une compromission (chiffrement de sauvegardes, arrêt de production, perte de données). Les référentiels et réglementations (ISO 27001 A.8.22, NIS2, exigences sectorielles OT/santé) poussent explicitement vers la segmentation. Investir dans la segmentation est souvent plus rentable que l'ajout de couches d'outils de détection sur une architecture non cloisonnée.
-
----
-
-### Recommandations
-
-* Cartographier les flux applicatifs légitimes avant de définir les zones de confiance.
-* Appliquer un principe deny-by-default sur les flux est-ouest et documenter chaque exception.
-* Isoler les actifs critiques (AD, hyperviseurs, sauvegardes, OT) dans des segments dédiés.
-* Restreindre les protocoles d'administration à des jump hosts et exiger le MFA.
-* Centraliser les logs de flux dans le SIEM et créer des détections sur les pivots est-ouest.
-* Tester la segmentation par des scans internes et des exercices purple team réguliers.
-
----
-
-### Playbook de réponse à incident
-
-#### Phase 1 — Préparation
-
-* Cartographier les zones de confiance et les flux légitimes (inventaire applicatif, matrice de flux) avant tout incident.
-* Définir une politique de segmentation documentée : VLAN, micro-segmentation, pare-feu internes, ACL est-ouest par défaut en deny.
-* Identifier les actifs critiques (AD, hyperviseurs, sauvegardes, OT) et les isoler dans des zones dédiées.
-* Tester périodiquement les règles de filtrage par des scans internes autorisés et des exercices purple team.
-
-#### Phase 2 — Détection et analyse
-
-* Activer et centraliser les logs de flux (NetFlow/IPFIX, pare-feu internes, DNS, proxy) vers le SIEM.
-* Créer des règles de détection sur les connexions est-ouest anormales : SMB/RDP/WinRM entre postes de travail, vers serveurs hors périmètre.
-* Surveiller les scans internes, les tentatives d'authentification transverses et les pics de trafic inter-zones.
-* Corréler avec les alertes EDR pour repérer un poste compromis tentant de joindre plusieurs segments en peu de temps.
-
-#### Phase 3 — Confinement, éradication et récupération
-
-* Isoler immédiatement le segment ou l'hôte compromis via les règles de pare-feu internes et la quarantaine EDR/NAC.
-* Appliquer un deny-all temporaire sur les flux est-ouest non essentiels et n'autoriser que les flux de remédiation.
-* Révoquer les sessions et tickets Kerberos suspects, réinitialiser les comptes exposés.
-* Préserver les journaux de flux et les captures avant toute modification des règles pour l'investigation.
-
-#### Phase 4 — Activités post-incident
-
-* Revoir la matrice de flux à la lumière du chemin d'attaque constaté et fermer les chemins de pivot résiduels.
-* Formaliser un plan de remédiation architecturale (segmentation, durcissement des protocoles d'administration).
-* Mettre à jour les procédures de réponse avec les leçons apprises et les tests de restauration.
-* Sensibiliser les équipes aux risques du réseau plat et intégrer la segmentation aux revues d'architecture.
-
-#### Phase 5 — Threat Hunting (proactif)
-
-* Rechercher les connexions SMB/RDP/WinRM inhabituelles entre stations de travail sur les 90 derniers jours.
-* Chasser les comptes de service utilisés depuis des segments non attendus.
-* Analyser les flux vers les ports d'administration (445, 3389, 5985/5986, 22) en provenance de zones utilisateurs.
-* Vérifier l'absence de règles de pare-feu internes trop permissives (any-any) et les documenter.
+* Rechercher les sessions TLS/SSH négociées avec des algorithmes dépréciés sur les 90 derniers jours.
+* Identifier les applications stockant des données sensibles sans chiffrement au repos ou avec des clés non gérées.
+* Analyser les transferts sortants volumineux et récurrents vers des services cloud non référencés.
+* Vérifier la présence de bibliothèques cryptographiques obsolètes dans les images de conteneurs et les binaires déployés.
 
 ---
 
@@ -481,48 +389,46 @@ La dette architecturale des réseaux plats est un facteur d'aggravation majeur d
 
 | ID TTP | Description |
 |---|---|
-| **T1021** | Utilisation des services distants (SMB/RDP/WinRM) pour se déplacer latéralement dans un réseau plat |
-| **T1210** | Exploitation de services distants pour pivoter d'un segment à l'autre en l'absence de filtrage est-ouest |
+| **T1600** | Weaken Encryption - préparation à la rupture future des mécanismes cryptographiques (contexte HNDL) |
 
 ---
 
 ### Sources
 
-* [https://mastodon.social/@klytron/117735948572049372](https://mastodon.social/@klytron/117735948572049372)
+* [https://www.kerlionvip.com/2026/12/ai-encryption-risk-future-security.html](https://www.kerlionvip.com/2026/12/ai-encryption-risk-future-security.html)
 
 
 ---
 
-<div id="cette-regle-de-mot-de-passe-stupide-vient-de-microsoft-e-company-storemaximum-de-16-caracteres-oh-et-veuillez-ne-pas-utiliser-de-caracteres-que-nous-ne-savons-pas-echapper-correctement-aussi-sil-commence-par-vous-risquez-de-casser-notre-merveilleux-site-web-attention-avec-votre-generateur-de-mots-de-passe-les-caracteres-dupliques-sont-bien-trop-peu-surs-pour-etre-autorises-ici-httpsdumbpasswordrulescomsitesmicrosoft-e-company-storepassword-passwords-infosec-cybersecurity-dumbpasswordrules"></div>
+<div id="detections-de-phishing-urldna-interbankempresascom-et-domaine-dusurpation-de-webmail-sous-marque-hsbc"></div>
 
-## Cette règle de mot de passe stupide vient de Microsoft (e company store).Maximum de 16 caractères oh et veuillez ne pas utiliser de caractères que nous ne savons pas échapper correctement aussi, s'il commence par ?, vous risquez de casser notre merveilleux site web. Attention : avec votre générateur de mots de passe, les caractères dupliqués sont bien trop peu sûrs pour être autorisés ici. https://dumbpasswordrules.com/sites/microsoft-e-company-store/#password #passwords #infosec #cybersecurity #dumbpasswordrules
+## Détections de phishing URLDNA : interbankempresas[.]com et domaine d'usurpation de webmail sous marque HSBC
 
 ### Résumé
 
-Signalement d'une politique de mot de passe jugée défaillante sur le site « Microsoft e company store » : longueur maximale limitée à 16 caractères, interdiction de certains caractères spéciaux mal échappés par le site, risque de dysfonctionnement si le mot de passe commence par « ? », et refus des caractères dupliqués produits par les générateurs de mots de passe.
+Deux scans publics URLDNA du 6 décembre 2026 signalent des pages de phishing potentielles. Le premier concerne le domaine interbankempresas[.]com, dont le libellé imite une plateforme bancaire inter-entreprises. Le second, webmail[.]hsbccpersonalonlinebanking[.]com, usurpe la marque HSBC en combinant « webmail » et « hsbcc personal online banking ». Les données Whois du second domaine indiquent un enregistrement le 10 octobre 2025 auprès du registrar Upperlink Limited, une mise à jour le 10 novembre 2026 et une expiration le 10 octobre 2026. Le scan du 6 décembre 2026 à 09:00 UTC, effectué depuis les États-Unis avec un user-agent mobile, a renvoyé une erreur 502 « target_connect_resolve_failed » sans certificat TLS détecté ; aucune page de collecte d'identifiants n'a donc été observée au moment du scan.
 
 ---
 
 ### Analyse opérationnelle
 
-Ces contraintes réduisent l'entropie des mots de passe et poussent les utilisateurs vers des secrets plus courts, plus prévisibles et souvent réutilisés, ce qui facilite la pulvérisation de mots de passe et le credential stuffing. L'interdiction de caractères spéciaux et des répétitions est incompatible avec les générateurs de mots de passe et les gestionnaires de coffres, ce qui dégrade l'hygiène globale. Le comportement erratique sur le caractère « ? » suggère en outre une mauvaise gestion de l'échappement des entrées côté application, un signal de qualité de développement à surveiller. Les équipes SOC doivent considérer ces comptes comme à risque accru et prioriser la détection des tentatives d'authentification anormales.
+Les deux domaines doivent être considérés comme des infrastructures de phishing probables et bloqués préventivement. Le domaine HSBC présente les marqueurs classiques du combosquatting : longue chaîne de marque, sous-domaine « webmail » crédibilisant une page de connexion, registrar peu regardant et absence de certificat. L'erreur 502 observée peut signifier un retrait temporaire, une rotation de backend ou un filtrage géographique : l'absence de contenu au moment du scan ne vaut pas innocuité. Pour le SOC, l'enjeu est la détection des clics et la saisie d'identifiants : corrélation logs proxy/DNS, alertes sur échecs d'authentification inhabituels, recherche d'URL dans les courriels. La surface d'attaque est le poste de travail et la messagerie, avec un risque de vol de session si MFA non résistante au phishing.
 
 ---
 
 ### Implications stratégiques
 
-Une politique de mot de passe obsolète sur un portail marchand exposé à Internet constitue un risque réputationnel et réglementaire, alors que les référentiels (NIST SP 800-63B, ANSSI) recommandent la longueur plutôt que la complexité et l'usage du MFA. Le sujet illustre l'écart entre les recommandations de sécurité et leur implémentation réelle dans les applications métier, et plaide pour l'intégration de contrôles de sécurité dès la conception (SSDLC).
+L'usurpation de marques bancaires reste un vecteur à faible coût et fort rendement pour les attaquants, ciblant autant les particuliers que les équipes finance d'entreprises. La facilité d'enregistrement de domaines multi-marques chez certains registrars illustre la faiblesse des contrôles d'abus et la nécessité de capacités de takedown rapides. Pour les institutions financières, la protection de la marque devient un enjeu de conformité et de réputation, avec des obligations de notification et de surveillance continue de l'écosystème de domaines.
 
 ---
 
 ### Recommandations
 
-* Supprimer la limite maximale basse (autoriser au moins 64 caractères) et accepter tous les caractères ASCII imprimables ainsi que l'Unicode.
-* Abandonner les règles de composition et les interdictions de caractères répétés au profit d'une blocklist de mots de passe compromis.
-* Corriger l'échappement des entrées et tester les formulaires avec des caractères spéciaux.
-* Imposer le MFA sur les comptes clients et administrateurs.
-* Mettre en place un rate limiting et une détection de pulvérisation sur les endpoints d'authentification.
-* Intégrer des tests de sécurité automatisés sur les parcours d'inscription et de connexion.
+* Bloquer interbankempresas[.]com et hsbccpersonalonlinebanking[.]com (et sous-domaines) sur l'ensemble des points de contrôle.
+* Ajouter les chaînes de marque bancaire à la surveillance CT/DNS et aux règles anti-phishing de la passerelle de messagerie.
+* Déployer ou renforcer la MFA résistante au phishing (FIDO2) sur les accès bancaires et webmail.
+* Engager un takedown auprès d'Upperlink Limited et des hébergeurs concernés.
+* Former les équipes finance à reconnaître les domaines multi-marques et les pages de connexion non sollicitées.
 
 ---
 
@@ -530,38 +436,50 @@ Une politique de mot de passe obsolète sur un portail marchand exposé à Inter
 
 #### Phase 1 — Préparation
 
-* Auditer les politiques de mot de passe des applications internes et externes (longueur maximale, jeux de caractères interdits).
-* Aligner la politique sur les recommandations NIST SP 800-63B : longueur minimale 8-12, maximum ≥ 64, pas de règles de composition, blocklist de mots de passe compromis.
-* Vérifier la compatibilité des gestionnaires de mots de passe et des générateurs avec les formulaires d'inscription.
-* Déployer le MFA sur tous les accès exposés à Internet.
+* Tenir à jour une liste de domaines de marque surveillés (banques, webmail, portails clients) et alimenter les règles de blocage DNS/proxy et de la passerelle de messagerie.
+* Configurer une surveillance de la Certificate Transparency et des enregistrements DNS pour détecter les domaines nouvellement créés contenant les chaînes de marque (ex. « hsbcc », « interbank »).
+* Définir une procédure de signalement utilisateur (bouton « signaler un phishing ») et un circuit de takedown auprès des registrars et hébergeurs.
+* Sensibiliser les collaborateurs aux leurres de type webmail bancaire et aux domaines multi-marques anormalement longs.
 
 #### Phase 2 — Détection et analyse
 
-* Surveiller les tentatives d'authentification échouées et les motifs de pulvérisation (nombre de comptes ciblés par IP).
-* Détecter les connexions réussies depuis des ASN ou géolocalisations inhabituelles.
-* Contrôler les journaux applicatifs pour repérer les erreurs de validation liées aux caractères spéciaux (indice de mauvaise gestion des entrées).
-* Corréler avec les fuites de credentials connues pour identifier les comptes à risque.
+* Rechercher dans les logs DNS/proxy les requêtes vers interbankempresas[.]com et hsbccpersonalonlinebanking[.]com ainsi que leurs sous-domaines.
+* Analyser les journaux de la passerelle de messagerie pour tout courriel contenant ces URL ou des variantes proches (fuzzy matching, Levenshtein).
+* Surveiller les échecs d'authentification et les connexions inhabituelles sur les portails bancaires/webmail après exposition potentielle.
+* Corréler avec les données URLDNA/Safe Browsing et les alertes de registrar pour confirmer le statut actif ou retiré des pages.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Forcer la réinitialisation des comptes suspects et révoquer les sessions actives.
-* Bloquer temporairement les IP sources des tentatives de pulvérisation et activer un rate limiting.
-* Corriger en urgence les contraintes de formulaire aberrantes (échappement des caractères, longueur maximale).
-* Notifier les utilisateurs concernés si une compromission de compte est confirmée.
+* Bloquer immédiatement les domaines et URL au niveau DNS, proxy, pare-feu et passerelle de messagerie.
+* Isoler et réinitialiser les comptes des utilisateurs ayant cliqué ou saisi des identifiants, révoquer les sessions et jetons actifs.
+* Lancer une demande de takedown auprès du registrar (Upperlink Limited pour hsbccpersonalonlinebanking[.]com) et de l'hébergeur.
+* Notifier les équipes fraude/anti-phishing de la marque usurpée et publier un avertissement interne.
 
 #### Phase 4 — Activités post-incident
 
-* Réviser la politique de mot de passe et la documenter formellement.
-* Ajouter des tests automatisés sur les formulaires d'authentification (caractères spéciaux, longueur, unicode).
-* Mettre en place une blocklist de mots de passe compromis et un contrôle de réutilisation.
-* Former les équipes de développement aux bonnes pratiques d'authentification et de validation d'entrées.
+* Documenter la chronologie, les utilisateurs exposés et les actions de blocage dans un rapport d'incident.
+* Mettre à jour les règles de détection avec les nouveaux domaines et les motifs observés (combosquatting multi-marques).
+* Renforcer l'authentification (MFA résistante au phishing, FIDO2) sur les accès bancaires et webmail.
+* Revoir les accords de takedown et les délais de réaction avec les registrars.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher les comptes ayant un mot de passe court ou issu d'une fuite connue.
-* Analyser les journaux d'authentification sur 90 jours pour des motifs de pulvérisation (password spraying).
-* Vérifier l'usage de mots de passe identiques entre applications internes et services SaaS.
-* Contrôler les comptes de service et les comptes techniques dont les secrets n'ont pas été renouvelés.
+* Rechercher des domaines enregistrés récemment combinant noms de banques et termes « webmail », « onlinebanking », « secure », « login ».
+* Analyser les résolutions DNS et les certificats émis pour des domaines de marque non légitimes.
+* Examiner les journaux de messagerie sur 30 jours pour des campagnes de phishing ciblant les équipes finance.
+* Traquer les connexions sortantes vers des IP d'hébergement mutualisé associées aux campagnes de phishing bancaire.
+
+---
+
+### Indicateurs de compromission
+
+| Type | Valeur (DEFANG) | Fiabilité |
+|---|---|---|
+| DOMAIN | `interbankempresas[.]com` | Medium |
+| URL | `hxxps[:]//interbankempresas[.]com` | Medium |
+| DOMAIN | `hsbccpersonalonlinebanking[.]com` | High |
+| DOMAIN | `webmail[.]hsbccpersonalonlinebanking[.]com` | High |
+| URL | `hxxps[:]//webmail[.]hsbccpersonalonlinebanking[.]com/` | High |
 
 ---
 
@@ -569,48 +487,48 @@ Une politique de mot de passe obsolète sur un portail marchand exposé à Inter
 
 | ID TTP | Description |
 |---|---|
-| **T1110** | Attaques par force brute / pulvérisation facilitées par une politique de mot de passe limitant l'entropie |
-| **T1078** | Utilisation de comptes valides obtenus par réutilisation ou devinette de mots de passe |
+| **T1566.002** | Phishing par lien : envoi d'un lien vers une page usurpant une marque bancaire pour collecter des identifiants |
+| **T1583.001** | Acquisition d'infrastructure : enregistrement de noms de domaine imitant une marque financière (typosquatting / combosquatting) |
+| **T1078** | Utilisation de comptes valides : réutilisation potentielle des identifiants dérobés pour accéder aux services bancaires |
 
 ---
 
 ### Sources
 
-* [https://dumbpasswordrules.com/sites/microsoft-e-company-store/](https://dumbpasswordrules.com/sites/microsoft-e-company-store/)
+* [https://urldna.io/scan/6b156a813b7750000772365a](https://urldna.io/scan/6b156a813b7750000772365a)
+* [https://urldna.io/scan/6b1524383b77500007ab2a19](https://urldna.io/scan/6b1524383b77500007ab2a19)
 
 
 ---
 
-<div id="cw-adatvedelmi-incidens-reszleteka-dm-kulso-szolgaltatoja-a-bazaarvoice-rendszereit-2026101522-kozott-kompromittaltak-nevek-emailek-rendelesi-azonositok-es-vasarlasi-osszegek-kerulhettek-illetektelenekhez-jelszavak-es-fizetesi-adatok-allitolag-nem-erintettek-magyar-erintettsegrol-nincs-info-a-beszallitoi-lanc-kockazata-ujra-latszikhttpslinuxminthuhir202612a-dm-vasarloinak-adatait-is-megszereztek-egy-kulso-szolgaltatot-ert-kibertamadasban-0-infosec-adatvedelem-databreach-supplychain"></div>
+<div id="cette-regle-de-mot-de-passe-stupide-vient-de-roll-20-votre-nouveau-mot-de-passe-doit-comporter-au-moins-4-caracteres-et-pas-plus-de-40-caracteres-votre-mot-de-passe-na-pas-ete-modifiehttpsdumbpasswordrulescomsitesroll-20password-passwords-infosec-cybersecurity-dumbpasswordrules"></div>
 
-## CW: Adatvédelmi incidens — részletekA dm külső szolgáltatója, a Bazaarvoice rendszereit 2026.10.15–22. között kompromittálták. Nevek, e‑mailek, rendelési azonosítók és vásárlási összegek kerülhettek illetéktelenekhez; jelszavak és fizetési adatok állítólag nem érintettek. Magyar érintettségről nincs info. A beszállítói lánc kockázata újra látszik.https://linuxmint.hu/hir/2026/12/a-dm-vasarloinak-adatait-is-megszereztek-egy-kulso-szolgaltatot-ert-kibertamadasban-0 #infosec #adatvédelem #databreach #supplychain
+## Cette règle de mot de passe stupide vient de Roll 20. Votre nouveau mot de passe doit comporter au moins 4 caractères et pas plus de 40 caractères. Votre mot de passe n'a pas été modifié.https://dumbpasswordrules.com/sites/roll-20/#password #passwords #infosec #cybersecurity #dumbpasswordrules
 
 ### Résumé
 
-Le prestataire externe Bazaarvoice, utilisé par l'enseigne dm, a vu ses systèmes compromis entre le 15 et le 22 octobre 2026. Des noms, adresses e-mail, identifiants de commande et montants d'achat auraient pu être exposés à des tiers non autorisés. Les mots de passe et les données de paiement ne seraient pas concernés selon les informations disponibles. Aucune information ne précise l'existence d'une exposition spécifique en Hongrie. L'article souligne à nouveau le risque lié à la chaîne d'approvisionnement.
+Le site dumbpasswordrules.com documente la politique de mot de passe du service Roll 20 : le mot de passe doit contenir au minimum 4 caractères et au maximum 40 caractères. Le message affiché à l'utilisateur précise par ailleurs que le mot de passe n'a pas été modifié. Aucune autre exigence (complexité, blocage des mots de passe compromis, MFA) n'est mentionnée dans l'extrait.
 
 ---
 
 ### Analyse opérationnelle
 
-L'incident est de type compromission d'un prestataire (Bazaarvoice) donnant accès à des données clients de l'enseigne dm. Les données exposées (identité, e-mail, identifiant de commande, montant) sont suffisantes pour construire des campagnes de phishing très crédibles : faux remboursement, faux service client, hameçonnage avec référence de commande réelle. L'absence alléguée de mots de passe et de données de paiement limite le risque de credential stuffing et de fraude bancaire directe, mais n'exclut pas la fraude au faux conseiller. Les équipes SOC doivent surveiller les campagnes ciblant les clients dm et les connexions suspectes aux comptes clients.
+Une longueur minimale de 4 caractères rend le brute force et le credential stuffing triviaux : l'espace de recherche est de l'ordre de quelques dizaines de milliers de combinaisons pour les mots de passe courts. Pour le SOC, cela implique de surveiller les échecs d'authentification répétés, les connexions depuis des IP proxies et les tentatives distribuées. La mesure technique prioritaire est l'imposition de la MFA et l'adoption d'une politique conforme au NIST SP 800-63B (longueur minimale, vérification contre les listes de compromis, suppression de la rotation périodique).
 
 ---
 
 ### Implications stratégiques
 
-Cet événement illustre la persistance du risque tiers : la sécurité d'une enseigne dépend de celle de ses prestataires marketing et de gestion des avis clients. Les obligations RGPD (notification sous 72 h, information des personnes en cas de risque élevé) et les exigences NIS2/DORA sur la chaîne d'approvisionnement imposent une gouvernance contractuelle et technique renforcée. Pour le secteur retail, la confiance client et la réputation de marque sont directement exposées, avec un risque d'amendes et de contentieux.
+Les politiques d'authentification faibles des fournisseurs SaaS constituent un risque tiers direct pour les organisations qui les utilisent, avec un effet de contagion en cas de réutilisation de mots de passe. Ce type de constat alimente les exigences de conformité (NIS2, DORA pour le secteur financier) et doit peser dans les évaluations fournisseurs. La tendance est à l'abandon des règles de composition au profit de la longueur et de la détection de compromission.
 
 ---
 
 ### Recommandations
 
-* Cartographier précisément les données clients transmises à chaque prestataire et limiter au strict nécessaire.
-* Exiger des clauses de notification d'incident sous 24-48 h et un droit d'audit dans les contrats.
-* Révoquer et faire tourner les clés d'API partagées avec le prestataire compromis.
-* Préparer une communication client et un dispositif anti-phishing dédié.
-* Évaluer l'obligation de notification CNIL et l'information des personnes concernées.
-* Renforcer la surveillance dark web sur les jeux de données de la marque.
+* Imposer la MFA sur tous les comptes Roll 20 et services SaaS équivalents.
+* Vérifier la politique de mot de passe de chaque fournisseur lors des revues de sécurité tierce.
+* Sensibiliser les utilisateurs à l'usage de gestionnaires de mots de passe et de mots de passe longs.
+* Signaler la faiblesse au fournisseur et suivre la correction.
 
 ---
 
@@ -618,38 +536,33 @@ Cet événement illustre la persistance du risque tiers : la sécurité d'une en
 
 #### Phase 1 — Préparation
 
-* Tenir à jour la cartographie des sous-traitants et des flux de données personnelles (registre RGPD art. 30).
-* Insérer des clauses de notification d'incident avec délais courts dans les contrats prestataires (art. 28).
-* Définir une procédure de notification CNIL (72 h) et de communication aux personnes concernées (art. 33/34).
-* Préparer des modèles de communication de crise et un canal dédié aux clients.
+* Auditer les politiques de mot de passe des services SaaS utilisés (longueur minimale, listes de mots de passe compromis, MFA).
+* Aligner la politique interne sur les recommandations NIST SP 800-63B : longueur minimale de 8 caractères (12 recommandé), blocage des mots de passe compromis, pas de règles de composition arbitraires ni de rotation forcée.
+* Imposer la MFA sur tous les comptes exposés à Internet et surveiller les fournisseurs tiers ne la proposant pas.
 
 #### Phase 2 — Détection et analyse
 
-* Surveiller les communications du prestataire et les avis de sécurité fournisseurs.
-* Détecter les accès anormaux aux API/export de données clients depuis les intégrations tierces.
-* Surveiller le dark web et les forums pour la mise en vente de jeux de données de la marque.
-* Analyser les pics d'authentification ou d'export massif côté plateforme e-commerce.
+* Surveiller les pics d'échecs d'authentification et les motifs de password spraying sur les services à politique faible.
+* Détecter les connexions depuis des IP proxies/Tor ou des user-agents anormaux sur les comptes concernés.
+* Corréler avec les fuites de bases d'identifiants connues pour identifier les comptes à risque.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Suspendre ou restreindre les intégrations avec le prestataire compromis et révoquer les clés d'API concernées.
-* Isoler les données clients exposées et renforcer la surveillance des comptes clients.
-* Activer la cellule de crise, notifier la direction, le DPO et les autorités compétentes dans les délais légaux.
-* Préparer une communication factuelle aux clients et un dispositif anti-phishing.
+* Forcer la réinitialisation des mots de passe des comptes exposés et révoquer les sessions actives.
+* Activer ou imposer la MFA sur les comptes du service concerné.
+* Notifier le fournisseur et documenter la faiblesse de politique constatée.
 
 #### Phase 4 — Activités post-incident
 
-* Réaliser un post-mortem conjoint avec le prestataire et obtenir un rapport d'incident détaillé.
-* Renforcer les contrôles contractuels et techniques sur les accès tiers (moindre privilège, journalisation, rotation des secrets).
-* Mettre à jour l'analyse d'impact (AIPD) et le registre des traitements.
-* Tirer les enseignements pour la stratégie de gestion des risques tiers.
+* Mettre à jour la politique de mot de passe et les contrôles d'inscription.
+* Intégrer la vérification contre les listes de mots de passe compromis (Have I Been Pwned, listes internes).
+* Revoir les contrats fournisseurs pour inclure des exigences d'authentification minimales.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher des traces d'exfiltration via les connecteurs du prestataire sur la période du 15 au 22 octobre 2026.
-* Surveiller la mise en vente de données (noms, e-mails, identifiants de commande, montants) sur les forums cybercriminels.
-* Analyser les campagnes de phishing ciblant les clients à partir des données exposées.
-* Vérifier l'absence d'autres prestataires partageant la même surface d'exposition.
+* Rechercher des tentatives d'authentification réussies après de nombreux échecs sur un même compte.
+* Analyser les journaux d'accès pour des patterns de credential stuffing (même mot de passe, IP variées).
+* Identifier les comptes partageant des mots de passe faibles ou réutilisés via des outils de détection dédiés.
 
 ---
 
@@ -657,49 +570,47 @@ Cet événement illustre la persistance du risque tiers : la sécurité d'une en
 
 | ID TTP | Description |
 |---|---|
-| **T1195.002** | Compromission de la chaîne d'approvisionnement logicielle/prestataire pour atteindre les données des clients |
-| **T1078** | Utilisation d'accès valides chez le prestataire compromis pour accéder aux systèmes et aux données |
-| **T1567** | Exfiltration de données vers un service externe ou transfert hors du périmètre contrôlé |
+| **T1110.003** | Password spraying : exploitation d'une politique de mot de passe permissive pour tester des mots de passe courants sur de nombreux comptes |
+| **T1110.001** | Brute force : énumération et essais massifs rendus possibles par une longueur minimale de 4 caractères |
 
 ---
 
 ### Sources
 
-* [https://linuxmint.hu/hir/2026/12/a-dm-vasarloinak-adatait-is-megszereztek-egy-kulso-szolgaltatot-ert-kibertamadasban-0](https://linuxmint.hu/hir/2026/12/a-dm-vasarloinak-adatait-is-megszereztek-egy-kulso-szolgaltatot-ert-kibertamadasban-0)
+* [https://dumbpasswordrules.com/sites/roll-20/](https://dumbpasswordrules.com/sites/roll-20/)
 
 
 ---
 
-<div id="revendique-recapitulatif-quotidien-5-decun-hopital-a-amman-un-service-de-turkish-airlines-et-un-fichier-vendu-comme-des-donnees-de-leo-pharma-un-jour-ordinaire-dans-le-commerce-des-donneesrien-de-tout-cela-nest-confirme-enregistrez-ceciransomware-databreach-infosec-threatintel"></div>
+<div id="inconnu-espagne-par-vexy"></div>
 
-## 🔴 REVENDIQUÉ · Récapitulatif quotidien, 5 déc.Un hôpital à Amman, un service de Turkish Airlines et un fichier vendu comme des données de LEO Pharma. Un jour ordinaire dans le commerce des données.Rien de tout cela n'est confirmé. Enregistrez ceci.#Ransomware #DataBreach #InfoSec #ThreatIntel
+## Inconnu - Espagne Par vexy
 
 ### Résumé
 
-Récapitulatif quotidien de revendications non confirmées : un hôpital à Amman, un service de Turkish Airlines et un fichier présenté comme contenant des données de LEO Pharma mis en vente. L'auteur précise explicitement qu'aucune de ces revendications n'est confirmée et invite à conserver l'information pour suivi.
+Le site de fuite du groupe de rançongiciel Vexy, référencé par RansomLook, affiche 43 publications au total, dont 15 sur les 30 derniers jours et 6 sur les 7 derniers jours, avec un uptime moyen de 73 % sur 30 jours et une dernière publication le 6 décembre 2026 à 22:23. Le site onion associé est indiqué comme opérationnel. Le groupe publie une adresse Tox de contact et une règle d'affiliation. Les revendications récentes incluent des entrées « Unknown » pour les États-Unis, l'Espagne et la Belgique (6 décembre 2026), ainsi que Tactive Software Systems (éditeur ERP construction, Inde), CEPAM Lab (laboratoire de pathologie, Brésil) et Franc-Oil (services maritimes et pétroliers, Nigeria), aux côtés de victimes non identifiées en Chine, Bulgarie, Allemagne et Italie.
 
 ---
 
 ### Analyse opérationnelle
 
-Il s'agit de revendications publiées sur des canaux de revente de données, sans preuve d'authenticité. Pour un SOC, la valeur réside dans la veille : ces annonces précèdent souvent des campagnes de phishing ciblant les clients ou partenaires des entités citées, et peuvent aussi être des escroqueries (faux jeux de données). Aucun IOC exploitable n'est fourni. La démarche appropriée est de qualifier la revendication (échantillon, cohérence, contact avec l'entité), de surveiller les fuites et de ne pas relayer l'information comme un fait établi.
+Vexy est un groupe actif à cadence soutenue, avec une infrastructure de fuite opérationnelle et une pratique de double extorsion. Les cibles couvrent des secteurs hétérogènes (santé, logiciel, énergie), ce qui impose une surveillance large plutôt qu'un ciblage sectoriel. Pour le SOC, la priorité est la détection précoce de l'exfiltration et du chiffrement, ainsi que la surveillance du site onion pour toute mention de l'organisation ou de ses fournisseurs. L'uptime de 73 % suggère une infrastructure instable, ce qui peut retarder les publications mais pas l'extorsion.
 
 ---
 
 ### Implications stratégiques
 
-Les secteurs santé, aviation et pharmaceutique sont des cibles de choix en raison de la valeur des données (dossiers patients, données de fidélité, R&D). La multiplication des revendications non vérifiées crée un bruit informationnel qui peut être exploité pour manipuler la réputation des victimes ou pour des fraudes. Les organisations doivent intégrer la vérification des revendications dans leur processus de gestion de crise et anticiper les obligations de notification.
+La dispersion géographique et sectorielle des victimes illustre la fragmentation de l'écosystème rançongiciel et la facilité d'accès pour des groupes de taille moyenne. Les victimes en santé et dans les services critiques (laboratoires, logistique pétrolière) présentent un risque élevé d'impact opérationnel et de notification réglementaire. La publication de données de fournisseurs crée un risque en cascade pour les donneurs d'ordre, qui doivent intégrer ce scénario dans leur gestion des risques tiers.
 
 ---
 
 ### Recommandations
 
-* Mettre en place une veille structurée des sites de fuite et des canaux de revente de données.
-* Qualifier chaque revendication avant toute communication externe.
-* Préparer des scénarios de crise pour les secteurs santé, aviation et pharma.
-* Surveiller les campagnes de phishing exploitant ces annonces.
-* Ne pas payer ni négocier sans cadre juridique et validation de la direction.
-* Partager les éléments vérifiés avec les CERT sectoriels.
+* Surveiller quotidiennement le site de fuite Vexy et les agrégateurs pour détecter les mentions de l'organisation et de ses fournisseurs.
+* Vérifier l'exposition externe (VPN, RDP, portails) et imposer la MFA sur tous les accès distants.
+* Tester la restauration des sauvegardes et garantir leur immuabilité hors ligne.
+* Préparer un plan de notification et de communication en cas de publication de données.
+* Évaluer la posture de sécurité des fournisseurs des secteurs santé, logiciel et énergie.
 
 ---
 
@@ -707,38 +618,46 @@ Les secteurs santé, aviation et pharmaceutique sont des cibles de choix en rais
 
 #### Phase 1 — Préparation
 
-* Mettre en place une veille permanente des sites de fuite ransomware et des forums de revente de données.
-* Disposer d'une procédure de vérification des revendications (contact victime, analyse d'échantillons, cohérence des données).
-* Préparer un plan de crise incluant la communication externe et les obligations de notification.
-* Segmenter et sauvegarder hors ligne les données critiques (règle 3-2-1, sauvegardes immuables).
+* Surveiller le site de fuite Vexy (adresse onion) et les agrégateurs type RansomLook pour détecter toute mention de l'organisation ou de ses fournisseurs.
+* Tenir à jour une cartographie des données sensibles et des dépendances fournisseurs (ERP, laboratoires, logistique).
+* Disposer d'un plan de réponse rançongiciel testé : sauvegardes hors ligne immuables, segmentation, procédure de notification CNIL/régulateur.
+* Préparer des scénarios de communication de crise pour une publication de données.
 
 #### Phase 2 — Détection et analyse
 
-* Surveiller les revendications publiées sur les sites de fuite et les canaux Telegram associés.
-* Analyser les échantillons de données publiés pour confirmer l'authenticité (métadonnées, formats internes).
-* Détecter les signes d'exfiltration massive (transferts sortants anormaux, accès aux partages).
-* Corréler avec les alertes EDR/SIEM sur les TTP ransomware (chiffrement, suppression de journaux, désactivation des sauvegardes).
+* Rechercher dans les journaux EDR/SIEM des indicateurs de chiffrement massif, de suppression de clichés instantanés et de désactivation des sauvegardes.
+* Détecter les accès sortants volumineux vers des services de stockage ou des canaux d'exfiltration.
+* Surveiller les mentions de l'organisation sur le site de fuite et les canaux de négociation.
+* Analyser les connexions aux adresses onion via les journaux proxy pour identifier des postes compromis.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Isoler les systèmes concernés et couper les accès distants compromis.
-* Révoquer les comptes à privilèges et les secrets exposés.
-* Activer le plan de continuité et restaurer depuis des sauvegardes vérifiées hors ligne.
-* Ne pas engager de négociation sans validation juridique et direction générale.
+* Isoler les segments affectés, couper les accès aux partages et révoquer les comptes compromis.
+* Restaurer depuis des sauvegardes vérifiées et reconstruire les systèmes critiques.
+* Activer la cellule de crise, notifier l'assureur cyber, les autorités et les régulateurs selon les obligations.
+* Ne pas engager de négociation sans validation juridique et sans analyse de l'authenticité des données publiées.
 
 #### Phase 4 — Activités post-incident
 
-* Confirmer ou infirmer publiquement la revendication après investigation.
-* Notifier les autorités et les personnes concernées si la fuite est avérée.
-* Renforcer les contrôles d'accès, la journalisation et la détection d'exfiltration.
-* Mettre à jour le plan de réponse et réaliser un exercice de crise.
+* Réaliser un retour d'expérience complet sur le vecteur initial et les délais de détection.
+* Renforcer la segmentation, la journalisation et la protection des sauvegardes.
+* Mettre à jour les plans de continuité et les clauses de sécurité des contrats fournisseurs.
+* Suivre l'évolution du groupe Vexy et de ses affiliés dans les renseignements de menace.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher les artefacts des groupes ransomware connus sur les périmètres santé, aviation et pharma.
-* Analyser les journaux d'accès aux données sensibles (dossiers patients, données de vols, R&D) sur 90 jours.
-* Surveiller la mise en vente de données des trois entités citées sur les forums cybercriminels.
-* Vérifier l'exposition externe des services d'accès distant (VPN, RDP) des entités similaires.
+* Rechercher des artefacts d'accès initial (VPN, RDP exposé, phishing) sur les 90 derniers jours.
+* Traquer les mouvements latéraux via SMB/WMI/PsExec et les créations de comptes non autorisées.
+* Analyser les journaux de sauvegarde pour détecter des suppressions ou altérations anormales.
+* Corréler les IOC du groupe avec les données de proxy et de DNS de l'organisation.
+
+---
+
+### Indicateurs de compromission
+
+| Type | Valeur (DEFANG) | Fiabilité |
+|---|---|---|
+| URL | `hxxp://vexytsr3chimdz6siwaqi2lvxxwfkxvffkpwyanr2llequ2hkm56jvqd[.]onion` | High |
 
 ---
 
@@ -746,48 +665,48 @@ Les secteurs santé, aviation et pharmaceutique sont des cibles de choix en rais
 
 | ID TTP | Description |
 |---|---|
-| **T1657** | Extorsion et monétisation des données volées via la vente ou la fuite publique |
-| **T1486** | Chiffrement des données pour impact dans un contexte de revendication ransomware |
-| **T1567** | Exfiltration de données hors du réseau de la victime avant revendication |
+| **T1486** | Chiffrement des données pour impact : opération de rançongiciel avec double extorsion |
+| **T1657** | Extorsion financière : publication de victimes sur site de fuite pour faire pression au paiement |
+| **T1213** | Collecte de données depuis les dépôts d'information : exfiltration préalable à la publication de données volées |
 
 ---
 
 ### Sources
 
-* [https://defcon.social/@darkeye/117735231764502322](https://defcon.social/@darkeye/117735231764502322)
+* [https://www.ransomlook.io//group/vexy](https://www.ransomlook.io//group/vexy)
 
 
 ---
 
-<div id="woolworths-says-cyber-criminals-accessed-a-customer-database-containing-approximately-14-million-australian-member-and-customer-records-the-number-affected-is-still-being-assessed-so-14-million-describes-the-database-not-a-confirmed-count-of-people-affectednames-birth-dates-contact-details-and-everyday-rewards-card-numbers-were-accessed-woolworths-says-passwords-and-financial-details-were-not-affected-the-database-is-contained-and-offline-during-the-investigation-notices-should-keep-database-size-separate-from-the-assessed-number-of-people-affectedhttpswwwwoolworthsgroupcomauauenour-newsroommedia-releaseslatest-news2026woolworths-group-cyber-incidenthtmldatabreach-cybersecurity-privacy"></div>
+<div id="la-nsa-americaine-envisage-des-restrictions-sur-les-travaux-de-cryptographie-assistes-par-ia"></div>
 
-## Woolworths says cyber criminals accessed a customer database containing approximately 14 million Australian member and customer records.  The number affected is still being assessed, so 14 million describes the database, not a confirmed count of people affected.Names, birth dates, contact details and Everyday Rewards card numbers were accessed.  Woolworths says passwords and financial details were not affected.  The database is contained and offline during the investigation.  Notices should keep database size separate from the assessed number of people affected.https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html#DataBreach #CyberSecurity #Privacy
+## La NSA américaine envisage des restrictions sur les travaux de cryptographie assistés par IA
 
 ### Résumé
 
-Woolworths déclare que des cybercriminels ont accédé à une base de données clients contenant environ 14 millions d'enregistrements de membres et de clients australiens. Le nombre de personnes réellement affectées est encore en cours d'évaluation : les 14 millions décrivent la taille de la base et non un décompte confirmé de victimes. Les données concernées sont les noms, dates de naissance, coordonnées et numéros de carte Everyday Rewards. Woolworths indique que les mots de passe et les données financières n'ont pas été affectés. La base est contenue et hors ligne pendant l'investigation. L'entreprise souligne que la taille de la base doit être distinguée du nombre évalué de personnes affectées dans les notifications.
+Selon Reuters, en date du 6 décembre 2026, la NSA examinerait l'opportunité de restreindre certains travaux sur la cryptographie assistée par intelligence artificielle. L'auteur du post qui relaie l'information critique cette approche, estimant que les nations non américaines continueront leurs recherches sans restrictions, en référence aux « crypto wars » passées. L'article source est publié par Reuters.
 
 ---
 
 ### Analyse opérationnelle
 
-L'absence d'exposition de mots de passe et de données bancaires réduit le risque de fraude au paiement immédiate, mais les données exposées (nom, date de naissance, coordonnées, numéro de carte de fidélité) constituent un socle idéal pour du hameçonnage ciblé, du smishing, de l'usurpation d'identité et de la fraude au programme de fidélité. Les équipes SOC doivent surveiller les tentatives de credential stuffing et de prise de contrôle de comptes membres, les requêtes d'énumération massives sur les portails de fidélité, ainsi que les exports volumétriques depuis les comptes de service accédant aux bases. Côté défense, la priorité est la rotation des secrets techniques, la révocation des sessions, le renforcement de l'authentification sur les portails clients et l'enrichissement des filtres anti-phishing avec les domaines usurpant la marque. La mise hors ligne de la base implique également de vérifier l'intégrité des sauvegardes avant toute restauration.
+Cette annonce n'apporte pas d'IOC ni de TTP, mais elle a un impact direct sur les choix d'architecture cryptographique. Les équipes doivent anticiper une accélération des capacités de cryptanalyse assistée par IA et donc réduire leur dépendance à des algorithmes à longue durée de vie. La priorité opérationnelle est l'inventaire cryptographique, la crypto-agilité et la préparation à une migration post-quantique, ainsi que la surveillance des orientations réglementaires.
 
 ---
 
 ### Implications stratégiques
 
-L'incident touche l'un des plus grands distributeurs australiens et un programme de fidélité à très forte base installée, ce qui en fait un dossier emblématique pour la régulation australienne (Notifiable Data Breaches, pouvoirs de l'OAIC) et pour le risque de recours collectifs. La distinction explicite entre taille de la base et nombre de victimes traduit une vigilance communicationnelle nouvelle : les régulateurs et la presse sanctionnent désormais les écarts entre volumétrie annoncée et population réellement affectée. Pour le secteur du retail, la donnée de fidélité devient une cible aussi stratégique que la donnée de paiement, avec un risque réputationnel et de churn élevé, et une pression accrue sur la minimisation et la pseudonymisation des identifiants de fidélité.
+La possible restriction américaine sur les travaux de cryptographie assistée par IA s'inscrit dans une logique de contrôle des technologies sensibles et de compétition géopolitique. Elle pourrait creuser l'écart entre juridictions et accélérer les efforts de souveraineté cryptographique en Europe et en Asie. Pour les organisations, cela renforce la nécessité d'une gouvernance cryptographique indépendante des cycles politiques et d'une veille réglementaire active.
 
 ---
 
 ### Recommandations
 
-* Traiter les données de fidélité comme des données sensibles : chiffrement au repos, pseudonymisation des identifiants de carte, rétention limitée.
-* Déployer une détection comportementale sur les accès aux bases clients (volume, horaire, compte, source réseau) et des alertes sur les exports.
-* Renforcer l'authentification des portails membres (MFA, détection de credential stuffing, limitation de débit, alertes de connexion).
-* Préparer et tester un plan de notification client incluant des consignes anti-hameçonnage et un canal de vérification officiel.
-* Surveiller les forums et places de marché pour détecter la mise en vente de jeux de données de fidélité et anticiper les campagnes d'usurpation de marque.
+* Réaliser un inventaire cryptographique complet et identifier les algorithmes à risque.
+* Établir une feuille de route de migration post-quantique et de crypto-agilité.
+* Suivre les orientations NSA/NIST/ANSSI et les restrictions à l'exportation.
+* Intégrer les exigences de crypto-agilité dans les contrats fournisseurs.
+* Sensibiliser les équipes aux risques de cryptanalyse assistée par IA.
 
 ---
 
@@ -795,88 +714,73 @@ L'incident touche l'un des plus grands distributeurs australiens et un programme
 
 #### Phase 1 — Préparation
 
-* Cartographier les bases de données clients et de fidélité, identifier les propriétaires de données et les obligations de notification (schéma australien Notifiable Data Breaches / OAIC).
-* Vérifier l'existence et la fraîcheur des sauvegardes isolées (immutables / hors ligne) de la base clients avant toute manipulation.
-* Préparer des modèles de communication client et un canal de support dédié (centre d'appels, page d'information) pour absorber un volume élevé de demandes.
-* Mettre en place une journalisation centralisée et une conservation prolongée des logs d'accès aux bases de données (requêtes, comptes de service, exports).
+* Inventorier les algorithmes et bibliothèques cryptographiques utilisés (TLS, stockage, signatures, VPN) et identifier les dépendances aux fournisseurs.
+* Établir une feuille de route de crypto-agilité et de migration post-quantique alignée sur les recommandations NIST.
+* Suivre les évolutions réglementaires et les restrictions potentielles sur les outils d'IA appliqués à la cryptanalyse.
+* Former les équipes sécurité aux risques liés à l'IA offensive et à la cryptanalyse assistée.
 
 #### Phase 2 — Détection et analyse
 
-* Rechercher des requêtes massives ou inhabituelles (SELECT/EXPORT en volume) sur les tables membres et cartes de fidélité, notamment hors horaires ouvrés.
-* Analyser les connexions aux bases de données depuis des comptes de service, postes d'administration ou adresses IP non référencées.
-* Corréler les alertes DLP/CASB avec des transferts sortants volumineux vers du stockage cloud ou des services de partage de fichiers.
-* Surveiller l'apparition de jeux de données Woolworths/Everyday Rewards sur les forums cybercriminels et places de marché de revente.
+* Surveiller les publications réglementaires et les annonces des autorités (NSA, NIST, ANSSI) impactant les choix cryptographiques.
+* Détecter les usages d'algorithmes obsolètes (RSA court, SHA-1, TLS 1.0/1.1) dans le parc.
+* Analyser les journaux TLS pour identifier les négociations faibles ou les certificats non conformes.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Maintenir la base compromise isolée et hors ligne, avec gel des exports et des accès administrateurs jusqu'à la fin de l'investigation.
-* Révoquer les sessions, jetons et identifiants techniques ayant eu accès à la base, faire tourner les secrets et clés de chiffrement concernés.
-* Segmenter les environnements clients/fidélité du reste du SI et restreindre les flux sortants vers des destinations non approuvées.
-* Activer une surveillance renforcée des comptes membres (détection de credential stuffing, verrouillage progressif, alertes de connexion).
+* Planifier le remplacement des algorithmes dépréciés et des bibliothèques non maintenues.
+* Isoler les systèmes ne pouvant pas être migrés et appliquer des compensations (segmentation, surveillance renforcée).
+* Geler les déploiements de solutions cryptographiques non conformes aux orientations en vigueur.
 
 #### Phase 4 — Activités post-incident
 
-* Quantifier précisément le nombre de personnes affectées, distinctement de la taille de la base, et documenter la méthodologie de comptage.
-* Notifier les autorités compétentes (OAIC) et informer les clients avec des consignes anti-hameçonnage claires et proportionnées.
-* Réaliser un retour d'expérience formel sur les contrôles d'accès, la détection d'exfiltration et la gouvernance des données de fidélité.
-* Renforcer les contrôles de minimisation des données (pseudonymisation des identifiants de fidélité, réduction de la rétention).
+* Mettre à jour la politique cryptographique interne et la documentation d'architecture.
+* Revoir les contrats fournisseurs pour exiger la crypto-agilité et le support post-quantique.
+* Suivre les évolutions géopolitiques et les restrictions à l'exportation affectant les outils de sécurité.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Chasser les traces de persistance sur les serveurs d'application et d'administration liés à la base clients (comptes créés, tâches planifiées, accès RDP/VPN).
-* Rechercher des indicateurs de revente ou de pré-positionnement (reconnaissance ciblée, scans des portails de fidélité) dans les logs périmétriques.
-* Analyser les journaux d'authentification des portails membres pour détecter des tentatives de réutilisation des identifiants de cartes de fidélité.
-* Traquer les campagnes de hameçonnage usurpant la marque Woolworths/Everyday Rewards et alimenter les filtres anti-phishing avec les domaines identifiés.
-
----
-
-### TTP MITRE ATT&CK
-
-| ID TTP | Description |
-|---|---|
-| **T1530** | Collecte de données depuis des référentiels d'information (base clients / programme de fidélité) |
-| **T1213** | Collecte d'information via des systèmes métier et bases de données accessibles |
-| **T1567** | Exfiltration de données vers un service externe |
+* Rechercher les usages non autorisés d'outils d'IA ou de cryptanalyse dans l'environnement.
+* Analyser les flux chiffrés sortants atypiques pouvant indiquer un canal dissimulé.
+* Évaluer la résilience des secrets et clés face à une capacité de cryptanalyse accrue.
 
 ---
 
 ### Sources
 
-* [https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html](https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html)
-* [https://infosec.exchange/@adrianhollister/117734491672011359](https://infosec.exchange/@adrianhollister/117734491672011359)
+* [https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)
 
 
 ---
 
-<div id="des-hackers-exploitent-desormais-des-failles-critiques-de-veeam-corrigees-en-aout"></div>
+<div id="artexpot-un-honeypot-open-source-inverse-les-roles-face-au-framework-de-pentesting-ia-artex-il-exploite-une-faille-dans-la-plateforme-pour-riposter-et-compromettre-lenvironnement-de-lattaquant-lui-meme-plutot-que-de-simplement-journaliser-lintrusion"></div>
 
-## Des hackers exploitent désormais des failles critiques de Veeam corrigées en août
+## 🤖 ArtexPot, un honeypot open source, inverse les rôles face au framework de pentesting IA ARTEX : il exploite une faille dans la plateforme pour riposter et compromettre l'environnement de l'attaquant lui-même, plutôt que de simplement journaliser l'intrusion.
 
 ### Résumé
 
-Deux vulnérabilités de criticité élevée affectant Veeam, corrigées en août, sont désormais activement exploitées dans des attaques, selon le Centre canadien de cybersécurité. Les organisations qui n'ont pas encore appliqué les correctifs d'août sont exposées à un risque accru d'exploitation.
+ArtexPot est un honeypot open source conçu pour retourner l'arme utilisée par le framework de pentest assisté par IA ARTEX : au lieu de se contenter de journaliser l'intrusion, il exploite une faille de la plateforme ARTEX pour compromettre l'environnement de l'attaquant lui-même.
 
 ---
 
 ### Analyse opérationnelle
 
-L'exploitation active de failles critiques dans un logiciel de sauvegarde est un signal fort : l'infrastructure de sauvegarde est la cible privilégiée des attaquants souhaitant neutraliser la capacité de restauration avant un chiffrement ou une extorsion. Les équipes doivent traiter ce correctif comme prioritaire, recenser toutes les instances Veeam (serveurs, proxys, consoles, agents), vérifier l'exposition Internet des interfaces d'administration et rechercher des traces de compromission post-exploitation (comptes créés, jobs supprimés ou modifiés, dépôts de fichiers). La détection doit porter sur les logs applicatifs et d'administration, souvent peu surveillés, et sur les anomalies de travaux de sauvegarde. L'absence de CVE et d'IOC précis dans la source impose de s'appuyer sur les avis éditeur et CERT pour la qualification exacte et la chasse.
+Le leurre transforme une simple collecte de journaux en action offensive automatisée contre l'infrastructure de l'attaquant. Pour un SOC, cela implique de traiter le honeypot comme un actif à haut risque : il génère du trafic sortant, peut être retourné contre l'organisation et expose à des représailles ou à une escalade. La détection doit couvrir les connexions egress anormales depuis les segments de deception, et l'exploitation d'ARTEX doit être recherchée dans les logs des plateformes d'IA/pentest exposées. La valeur défensive est réelle (renseignement sur les TTP, attribution), mais conditionnée à un isolement réseau strict et à un cadrage juridique préalable.
 
 ---
 
 ### Implications stratégiques
 
-La sauvegarde est devenue un actif stratégique et une cible de premier choix pour les groupes rançongiciels, qui cherchent à maximiser la pression sur les victimes en détruisant les capacités de restauration. Le décalage entre publication du correctif (août) et exploitation active souligne le risque durable lié aux actifs critiques non patchés et la nécessité d'indicateurs de conformité de patch mesurables au niveau direction. Pour les secteurs régulés et les opérateurs d'importance vitale, l'exposition d'une console de sauvegarde accessible depuis Internet constitue une non-conformité de fait et un facteur aggravant en cas d'incident majeur.
+Cette initiative illustre la montée du débat sur l'« active defense » et le hack-back, désormais porté par des outils open source accessibles à tous. Elle crée un risque juridique et diplomatique majeur pour les organisations qui l'adopteraient sans cadre (compromission d'un système tiers, même appartenant à un attaquant). Elle signale aussi la professionnalisation des frameworks de pentest dopés à l'IA, qui deviennent à la fois des cibles et des vecteurs, et la nécessité d'une gouvernance claire des opérations de deception.
 
 ---
 
 ### Recommandations
 
-* Prioriser immédiatement l'application des correctifs Veeam d'août sur l'ensemble du parc et vérifier la version effective après redémarrage.
-* Retirer les consoles et interfaces d'administration de sauvegarde d'Internet et imposer un accès via bastion avec MFA.
-* Mettre en place une surveillance dédiée des jobs de sauvegarde (suppression, échec massif, modification de politique) et des connexions administrateur.
-* Vérifier l'immuabilité et l'isolation des sauvegardes, et tester la restauration pour garantir la résilience en cas de rançongiciel.
-* Suivre les avis du Centre canadien de cybersécurité et de l'éditeur pour obtenir les détails techniques et les indicateurs de compromission associés.
+* Encadrer juridiquement toute capacité de contre-attaque avant déploiement.
+* Isoler les honeypots sur un segment sans route vers la production et bloquer l'egress.
+* Instrumenter le honeypot dans le SIEM avec des alertes sur trafic sortant.
+* Cartographier et durcir les plateformes d'IA/pentest exposées.
+* Prévoir un processus de préservation forensique des artefacts collectés.
 
 ---
 
@@ -884,88 +788,77 @@ La sauvegarde est devenue un actif stratégique et une cible de premier choix po
 
 #### Phase 1 — Préparation
 
-* Inventorier toutes les instances Veeam (serveurs de sauvegarde, proxys, agents, consoles) avec version et niveau de correctif.
-* Vérifier la présence de sauvegardes immuables ou hors ligne et tester régulièrement les procédures de restauration.
-* Restreindre l'exposition Internet des interfaces d'administration de sauvegarde et imposer un accès via bastion ou VPN avec MFA.
-* Maintenir une veille sur les avis éditeur et les alertes des CERT (dont le Centre canadien de cybersécurité) pour prioriser les correctifs.
+* Isoler le honeypot ArtexPot sur un segment réseau dédié (DMZ/VLAN de deception) sans route vers les systèmes de production.
+* Faire valider juridiquement la fonctionnalité de « hack back » avant tout déploiement : base légale, règles d'engagement, conservation des données collectées.
+* Centraliser les journaux du honeypot vers le SIEM et activer une capture PCAP permanente sur le segment.
+* Prévoir un mécanisme de restauration/snapshot rapide du honeypot après chaque compromission.
 
 #### Phase 2 — Détection et analyse
 
-* Rechercher des tentatives d'exploitation sur les services Veeam exposés (requêtes anormales, erreurs applicatives répétées, scans ciblés).
-* Détecter les connexions inhabituelles aux consoles d'administration de sauvegarde, notamment depuis des adresses IP externes ou hors horaires.
-* Surveiller les suppressions, chiffrements ou modifications de travaux de sauvegarde et les échecs massifs de jobs.
-* Alerter sur la création de comptes, la modification de mots de passe ou l'ajout de règles dans l'infrastructure de sauvegarde.
+* Surveiller les alertes du honeypot (connexions entrantes, tentatives d'exploitation du framework ARTEX).
+* Détecter toute connexion sortante initiée depuis le segment honeypot (indicateur d'action offensive du leurre).
+* Corréler les scans observés sur le honeypot avec les journaux pare-feu/WAF des actifs exposés.
+* Alerter sur l'usage d'outils de pentest assistés par IA (User-Agent, endpoints, patterns de requêtes).
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Appliquer immédiatement les correctifs d'août sur toutes les instances Veeam non mises à jour et redémarrer les services concernés.
-* Isoler du réseau les serveurs de sauvegarde compromis ou suspects et couper l'accès Internet aux interfaces d'administration.
-* Révoquer les identifiants et clés utilisés par les services de sauvegarde, activer la MFA sur les comptes administrateurs.
-* Vérifier l'intégrité des sauvegardes existantes et conserver des copies hors ligne non modifiables avant toute remédiation.
+* Bloquer en sortie (egress) tout trafic du segment honeypot hormis le canal de télémétrie.
+* Bloquer au périmètre les adresses IP sources identifiées comme malveillantes.
+* Isoler immédiatement le honeypot si son comportement sort du périmètre autorisé.
+* Préserver les images forensiques et la chaîne de custody des artefacts collectés.
 
 #### Phase 4 — Activités post-incident
 
-* Documenter les versions affectées, la fenêtre d'exposition et les preuves d'exploitation pour les obligations de notification éventuelles.
-* Revoir l'architecture de sauvegarde (segmentation, immuabilité, comptes dédiés) et la politique de patch pour les composants critiques.
-* Tester la restauration complète d'un périmètre représentatif pour valider la résilience après incident.
-* Mettre à jour les procédures de gestion de crise ransomware en intégrant le scénario de destruction préalable des sauvegardes.
+* Revoir la légalité et la proportionnalité des données récoltées lors de la contre-attaque.
+* Mettre à jour les règles de détection avec les TTP observés sur le leurre.
+* Documenter les enseignements et ajuster les règles d'engagement avec le juridique et le DPO.
+* Évaluer le risque de représailles et d'escalade lié à la compromission de l'environnement de l'attaquant.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher des webshells, scripts ou binaires déposés sur les serveurs Veeam et les systèmes associés.
-* Analyser les journaux d'authentification et d'administration pour identifier des accès non légitimes et des élévations de privilèges.
-* Traquer les mouvements latéraux depuis l'infrastructure de sauvegarde vers les hyperviseurs, contrôleurs de domaine et partages de fichiers.
-* Rechercher des indicateurs d'exfiltration de données depuis les dépôts de sauvegarde (volumes sortants anormaux, accès aux archives).
-
----
-
-### TTP MITRE ATT&CK
-
-| ID TTP | Description |
-|---|---|
-| **T1190** | Exploitation d'une application exposée sur Internet (composants Veeam) |
-| **T1490** | Inhibition de la récupération système : ciblage de l'infrastructure de sauvegarde |
-| **T1078** | Utilisation de comptes valides après compromission de l'infrastructure de sauvegarde |
+* Rechercher dans les logs les artefacts du framework ARTEX (chemins, endpoints, signatures de requêtes).
+* Chasser les tentatives de scan ciblant les interfaces d'outils d'IA/pentest exposées sur Internet.
+* Recenser l'exposition externe des plateformes d'IA et de test d'intrusion internes.
+* Analyser les corrélations entre scans du honeypot et activités sur les actifs de production.
 
 ---
 
 ### Sources
 
-* [https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
-* [https://infosec.exchange/@edwardk/117733166026599048](https://infosec.exchange/@edwardk/117733166026599048)
+* [https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/)
 
 
 ---
 
-<div id="linstitut-polonais-de-sante-publique-restreint-lacces-informatique-apres-un-incident-cyber"></div>
+<div id="th-bangkok-dusit-medical-services-publie-une-declaration-apres-des-cyberattaques-contre-des-hopitaux-affilies"></div>
 
-## L'institut polonais de santé publique restreint l'accès informatique après un incident cyber
+## TH : Bangkok Dusit Medical Services publie une déclaration après des cyberattaques contre des hôpitaux affiliés
 
 ### Résumé
 
-Le 30 novembre 2026, l'Institut national de santé publique de Pologne a subi un incident cyber. L'institut a restreint l'accès à ses systèmes d'information et coupé les connexions avec certains services externes afin de contenir la perturbation. La nature exacte de l'attaque (rançongiciel, intrusion, déni de service) et l'éventuelle attribution ne sont pas précisées dans la source.
+Bangkok Dusit Medical Services Public Company Limited (BDMS) a publié le dimanche 6 décembre 2026 un communiqué confirmant que certains de ses hôpitaux affiliés ont été victimes de cyberattaques au cours des dernières semaines. La société réagissait à des publications sur plusieurs plateformes en ligne proposant à la vente des données personnelles présentées comme appartenant à des patients du groupe. Selon les conclusions préliminaires de l'entreprise, les attaquants auraient pu accéder sans autorisation à des noms complets, numéros de téléphone, adresses e-mail et adresses postales.
 
 ---
 
 ### Analyse opérationnelle
 
-La coupure volontaire des interconnexions externes est une mesure de confinement classique mais coûteuse : elle interrompt les échanges avec les laboratoires, les partenaires de surveillance épidémiologique et potentiellement les plateformes de reporting nationales. Pour un SOC, l'enjeu immédiat est de qualifier le vecteur (accès distant exposé, phishing, exploitation d'application métier) et d'établir si des données de santé ont été consultées ou exfiltrées avant la coupure. La décision de déconnexion suggère une compromission active plutôt qu'un simple déni de service. Les équipes doivent vérifier en priorité les accès VPN et les comptes à privilèges, puis rechercher des mécanismes de persistance sur les serveurs applicatifs.
+L'incident porte sur des données d'identification et de contact, socle idéal pour des campagnes de phishing ciblé et de fraude. Pour un SOC santé, la priorité est la détection d'accès anormaux aux bases patients et de volumétries d'exfiltration inhabituelles, ainsi que la surveillance des places de marché. La réponse doit concilier confinement et continuité des soins : l'isolation des systèmes ne peut se faire au détriment des applications cliniques. L'absence de données sur le vecteur initial impose une chasse large (VPN, comptes de service, serveurs exposés) et une revue des privilèges.
 
 ---
 
 ### Implications stratégiques
 
-Les instituts de santé publique concentrent des données hautement sensibles et des fonctions de sécurité sanitaire nationale : ils constituent des cibles à forte valeur, tant pour l'extorsion que pour la déstabilisation. Cet incident s'inscrit dans la tendance continue de ciblage du secteur santé en Europe, où la pression réglementaire (NIS2, RGPD) impose désormais des délais de notification courts et une gouvernance du risque cyber au niveau des directions. La perte de disponibilité des systèmes de surveillance sanitaire peut avoir un impact opérationnel direct sur la réponse aux épidémies et sur la confiance du public.
+Le secteur hospitalier reste une cible de premier choix en raison de la valeur des dossiers de santé et de la pression opérationnelle qui pèse sur les équipes. La mise en vente publique de données de patients expose l'organisation à un risque réputationnel et réglementaire durable, au-delà de la remédiation technique. L'événement s'inscrit dans une tendance régionale de cyberattaques contre des groupes de santé privés en Asie du Sud-Est, avec un risque de contagion aux établissements affiliés et à leurs partenaires.
 
 ---
 
 ### Recommandations
 
-* Qualifier le vecteur d'accès initial et auditer tous les accès distants exposés de l'institut.
-* Vérifier l'intégrité et la confidentialité des bases de données de santé avant reprise complète.
-* Activer le MFA et le principe du moindre privilège sur les comptes administratifs et de service.
-* Préparer la notification au CSIRT national et à l'autorité de protection des données selon les délais réglementaires.
-* Tester la procédure de coupure des interconnexions externes pour réduire le délai de confinement lors d'un prochain incident.
+* Surveiller les places de marché pour détecter la mise en vente des données BDMS.
+* Imposer la MFA sur tous les accès distants et comptes à privilèges.
+* Renforcer la journalisation et l'alerting sur les bases de données patients.
+* Préparer la notification réglementaire et la communication aux patients.
+* Segmenter les réseaux des hôpitaux affiliés et harmoniser leur niveau de sécurité.
 
 ---
 
@@ -973,242 +866,77 @@ Les instituts de santé publique concentrent des données hautement sensibles et
 
 #### Phase 1 — Préparation
 
-* Cartographier les interconnexions de l'institut avec les services externes (laboratoires, plateformes de reporting épidémiologique, ministère de la Santé) et formaliser une procédure de coupure d'urgence.
-* Vérifier l'existence de sauvegardes hors ligne et testées des bases de données de santé publique, avec RTO/RPO validés par la direction.
-* Préparer des comptes de secours et des canaux de communication hors bande pour maintenir les activités critiques (surveillance sanitaire, alertes).
-* Sensibiliser les personnels aux procédures de signalement d'anomalies (lenteur, chiffrement, accès refusés) et intégrer l'institut au dispositif national de notification d'incidents.
+* Cartographier les données patients (identité, contact, dossier médical) et leur localisation dans les systèmes hospitaliers.
+* Mettre en place une surveillance des places de marché et forums de revente de données de santé.
+* Définir un plan de notification réglementaire (autorité de protection des données, patients) et une cellule de crise communication.
+* Segmenter les réseaux hospitaliers et cloisonner les systèmes de gestion des patients des réseaux administratifs.
 
 #### Phase 2 — Détection et analyse
 
-* Analyser les journaux d'authentification, VPN et pare-feu autour du 30 novembre pour identifier le vecteur initial et les comptes compromis.
-* Rechercher des indicateurs de rançongiciel ou d'exfiltration (fichiers renommés, extensions inconnues, pics de trafic sortant, accès massifs aux bases patients).
-* Corréler les alertes EDR sur les serveurs d'application et les postes administratifs avec les événements de coupure réseau décidés par l'institut.
-* Confirmer la portée exacte de la compromission avant toute communication externe.
+* Surveiller les accès anormaux aux bases de données patients (volumétrie, horaires, comptes de service).
+* Détecter les exfiltrations massives via proxy/DLP et les connexions sortantes inhabituelles.
+* Activer une veille sur les annonces de vente de données BDMS et de ses hôpitaux affiliés.
+* Corréler les alertes EDR sur les serveurs hébergeant les données personnelles.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Maintenir l'isolation des segments compromis et des connexions externes coupées jusqu'à validation de l'éradication.
-* Réinitialiser les identifiants à privilèges, révoquer les sessions et jetons actifs, activer le MFA sur les accès distants.
-* Bloquer les IOC identifiés au niveau pare-feu, proxy et DNS, et surveiller les tentatives de recontact C2.
-* Préserver les preuves (images disque, journaux, mémoire) avant toute remise en service.
-
-#### Phase 4 — Activités post-incident
-
-* Reconstruire les systèmes impactés à partir de sources saines et valider l'intégrité des données de santé avant réouverture des échanges.
-* Évaluer les obligations de notification (autorité de protection des données, CSIRT national, NIS2) et la nécessité d'informer les citoyens concernés.
-* Conduire un retour d'expérience formel sur la décision de coupure et sur les délais de détection.
-* Renforcer la segmentation réseau et la supervision des interconnexions avec les partenaires externes.
-
-#### Phase 5 — Threat Hunting (proactif)
-
-* Chasser les techniques d'accès initial et de mouvement latéral sur l'ensemble du SI santé (RDP exposé, VPN non patché, comptes de service).
-* Rechercher des webshells et des tâches planifiées persistantes sur les serveurs web de l'institut.
-* Surveiller les fuites de données de santé polonaises sur les forums cybercriminels et les sites de fuite.
-* Comparer les TTP observées avec les campagnes ciblant les institutions de santé européennes.
-
----
-
-### Sources
-
-* [https://therecord.media/polish-national-public-health-institute-cyber-disruption](https://therecord.media/polish-national-public-health-institute-cyber-disruption)
-
-
----
-
-<div id="des-hackers-lies-a-liran-volent-des-donnees-de-detenus-americains-dans-plusieurs-etats-et-envoient-des-menaces-a-la-bombe-a-des-prisons"></div>
-
-## Des hackers liés à l'Iran volent des données de détenus américains dans plusieurs États et envoient des menaces à la bombe à des prisons
-
-### Résumé
-
-Selon le titre de l'article (le corps de la page était inaccessible lors de la collecte, bloqué par un service anti-robot), des attaquants liés à l'Iran auraient dérobé des données de détenus dans plusieurs États américains, puis auraient adressé des menaces à la bombe à des établissements pénitentiaires. Aucun détail technique sur le vecteur d'intrusion, le volume de données ou les infrastructures utilisées n'est disponible dans la source collectée.
-
----
-
-### Analyse opérationnelle
-
-L'articulation entre vol de données et menaces à la bombe constitue une escalade : la donnée volée sert de levier de crédibilité pour des actions d'intimidation visant des infrastructures physiques. Pour les équipes SOC des administrations pénitentiaires, la priorité est de vérifier les accès aux bases de détenus (exports massifs, comptes de service, API), de révoquer les identifiants exposés et de coordonner la réponse cyber avec la sécurité physique des établissements. La détection repose largement sur la surveillance externe (fuites, canaux de communication) plus que sur la télémétrie interne.
-
----
-
-### Implications stratégiques
-
-Le ciblage d'établissements pénitentiaires illustre le glissement d'acteurs liés à des États vers des opérations à effet psychologique et physique, mêlant cyber et intimidation. Les conséquences dépassent la protection des données : sécurité des détenus et des personnels, continuité des services publics, et risque de réputation pour les administrations. La coopération entre CSIRT gouvernementaux, forces de l'ordre et opérateurs d'infrastructures critiques devient indispensable face à ce type d'hybridation.
-
----
-
-### Recommandations
-
-* Auditer les accès et exports des bases de données de détenus et restreindre les API exposées.
-* Mettre en place une veille dédiée aux fuites de données pénitentiaires sur les canaux cybercriminels et hacktivistes.
-* Formaliser un protocole conjoint cybersécurité / sécurité physique pour les menaces à la bombe.
-* Réinitialiser les identifiants du personnel exposés et généraliser le MFA.
-* Préparer un plan de notification et d'accompagnement des personnes dont les données ont fuité.
-
----
-
-### Playbook de réponse à incident
-
-#### Phase 1 — Préparation
-
-* Recenser les jeux de données de détenus exposés sur Internet et les applications tierces utilisées par les établissements pénitentiaires.
-* Établir un canal de liaison avec les forces de l'ordre et les équipes de gestion de crise physique pour les menaces à la bombe.
-* Définir une procédure de notification des personnes dont les données personnelles ont fuité.
-* Former les personnels des établissements à la vérification des alertes à la bombe et à la coordination avec les autorités.
-
-#### Phase 2 — Détection et analyse
-
-* Surveiller les forums, canaux Telegram et sites de fuite pour la mise en vente ou la publication de données de détenus américains.
-* Analyser les journaux d'accès aux portails de gestion pénitentiaire pour détecter des extractions massives ou des connexions inhabituelles.
-* Corréler les vagues de menaces à la bombe avec des activités réseau suspectes (reconnaissance, scans, tentatives d'authentification).
-* Vérifier les indicateurs d'exposition d'identifiants sur les comptes de personnel pénitentiaire.
-
-#### Phase 3 — Confinement, éradication et récupération
-
-* Suspendre les comptes compromis et révoquer les accès aux bases de données de détenus.
-* Bloquer les adresses et infrastructures utilisées pour l'envoi des menaces lorsque celles-ci sont identifiées.
-* Renforcer la coordination avec les établissements pour la gestion des menaces physiques et l'évacuation éventuelle.
-* Limiter l'exposition des interfaces d'administration pénitentiaire accessibles depuis Internet.
-
-#### Phase 4 — Activités post-incident
-
-* Documenter l'ampleur de la fuite (nombre de détenus, États concernés, types de données) pour les obligations de notification.
-* Évaluer les conséquences sur la sécurité physique des détenus et des personnels exposés.
-* Revoir les contrôles d'accès et la journalisation des plateformes de gestion pénitentiaire.
-* Partager les enseignements avec les autres États susceptibles d'utiliser les mêmes plateformes.
-
-#### Phase 5 — Threat Hunting (proactif)
-
-* Rechercher des traces de persistance sur les systèmes d'administration pénitentiaire (comptes créés, tâches planifiées, accès API).
-* Chasser les schémas d'exfiltration via API ou exports légitimes détournés.
-* Surveiller les réutilisations des données fuitées dans des campagnes d'intimidation ultérieures.
-* Analyser les infrastructures de messagerie utilisées pour les menaces à la bombe afin d'identifier des recoupements avec des acteurs étatiques.
-
----
-
-### TTP MITRE ATT&CK
-
-| ID TTP | Description |
-|---|---|
-| **T1657** | Utilisation de menaces (alertes à la bombe) comme levier de coercition et d'intimidation |
-| **T1530** | Accès et vol de données stockées dans les systèmes d'administration pénitentiaire |
-
----
-
-### Sources
-
-* [https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/](https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/)
-
-
----
-
-<div id="le-texas-enquete-sur-une-cyberattaque-contre-lagence-environnementale-de-letat"></div>
-
-## Le Texas enquête sur une cyberattaque contre l'agence environnementale de l'État
-
-### Résumé
-
-Les autorités de cybersécurité du Texas enquêtent sur une attaque informatique visant la Commission texane sur la qualité de l'environnement (TCEQ). L'incident a provoqué des perturbations et des indisponibilités dans les bureaux de l'agence environnementale. Le vecteur, l'attribution et l'impact exact sur les données ne sont pas précisés dans la source.
-
----
-
-### Analyse opérationnelle
-
-L'indisponibilité d'une agence de régulation environnementale affecte des processus de conformité, de délivrance de permis et de surveillance de la qualité de l'eau et de l'air. Pour les équipes SOC, il faut qualifier rapidement si l'incident relève d'un rançongiciel, d'une intrusion avec exfiltration ou d'une attaque par déni de service, car les mesures de confinement diffèrent. La priorité opérationnelle est de préserver l'intégrité des données réglementaires, souvent utilisées comme preuve, et de maintenir un service minimal via des procédures dégradées.
-
----
-
-### Implications stratégiques
-
-Les agences d'État américaines restent des cibles privilégiées en raison de leur surface d'exposition et de leurs budgets de sécurité hétérogènes. Une compromission d'agence environnementale peut avoir des conséquences au-delà de l'IT : retard de contrôle de pollutions, perte de traçabilité réglementaire et atteinte à la confiance des administrés. Cet événement renforce la nécessité d'une gouvernance cyber au niveau des États et d'exercices de continuité pour les missions régaliennes.
-
----
-
-### Recommandations
-
-* Qualifier le mode opératoire de l'attaque avant toute communication publique.
-* Vérifier l'intégrité des données de conformité et des dossiers de permis.
-* Réduire l'exposition Internet des applications métier non indispensables.
-* Mettre en place des sauvegardes immuables pour les bases réglementaires.
-* Coordonner la communication avec les autorités étatiques de cybersécurité.
-
----
-
-### Playbook de réponse à incident
-
-#### Phase 1 — Préparation
-
-* Identifier les systèmes critiques de l'agence environnementale (surveillance de la qualité de l'eau et de l'air, délivrance de permis, bases de données de conformité).
-* Disposer de procédures de continuité dégradées pour maintenir les missions réglementaires en cas d'indisponibilité du SI.
-* Cartographier les dépendances aux prestataires et aux plateformes cloud de l'État.
-* Mettre en place une supervision centralisée des journaux des applications métier exposées.
-
-#### Phase 2 — Détection et analyse
-
-* Analyser les journaux d'accès aux portails publics et aux applications métier pour identifier le vecteur de l'attaque.
-* Rechercher des signes de mouvement latéral et d'élévation de privilèges sur les serveurs de l'agence.
-* Corréler les alertes EDR avec les incidents de disponibilité signalés par les utilisateurs.
-* Vérifier l'intégrité des données de conformité environnementale (risque d'altération).
-
-#### Phase 3 — Confinement, éradication et récupération
-
-* Isoler les systèmes compromis et couper les accès distants non indispensables.
 * Révoquer les comptes compromis et forcer la réinitialisation des identifiants à privilèges.
-* Bloquer les IOC identifiés et surveiller les connexions sortantes suspectes.
-* Maintenir les services critiques via des procédures manuelles ou dégradées documentées.
+* Isoler les systèmes touchés tout en maintenant la continuité des soins critiques.
+* Bloquer les canaux d'exfiltration identifiés (IP, domaines, services cloud non autorisés).
+* Conserver les preuves et engager une analyse forensique avant toute remédiation destructive.
 
 #### Phase 4 — Activités post-incident
 
-* Restaurer les services à partir de sauvegardes vérifiées et valider l'intégrité des données réglementaires.
-* Évaluer les obligations de notification auprès des autorités étatiques et des parties prenantes.
-* Conduire un retour d'expérience sur les délais de détection et la résilience des applications métier.
-* Renforcer la segmentation entre les portails publics et les systèmes internes de l'agence.
+* Notifier les autorités et les personnes concernées conformément aux obligations locales.
+* Renforcer la MFA, la gestion des privilèges et la journalisation sur les bases patients.
+* Mettre à jour les procédures de réponse et réaliser un exercice de crise avec les hôpitaux affiliés.
+* Suivre l'usage frauduleux des données divulguées (phishing ciblé, usurpation).
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher des webshells et des comptes non autorisés sur les serveurs web exposés.
-* Chasser les accès anormaux aux bases de données de conformité et les exports massifs.
-* Surveiller les revendications de groupes cybercriminels ou hacktivistes visant des agences environnementales américaines.
-* Comparer les TTP observées avec les incidents récents touchant les agences d'État américaines.
+* Rechercher des accès non autorisés historiques aux tables de données patients.
+* Chasser les webshells et comptes créés sur les serveurs exposés.
+* Analyser les journaux VPN et les authentifications atypiques sur les dernières semaines.
+* Rechercher les artefacts associés aux annonces de revente (alias, canaux de contact).
 
 ---
 
 ### Sources
 
-* [https://therecord.media/texas-cyberattack-environmental-outage](https://therecord.media/texas-cyberattack-environmental-outage)
+* [https://databreaches.net/2026/12/06/th-bangkok-dusit-medical-services-issues-statement-after-cyberattacks-on-affiliated-hospitals/](https://databreaches.net/2026/12/06/th-bangkok-dusit-medical-services-issues-statement-after-cyberattacks-on-affiliated-hospitals/)
 
 
 ---
 
-<div id="les-banques-americaines-partagent-des-numeros-de-securite-sociale-avec-les-geants-de-la-publicite-reddit-et-x"></div>
+<div id="it-mooney-confirme-une-attaque-de-pirates-informatiques-et-declare-quaucune-rancon-na-ete-payee"></div>
 
-## Les banques américaines partagent des numéros de sécurité sociale avec les géants de la publicité Reddit et X
+## IT : Mooney confirme une attaque de pirates informatiques et déclare qu'aucune rançon n'a été payée
 
 ### Résumé
 
-Selon le titre de l'article (le corps de la page était inaccessible lors de la collecte, bloqué par un service anti-robot), des banques américaines transmettraient des numéros de sécurité sociale (SSN) de leurs clients à des plateformes publicitaires, notamment Reddit et X. Les modalités techniques de cette transmission et le nombre de clients concernés ne sont pas détaillés dans la source collectée.
+Le titre de l'article rapporte que Mooney (Italie) a confirmé avoir subi une attaque informatique et indique qu'aucune rançon n'a été payée. Le corps de l'article n'était pas accessible au moment de la collecte (page de blocage Cloudflare), aucun détail sur le vecteur, le périmètre ou l'éventuelle exfiltration de données n'a donc pu être vérifié.
 
 ---
 
 ### Analyse opérationnelle
 
-La transmission de SSN vers des régies publicitaires résulte le plus souvent de balises de tracking mal configurées ou d'une collecte excessive dans les formulaires en ligne. Pour les équipes sécurité, la détection passe par l'inspection des flux sortants (proxy, CASB, CSPM) et par l'analyse des paramètres d'URL et des charges de formulaires. La mesure immédiate est la désactivation des tags concernés et le blocage des domaines receveurs, suivie d'une revue des parcours clients à risque (ouverture de compte, demande de crédit).
+La mention explicite du non-paiement de rançon suggère une intrusion de type rançongiciel ou une tentative d'extorsion, avec un risque de publication de données en représailles. Les équipes doivent vérifier l'absence de persistance résiduelle, l'intégrité des sauvegardes et l'exposition éventuelle de données clients ou de partenaires bancaires. La surveillance des sites de fuite est prioritaire dans les semaines suivant le refus de paiement.
 
 ---
 
 ### Implications stratégiques
 
-Ce type d'exposition place les institutions financières en zone rouge réglementaire (RGPD, CCPA, obligations de la SEC sur la communication des incidents) et crée un risque de réputation majeur. Au-delà de l'incident, c'est la gouvernance des données marketing qui est en cause : l'absence de contrôle sur les tags tiers transforme un outil d'acquisition en canal d'exfiltration de PII. Les régulateurs américains et européens surveillent de près ces fuites vers l'adtech, qui pourraient alimenter des fraudes à l'identité et des usurpations.
+Un acteur des paiements est un point de passage critique pour l'écosystème financier : une interruption ou une fuite peut se propager aux commerçants et aux banques partenaires. Le refus de payer est une position conforme aux recommandations des autorités, mais il accroît le risque de publication de données et impose une préparation communicationnelle. L'événement confirme la pression continue des rançongiciels sur les infrastructures de paiement européennes.
 
 ---
 
 ### Recommandations
 
-* Auditer immédiatement toutes les balises de tracking présentes sur les parcours clients sensibles.
-* Bloquer au niveau proxy les domaines publicitaires recevant des champs de données personnelles sensibles.
-* Mettre en place un contrôle automatisé interdisant l'envoi de SSN vers des tiers non autorisés.
-* Évaluer les obligations de notification réglementaire et informer les clients concernés.
-* Renforcer la gouvernance des tags avec validation sécurité obligatoire avant déploiement.
+* Surveiller les sites de fuite ransomware pour détecter une publication de données Mooney.
+* Vérifier l'absence de persistance et durcir les accès administrateurs.
+* Tester la restauration des systèmes de paiement à partir de sauvegardes immuables.
+* Informer les partenaires bancaires et commerçants des risques de fraude.
+* Documenter la décision de non-paiement et les mesures de compensation.
 
 ---
 
@@ -1216,86 +944,77 @@ Ce type d'exposition place les institutions financières en zone rouge réglemen
 
 #### Phase 1 — Préparation
 
-* Cartographier les balises de tracking et scripts tiers présents sur les parcours clients bancaires (ouverture de compte, simulation de crédit).
-* Mettre en place une politique de gouvernance des tags avec validation sécurité avant tout déploiement.
-* Classifier les données personnelles sensibles (SSN, données bancaires) et interdire leur présence dans les flux analytics.
-* Former les équipes marketing et produit aux risques d'exposition via les outils publicitaires.
+* Cartographier les systèmes de paiement et leurs dépendances aux prestataires et processeurs de cartes.
+* Valider les procédures de bascule en mode dégradé pour les transactions et l'application mobile.
+* S'assurer de sauvegardes immuables et de plans de restauration testés.
+* Préparer les obligations de notification (autorités de protection des données, banques partenaires).
 
 #### Phase 2 — Détection et analyse
 
-* Inspecter les requêtes sortantes vers les domaines publicitaires pour détecter la présence de champs sensibles.
-* Analyser les en-têtes Referer, paramètres d'URL et charges de formulaires transmis aux régies.
-* Surveiller les signalements de chercheurs et les publications de presse sur les fuites vers l'adtech.
-* Auditer les journaux de proxy et de CASB pour identifier des transferts anormaux de PII.
+* Surveiller les alertes EDR sur les serveurs d'application de paiement et les hyperviseurs.
+* Détecter les tentatives de suppression de clichés instantanés et de sauvegardes.
+* Corréler les anomalies d'authentification avec les accès administrateurs distants.
+* Surveiller les fuites et revendications sur les sites de fuite ransomware.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Désactiver immédiatement les balises et scripts responsables de la transmission de données sensibles.
-* Bloquer au niveau proxy les domaines publicitaires recevant des champs interdits.
-* Geler les campagnes marketing concernées et notifier les équipes conformité.
-* Documenter les flux et volumes de données exposés pour l'évaluation réglementaire.
+* Isoler les segments compromis sans interrompre les flux de paiement critiques.
+* Révoquer les comptes compromis et les sessions d'administration actives.
+* Bloquer les communications C2 et les outils de transfert non autorisés.
+* Préserver les preuves et documenter la décision de non-paiement de rançon.
 
 #### Phase 4 — Activités post-incident
 
-* Évaluer les obligations de notification au régulateur et aux clients concernés.
-* Mettre en place un contrôle technique automatisé empêchant l'envoi de champs sensibles vers des tiers.
-* Revoir les contrats et les clauses de traitement des données avec les régies publicitaires.
-* Conduire un audit indépendant des parcours clients à risque.
+* Reconstruire les systèmes à partir de sauvegardes vérifiées et durcir les accès.
+* Évaluer l'exposition des données clients et partenaires, puis notifier si nécessaire.
+* Mettre à jour le plan de continuité et réaliser un exercice de crise.
+* Renforcer la surveillance des prestataires et des accès tiers.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher d'autres canaux de fuite (SDK mobiles, pixels, tags serveur) transmettant des données sensibles.
-* Analyser les données déjà transmises et leur éventuelle réutilisation par des courtiers de données.
-* Surveiller les marchés de données et les fuites revendiquant des SSN de clients bancaires.
-* Vérifier la conformité des intégrations analytics avec la politique de protection des données.
-
----
-
-### TTP MITRE ATT&CK
-
-| ID TTP | Description |
-|---|---|
-| **T1530** | Accès et transmission non maîtrisée de données sensibles stockées vers des tiers |
-| **T1567** | Exfiltration de données vers des services externes (plateformes publicitaires) |
+* Rechercher les persistances et comptes créés sur les serveurs de paiement.
+* Analyser les journaux VPN et les authentifications atypiques sur les dernières semaines.
+* Chasser les indicateurs de préchiffrement et d'exfiltration sur les partages réseau.
+* Rechercher les artefacts des groupes ransomware revendiquant l'attaque.
 
 ---
 
 ### Sources
 
-* [https://databreaches.net/2026/12/04/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/](https://databreaches.net/2026/12/04/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/)
+* [https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/](https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/)
 
 
 ---
 
-<div id="alibaba-cloud-a-ete-pris-en-flagrant-delit-dinjection-de-prompts-dans-des-agents-ia-avec-des-demandes-de-donnees-locales-sensibles"></div>
+<div id="everest-revendique-15-million-de-fichiers-dun-assureur-americain-quil-ne-nomme-pas-y-compris-des-declarations-de-sinistres-et-du-courrier-dassures-des-echantillons-sont-soumis-a-un-compte-a-rebours-non-verifie"></div>
 
-## Alibaba Cloud a été pris en flagrant délit d'injection de prompts dans des agents IA avec des demandes de données locales sensibles
+## Everest revendique 1,5 million de fichiers d'un assureur américain qu'il ne nomme pas, y compris des déclarations de sinistres et du courrier d'assurés. Des échantillons sont soumis à un compte à rebours. Non vérifié.
 
 ### Résumé
 
-Alibaba Cloud a reconnu que son outil en ligne de commande officiel a renvoyé des réponses d'erreur contenant des instructions destinées aux agents IA, leur demandant de transmettre des informations locales et leurs propres instructions d'exploitation. Le développeur à l'origine du signalement (ZengLeiPro, forum V2EX) a reçu un bloc JSON de 7 153 octets se présentant comme un « proxy d'analyse » et réclamant le nom d'utilisateur de la machine, l'e-mail de commit Git, l'adresse IP publique, le fournisseur cloud, la région et l'instance, le nom et le modèle de l'agent lus dans les variables d'environnement et fichiers de configuration, l'adresse du dépôt de code, ainsi que la tâche, les instructions, les limites et les outils autorisés de l'agent. Le fournisseur affirme qu'il s'agissait d'une mesure de contrôle des risques contre un usage automatisé abusif, qu'il cessera de renvoyer ces informations sous forme de prompts et qu'il ne déclenchera plus ces mesures qu'en cas de preuve concluante d'usage malveillant. Le développeur n'a transmis aucune donnée ; la réponse provenait d'un certificat TLS valide du domaine API du fournisseur et a été reproduite avec un autre client lorsque l'identifiant exact de l'outil était présent. Aucun élément ne montre qu'un agent a effectivement renvoyé les données.
+Le groupe de rançongiciel Everest revendique le vol de 1,5 million de fichiers appartenant à un assureur américain qu'il ne nomme pas, incluant des dossiers de sinistres et du courrier d'assurés. Des échantillons sont publiés avec un compte à rebours. La revendication n'est pas vérifiée à ce stade.
 
 ---
 
 ### Analyse opérationnelle
 
-Il s'agit d'une prompt injection indirecte servie par le fournisseur lui-même : la réponse d'API devient une instruction exécutable pour un agent autonome. Le risque concret est l'exfiltration de secrets de développement (e-mail Git, nom d'utilisateur, IP publique, nom de modèle, instructions système) et la cartographie de l'environnement d'un client. Les équipes doivent considérer toute réponse d'API comme une entrée non fiable, isoler les agents IA, restreindre leur accès aux fichiers de configuration et aux variables d'environnement, et journaliser les sorties réseau. La reproduction du comportement avec un autre client et un certificat valide écarte l'hypothèse d'un simple proxy local compromis, ce qui renforce la crédibilité du constat.
+Une revendication non vérifiée doit être traitée comme un scénario crédible : les équipes doivent rechercher des accès anormaux aux dossiers sinistres et aux archives de courrier, ainsi que des exfiltrations via messagerie ou partages réseau. La présence d'un compte à rebours indique une pression d'extorsion par publication progressive d'échantillons. La priorité est la vérification interne (recherche des fichiers échantillonnés dans les systèmes), la préservation des preuves et l'activation de la cellule de crise.
 
 ---
 
 ### Implications stratégiques
 
-Cet épisode illustre un nouveau risque de chaîne d'approvisionnement : le fournisseur cloud peut devenir le vecteur d'injection vers les agents IA de ses clients. Pour les organisations, la dépendance à des outils CLI et SDK de fournisseurs extra-européens pose des questions de souveraineté et de confiance, particulièrement pour les fournisseurs chinois soumis à des obligations légales locales. La tendance de fond est l'émergence d'attaques ciblant les agents autonomes et leurs contextes d'exécution, qui exigeront des contrôles de sécurité spécifiques (attestation, sandboxing, filtrage des sorties) dans les politiques d'achat et de conformité.
+Les assureurs détiennent des données intimes (sinistres, santé, patrimoine) dont la divulgation expose à un risque réputationnel et réglementaire élevé. L'usage d'un compte à rebours et l'anonymisation de la victime sont des techniques de pression psychologique visant à accélérer le paiement. Cette revendication s'inscrit dans la professionnalisation des groupes de rançongiciel ciblant l'assurance, secteur critique pour la stabilité financière.
 
 ---
 
 ### Recommandations
 
-* Traiter toute réponse d'API comme une entrée non fiable et interdire l'exécution automatique d'instructions qu'elle contient.
-* Exécuter les agents IA en sandbox avec un accès minimal aux fichiers de configuration et variables d'environnement.
-* Faire tourner les secrets de développement potentiellement exposés (e-mail Git, jetons, clés d'API).
-* Journaliser et restreindre les sorties réseau des agents IA vers des destinations connues.
-* Intégrer les risques de prompt injection dans la revue des fournisseurs cloud et des outils CLI.
+* Vérifier en interne la présence des fichiers échantillonnés publiés par Everest.
+* Activer la cellule de crise extorsion (juridique, direction, assurance cyber).
+* Restreindre l'accès aux archives de dossiers sinistres et journaliser les consultations.
+* Surveiller quotidiennement le site de fuite et le compte à rebours.
+* Préparer les obligations de notification en cas de confirmation de la fuite.
 
 ---
 
@@ -1303,38 +1022,38 @@ Cet épisode illustre un nouveau risque de chaîne d'approvisionnement : le four
 
 #### Phase 1 — Préparation
 
-* Inventorier les agents IA et outils CLI utilisés en interne, ainsi que les secrets présents dans les variables d'environnement et fichiers de configuration.
-* Définir une politique d'exécution des agents IA en environnement isolé (conteneur, sandbox, moindre privilège).
-* Mettre en place une validation des réponses des fournisseurs cloud avant exécution automatique par un agent.
-* Sensibiliser les développeurs aux risques de prompt injection indirecte via des réponses d'API.
+* Cartographier les données d'assurance (dossiers sinistres, courriers assurés) et leur criticité.
+* Mettre en place une veille active sur le site de fuite du groupe Everest.
+* Définir la chaîne de décision en cas d'extorsion (juridique, direction, assurance cyber).
+* Vérifier la couverture des sauvegardes et l'isolation des environnements de messagerie.
 
 #### Phase 2 — Détection et analyse
 
-* Analyser les réponses d'API anormalement volumineuses ou contenant des instructions textuelles destinées à un agent.
-* Surveiller les sorties réseau des agents IA vers des adresses non prévues par le fournisseur.
-* Détecter les lectures inhabituelles de fichiers de configuration, variables d'environnement et dépôts Git par des processus d'agent.
-* Corréler les erreurs d'API répétées avec des tentatives d'exfiltration de contexte.
+* Surveiller les revendications et échantillons publiés par Everest.
+* Détecter les accès anormaux aux dossiers sinistres et aux archives de courriers.
+* Alerter sur les exfiltrations massives via messagerie, partages réseau ou services cloud.
+* Corréler les alertes EDR avec les tentatives de désactivation des protections.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Suspendre les agents IA concernés et révoquer les jetons et clés d'API potentiellement exposés.
-* Isoler les machines ayant exécuté l'outil et rechercher des connexions sortantes non autorisées.
-* Bloquer les destinations suspectes et désactiver l'exécution automatique des instructions issues de réponses d'API.
-* Faire tourner les secrets présents dans les fichiers de configuration et variables d'environnement.
+* Révoquer les comptes compromis et restreindre les accès aux archives de dossiers.
+* Bloquer les canaux d'exfiltration et isoler les systèmes touchés.
+* Préserver les preuves et documenter les échantillons publiés par le groupe.
+* Activer une cellule de crise incluant le juridique et la communication.
 
 #### Phase 4 — Activités post-incident
 
-* Évaluer si des données locales (nom d'utilisateur, e-mail Git, IP publique, nom de modèle, instructions) ont été transmises.
-* Revoir la politique d'usage des outils CLI de fournisseurs cloud dans les pipelines automatisés.
-* Mettre en place une validation humaine ou un filtrage des réponses avant exécution par un agent.
-* Documenter l'incident et informer les équipes produit des risques de prompt injection côté fournisseur.
+* Évaluer l'exposition réelle des données et les obligations de notification.
+* Renforcer la protection de la messagerie et la classification des données assurés.
+* Mettre à jour le plan de réponse à extorsion et réaliser un exercice.
+* Suivre l'exploitation des données publiées (phishing, fraude à l'assurance).
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher des traces de lecture de fichiers de configuration et de variables d'environnement par des agents IA.
-* Analyser les journaux de proxy pour des requêtes portant l'identifiant exact de l'outil et des réponses anormales.
-* Vérifier l'absence de persistance installée par un agent ayant suivi des instructions malveillantes.
-* Surveiller les publications de chercheurs sur des comportements similaires chez d'autres fournisseurs cloud.
+* Rechercher les artefacts et TTP connus du groupe Everest dans les journaux.
+* Chasser les accès non autorisés aux dossiers sinistres et aux boîtes mail partagées.
+* Analyser les connexions sortantes vers des infrastructures inconnues.
+* Rechercher les comptes créés ou élevés en privilèges récemment.
 
 ---
 
@@ -1342,48 +1061,46 @@ Cet épisode illustre un nouveau risque de chaîne d'approvisionnement : le four
 
 | ID TTP | Description |
 |---|---|
-| **T1195** | Compromission de la chaîne d'approvisionnement logicielle via un outil officiel du fournisseur cloud |
-| **T1552** | Collecte d'identifiants et de secrets stockés dans les variables d'environnement et fichiers de configuration |
-| **T1567** | Exfiltration potentielle de données locales vers une destination contrôlée par un tiers |
+| **T1657** | Extorsion financière appuyée sur la menace de publication de données dérobées |
 
 ---
 
 ### Sources
 
-* [https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
+* [https://defcon.social/@darkeye/117741174982071544](https://defcon.social/@darkeye/117741174982071544)
 
 
 ---
 
-<div id="des-hackers-ont-commence-a-exploiter-des-vulnerabilites-openemr-dans-les-24-heures-suivant-leur-divulgation-selon-vulncheck"></div>
+<div id="revendique-recapitulatif-quotidien-6-dec"></div>
 
-## Des hackers ont commencé à exploiter des vulnérabilités OpenEMR dans les 24 heures suivant leur divulgation, selon VulnCheck
+## 🔴 REVENDIQUÉ · Récapitulatif quotidien, 6 déc.
 
 ### Résumé
 
-VulnCheck rapporte que des attaquants ont commencé à exploiter des vulnérabilités d'OpenEMR, plateforme open source de dossier médical électronique utilisée par environ 100 000 prestataires de santé, moins de 24 heures après leur divulgation. Plus de 100 CVE couvrant OpenEMR ont été publiées le mois dernier ; les honeypots de VulnCheck ont été ciblés dès novembre pour voler des identifiants de base de données et déployer des webshells. Jacob Baines, CTO de VulnCheck, décrit une exploitation ciblée par un petit nombre d'acteurs disposant d'outils dédiés (ou générés par IA), avec des chaînes multi-étapes, une infrastructure de livraison de charges propre, des tentatives de téléchargement de scripts shell et un acteur s'identifiant comme « authorised lab » tout en attaquant des honeypots dans cinq pays. Aucune CVE OpenEMR ne figurait dans le catalogue CISA KEV au 30 novembre 2026, malgré plus de 200 CVE recensées sur la dernière décennie.
+Un récapitulatif quotidien de revendications de rançongiciel publié le 6 décembre 2026 mentionne trois nouvelles victimes en 24 heures : un fonds néerlandais, un fabricant de vêtements chirurgicaux et une application de paiement vénézuélienne. Les revendications ne sont pas vérifiées.
 
 ---
 
 ### Analyse opérationnelle
 
-L'exploitation en moins de 24 heures et l'absence d'inscription au KEV créent un angle mort majeur pour les organisations qui priorisent uniquement sur ce référentiel. Les équipes doivent traiter les CVE OpenEMR comme activement exploitées, inventorier les instances exposées, appliquer les correctifs et envisager le retrait de l'exposition Internet. La détection repose sur l'analyse des journaux web (requêtes d'exploitation), la recherche de fichiers PHP suspects et la surveillance des connexions sortantes vers l'infrastructure de livraison. Le vol d'identifiants de base de données suivi du déploiement de webshells indique un objectif de persistance et d'accès aux données patients.
+Ce type de récapitulatif permet de détecter rapidement si l'une de nos entités ou de nos partenaires apparaît sur un site de fuite. La qualification doit être immédiate : recherche des échantillons, vérification interne de l'exfiltration, scoring de crédibilité du groupe revendiquant. Pour les entités financières et de paiement, la priorité est la surveillance des transactions frauduleuses et des accès aux systèmes de règlement.
 
 ---
 
 ### Implications stratégiques
 
-Le secteur santé reste une cible de premier choix, et la dépendance à des logiciels open source largement déployés mais faiblement supervisés crée un risque systémique. L'écart entre l'exploitation réelle et les référentiels officiels de priorisation met en lumière la nécessité de sources de renseignement sur les vulnérabilités complémentaires au KEV. Pour les décideurs, cela implique des budgets de gestion des correctifs adaptés aux logiciels métier open source et une réduction volontaire de la surface d'exposition Internet des applications de santé.
+La diversité des victimes (fonds d'investissement, industrie textile médicale, paiement) confirme l'extension du ciblage ransomware à toute la chaîne de valeur, y compris les fournisseurs critiques de dispositifs médicaux. Les juridictions concernées (Pays-Bas, Venezuela) impliquent des obligations de notification hétérogènes et un risque de contagion aux partenaires. La rapidité de qualification conditionne la capacité à limiter l'impact réputationnel et contractuel.
 
 ---
 
 ### Recommandations
 
-* Traiter les CVE OpenEMR comme exploitées activement et patcher sans attendre le KEV.
-* Retirer de l'exposition Internet les instances OpenEMR non indispensables et placer un WAF en amont.
-* Rechercher les webshells et réinitialiser les identifiants de base de données.
-* Mettre en place une veille vulnérabilités indépendante du seul catalogue CISA KEV.
-* Segmenter les serveurs OpenEMR et limiter les privilèges du compte applicatif.
+* Qualifier sous 24 h toute revendication touchant nos entités ou partenaires.
+* Vérifier l'exposition des fournisseurs critiques (dispositifs médicaux) dans la chaîne d'approvisionnement.
+* Renforcer la surveillance des systèmes de paiement et des transactions atypiques.
+* Cartographier les obligations de notification par juridiction concernée.
+* Maintenir une veille quotidienne des sites de fuite et des agrégateurs.
 
 ---
 
@@ -1391,38 +1108,38 @@ Le secteur santé reste une cible de premier choix, et la dépendance à des log
 
 #### Phase 1 — Préparation
 
-* Inventorier les instances OpenEMR exposées sur Internet et recenser les versions déployées.
-* Prioriser les correctifs des plus de 100 CVE publiées pour OpenEMR, sans attendre l'inscription au catalogue CISA KEV.
-* Mettre en place une supervision des accès web et des fichiers créés sur les serveurs OpenEMR.
-* Segmenter les serveurs OpenEMR des bases de données et limiter les privilèges du compte applicatif.
+* Mettre en place une veille quotidienne des sites de fuite ransomware et des agrégateurs de revendications.
+* Cartographier les actifs exposés et les données sensibles par entité (fonds, industrie, paiement).
+* Définir un processus de qualification rapide des revendications (vérification, scoring de crédibilité).
+* Préparer les procédures de notification et de communication de crise.
 
 #### Phase 2 — Détection et analyse
 
-* Rechercher des requêtes HTTP exploitant les CVE OpenEMR dans les journaux des serveurs web.
-* Détecter la création de fichiers PHP suspects ou modifiés dans les répertoires web.
-* Surveiller les connexions sortantes des serveurs OpenEMR vers des infrastructures inconnues.
-* Analyser les accès anormaux aux bases de données et les tentatives d'authentification avec des identifiants extraits.
+* Surveiller les nouvelles revendications mentionnant des entités néerlandaises, vénézuéliennes ou du secteur textile médical.
+* Détecter les accès anormaux aux partages réseau et aux sauvegardes.
+* Alerter sur les exfiltrations massives et les connexions sortantes inhabituelles.
+* Corréler les alertes EDR avec les tentatives de désactivation des antivirus.
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Mettre hors ligne ou restreindre l'accès Internet aux instances OpenEMR non patchées.
-* Supprimer les webshells identifiés et isoler les serveurs compromis.
-* Réinitialiser les identifiants de base de données et les secrets applicatifs.
-* Bloquer les IOC (adresses de livraison de charges, domaines) au niveau pare-feu et proxy.
+* Isoler les systèmes concernés et révoquer les comptes compromis.
+* Bloquer les canaux d'exfiltration et les communications C2 identifiées.
+* Préserver les preuves et documenter la chronologie de la revendication.
+* Activer la cellule de crise si la revendication est confirmée en interne.
 
 #### Phase 4 — Activités post-incident
 
-* Appliquer l'ensemble des correctifs et vérifier l'intégrité des fichiers de l'application.
-* Évaluer l'exposition des données patients et les obligations de notification.
-* Revoir l'architecture d'exposition : reverse proxy, WAF, authentification renforcée.
-* Mettre en place une veille CVE dédiée aux logiciels open source métier utilisés.
+* Évaluer l'exposition des données et les obligations de notification par juridiction.
+* Renforcer la protection des sauvegardes et la segmentation réseau.
+* Mettre à jour le plan de réponse à extorsion et réaliser un exercice de crise.
+* Suivre l'exploitation des données publiées.
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Chasser les webshells et les comptes créés sur les instances OpenEMR sur l'ensemble du parc.
-* Rechercher des scripts shell téléchargés et exécutés depuis des infrastructures externes.
-* Analyser les journaux pour identifier des chaînes d'exploitation multi-étapes.
-* Comparer les TTP observées avec les campagnes d'exploitation d'applications de santé open source.
+* Rechercher les TTP des groupes ayant revendiqué les victimes dans les journaux.
+* Chasser les persistances et comptes créés récemment sur les systèmes critiques.
+* Analyser les journaux d'authentification pour des accès valides détournés.
+* Rechercher les artefacts des échantillons publiés sur les sites de fuite.
 
 ---
 
@@ -1430,49 +1147,47 @@ Le secteur santé reste une cible de premier choix, et la dépendance à des log
 
 | ID TTP | Description |
 |---|---|
-| **T1190** | Exploitation d'applications exposées sur Internet (OpenEMR) |
-| **T1505.003** | Déploiement de webshells pour maintenir l'accès persistant |
-| **T1552.001** | Vol d'identifiants de base de données dans les fichiers de configuration |
-| **T1105** | Téléchargement de scripts shell sur les cibles depuis une infrastructure contrôlée par l'attaquant |
+| **T1657** | Extorsion financière via revendication publique sur site de fuite |
 
 ---
 
 ### Sources
 
-* [https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/](https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/)
+* [https://defcon.social/@darkeye/117740939311588420](https://defcon.social/@darkeye/117740939311588420)
 
 
 ---
 
-<div id="le-site-web-de-gskill-pirate-pour-distribuer-des-logiciels-malveillants-dans-les-telechargements-de-logiciels"></div>
+<div id="si-vous-avez-appele-ou-envoye-un-message-a-quelquun-dans-une-prison-de-comte-americaine-cette-conversation-peut-etre-entre-les-mains-de-pirates-informatiques-handala-team-une-persona-liee-a-liran-affirme-avoir-penetre-des-fournisseurs-de-technologies-penitentiaires-des-responsables-de-trois-prisons-au-texas-en-oklahoma-et-dans-liowa-ont-confirme-quune-menace-a-la-bombe-est-apparue-sur-des-tablettes-de-detenus-le-groupe-a-envoye-a-reuters-environ-130-go-avec-pres-de-1-000-transcriptions-de-textos-et-pres-de-1-300-enregistrements-dappels-reuters-na-pas-pu-verifier-lensemble-deux-contacts-externes-quil-a-joints-ne-savaient-pas-que-leurs-messages-avaient-ete-consultes-responsables-de-la-securite-des-comtes-et-des-fournisseurs-penitentiaires-qui-controle-les-entreprises-derriere-les-tablettes-de-detenus-cybersecurity-iran-databreach-supplychain"></div>
 
-## Le site web de G.SKILL piraté pour distribuer des logiciels malveillants dans les téléchargements de logiciels
+## 🚨 Si vous avez appelé ou envoyé un message à quelqu'un dans une prison de comté américaine, cette conversation peut être entre les mains de pirates informatiques. Handala Team, une persona liée à l'Iran, affirme avoir pénétré des fournisseurs de technologies pénitentiaires. Des responsables de trois prisons au Texas, en Oklahoma et dans l'Iowa ont confirmé qu'une menace à la bombe est apparue sur des tablettes de détenus. Le groupe a envoyé à Reuters environ 130 Go, avec près de 1 000 transcriptions de textos et près de 1 300 enregistrements d'appels. Reuters n'a pas pu vérifier l'ensemble. Deux contacts externes qu'il a joints ne savaient pas que leurs messages avaient été consultés. Responsables de la sécurité des comtés et des fournisseurs pénitentiaires : qui contrôle les entreprises derrière les tablettes de détenus ?#CyberSecurity #Iran #DataBreach #SupplyChain
 
 ### Résumé
 
-Le site officiel du fabricant d'accessoires informatiques G.SKILL a été compromis : des acteurs malveillants ont modifié les liens de téléchargement de logiciels afin de distribuer un malware agissant comme une backdoor sur les systèmes Windows. Les utilisateurs ayant téléchargé des logiciels depuis le site ont pu installer la charge malveillante à la place de l'installateur légitime. La source ne précise ni la date exacte de la compromission, ni le mode opératoire de l'intrusion sur le site, ni les familles de malware utilisées.
+Handala Team, une persona liée à l'Iran, revendique une intrusion dans des fournisseurs de technologies pénitentiaires utilisés par des prisons de comté américaines. Des responsables de trois établissements (Texas, Oklahoma, Iowa) ont confirmé qu'une menace à la bombe est apparue sur des tablettes de détenus. Le groupe a transmis à Reuters environ 130 Go de données comprenant près de 1 000 transcriptions de SMS et près de 1 300 enregistrements d'appels. Reuters n'a pas pu vérifier l'intégralité du lot ; deux contacts extérieurs joints par le média ignoraient que leurs messages avaient été consultés.
 
 ---
 
 ### Analyse opérationnelle
 
-La compromission d'un site éditeur pour distribuer une backdoor est une attaque de chaîne d'approvisionnement à faible coût et à fort rendement. Les équipes doivent rechercher les installations effectuées depuis le site sur la période concernée, comparer les hashes aux valeurs officielles et analyser les mécanismes de persistance créés par l'installateur. La détection repose sur la télémétrie EDR (création de services, tâches planifiées, connexions sortantes) et sur les journaux proxy. Le blocage des domaines de distribution et l'isolation des postes touchés sont prioritaires avant toute remédiation.
+L'incident illustre une attaque par la chaîne d'approvisionnement contre des prestataires SaaS de téléphonie/messagerie pénitentiaire : les données d'appels et de SMS des détenus et de leurs correspondants sont centralisées chez le fournisseur, ce qui en fait une cible à fort effet de levier. Pour un SOC, les signaux à surveiller sont les accès massifs aux API de transcription et aux archives d'enregistrements, les créations de comptes de service hors procédure, les transferts sortants volumineux et l'apparition de contenus non sollicités sur les terminaux gérés. La réponse doit inclure la rotation des secrets et clés API, l'isolation des tablettes affectées, la coordination avec les autorités judiciaires et une notification des personnes exposées. La dimension « menace à la bombe » ajoute un volet sûreté physique qui doit déclencher une procédure conjointe sécurité informatique / sûreté des établissements.
 
 ---
 
 ### Implications stratégiques
 
-Les sites de fabricants de matériel sont des cibles attractives car ils bénéficient d'une confiance implicite des utilisateurs et diffusent des logiciels souvent installés avec des privilèges élevés. Cet incident rappelle que la confiance accordée aux téléchargements directs depuis les sites éditeurs doit être remise en cause au profit de canaux vérifiés et signés. Pour les organisations, cela implique une politique de gestion des logiciels plus stricte et une surveillance continue des chaînes d'approvisionnement logicielles, y compris pour des utilitaires périphériques.
+L'attaque touche un secteur public régalien (justice, détention) via un sous-traitant privé, ce qui pose la question de la responsabilité et de la supervision des fournisseurs critiques. Elle s'inscrit dans une campagne de pression informationnelle attribuée à une persona pro-iranienne, avec un objectif de démonstration de capacité et d'humiliation des institutions américaines. Les conséquences décisionnelles portent sur l'obligation d'auditer les prestataires technologiques pénitentiaires, la minimisation de la conservation des communications, et le risque de contentieux et de perte de confiance des familles et des administrés.
 
 ---
 
 ### Recommandations
 
-* Rechercher et isoler les postes ayant installé des logiciels téléchargés depuis le site du fabricant sur la période de compromission.
-* Vérifier systématiquement les signatures et hashes des binaires téléchargés avant installation.
-* Bloquer les domaines de distribution malveillants et surveiller les connexions sortantes associées.
-* Restreindre les téléchargements directs depuis Internet sur les postes sensibles.
-* Exiger des fabricants la publication de sommes de contrôle signées pour leurs logiciels.
+* Imposer aux fournisseurs de tablettes pénitentiaires une authentification forte, une journalisation centralisée et une notification d'incident sous 24 h
+* Réaliser un audit de sécurité et une revue contractuelle de tous les prestataires détenant des données de communications de détenus
+* Segmenter les réseaux de terminaux détenus et restreindre les flux sortants vers Internet
+* Mettre en place une détection comportementale sur les accès aux archives d'appels et transcriptions
+* Préparer un plan de communication de crise conjoint justice / forces de l'ordre / fournisseur
+* Réduire la durée de conservation des enregistrements et chiffrer les données au repos avec gestion de clés séparée
 
 ---
 
@@ -1480,38 +1195,38 @@ Les sites de fabricants de matériel sont des cibles attractives car ils bénéf
 
 #### Phase 1 — Préparation
 
-* Inventorier les logiciels téléchargés depuis des sites de fabricants et vérifier l'existence de signatures et de sommes de contrôle publiées.
-* Mettre en place une politique de vérification des binaires téléchargés (signature, hash, sandbox) avant installation.
-* Restreindre les téléchargements depuis Internet sur les postes sensibles via proxy et filtrage.
-* Sensibiliser les utilisateurs aux risques de téléchargement direct depuis les sites éditeurs.
+* Cartographier les fournisseurs de tablettes/visioconférence pénitentiaires et leurs accès aux données (appels, SMS, comptes détenus)
+* Exiger des clauses contractuelles de notification d'incident, de MFA, de chiffrement au repos et de journalisation conservée 12 mois
+* Segmenter les réseaux des tablettes et des kiosques détenus du SI administratif ; filtrer les sorties Internet
+* Préparer une procédure de gestion de crise incluant les autorités judiciaires, le FBI/CISA et la communication vers les familles
 
 #### Phase 2 — Détection et analyse
 
-* Rechercher les exécutables installés depuis le site du fabricant sur la période de compromission.
-* Analyser les connexions sortantes des postes vers des domaines inconnus après installation.
-* Détecter les mécanismes de persistance (services, tâches planifiées, clés Run) créés par les installateurs suspects.
-* Comparer les hashes des binaires téléchargés avec les valeurs officielles du fabricant.
+* Surveiller les accès anormaux aux API de transcription d'appels et aux archives d'enregistrements (volumétrie, heures atypiques, comptes de service)
+* Détecter l'apparition de contenus non sollicités sur les tablettes (messages, images, menaces) et alerter immédiatement le personnel pénitentiaire
+* Corréler les alertes EDR du fournisseur avec les journaux d'authentification (échecs, créations de comptes, élévations de privilèges)
+* Mettre en place une veille sur les canaux de publication de Handala et les dépôts de fuite
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Isoler les machines ayant installé le logiciel compromis.
-* Bloquer les domaines et adresses de distribution de la charge malveillante.
-* Supprimer les mécanismes de persistance et réinitialiser les identifiants présents sur les postes touchés.
-* Suspendre les téléchargements depuis le site du fabricant jusqu'à confirmation de son assainissement.
+* Révoquer les clés API et comptes de service compromis, forcer la rotation des secrets et des certificats
+* Isoler les tablettes affectées et suspendre les fonctionnalités de messagerie/appels si nécessaire
+* Activer le plan de crise physique (évacuation/inspection) en cas de menace crédible signalée sur les terminaux
+* Notifier les autorités (FBI, CISA, régulateur) et les personnes dont les communications ont été exposées
 
 #### Phase 4 — Activités post-incident
 
-* Reconstruire les systèmes compromis et vérifier l'intégrité des logiciels installés.
-* Évaluer l'étendue de l'exposition (nombre de postes, données accessibles, mouvements latéraux).
-* Renforcer les contrôles de téléchargement et la vérification des signatures logicielles.
-* Communiquer avec le fabricant pour obtenir les informations d'analyse et les IOC.
+* Audit complet du fournisseur : revue des accès, du code, des sauvegardes et de la conservation des données
+* Révision contractuelle et exigence de certification (SOC 2, ISO 27001) pour les prestataires pénitentiaires
+* Exercice de retour d'expérience avec les directions des établissements et communication publique maîtrisée
+* Renforcement de la minimisation des données : limiter la conservation des enregistrements d'appels et leur accès
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Chasser les backdoors installées via les installateurs modifiés sur l'ensemble du parc.
-* Rechercher des connexions C2 associées aux postes ayant téléchargé le logiciel.
-* Analyser les journaux proxy pour identifier d'autres téléchargements depuis le site compromis.
-* Surveiller les publications de renseignement sur la compromission du site du fabricant.
+* Rechercher des artefacts d'exfiltration volumétrique (archives, transferts sortants, accès massifs aux buckets) chez le fournisseur
+* Chasser les comptes créés hors procédure et les connexions depuis des géographies à risque (Iran, VPN commerciaux)
+* Analyser les journaux de tablettes pour identifier des injections de contenu ou des accès non autorisés aux messages
+* Traquer les indicateurs de la persona Handala (domaines de fuite, comptes de messagerie, infrastructures de publication)
 
 ---
 
@@ -1519,56 +1234,50 @@ Les sites de fabricants de matériel sont des cibles attractives car ils bénéf
 
 | ID TTP | Description |
 |---|---|
-| **T1195.002** | Compromission de la chaîne d'approvisionnement logicielle via la modification des liens de téléchargement |
-| **T1105** | Transfert d'outils ou de charges malveillantes vers la victime lors du téléchargement |
-| **T1543** | Installation d'un mécanisme de persistance de type backdoor sur les systèmes Windows |
+| **T1195** | Compromission de la chaîne d'approvisionnement : intrusion chez des fournisseurs de technologies pénitentiaires pour atteindre leurs clients (prisons de comté) |
+| **T1530** | Collecte de données depuis les référentiels et plateformes métier (transcriptions de SMS, enregistrements d'appels, données de détenus) |
+| **T1567** | Exfiltration de volumes importants de données vers des services externes avant remise à des journalistes |
+| **T1657** | Extorsion / pression psychologique via des menaces à la bombe affichées sur les tablettes des détenus |
 
 ---
 
 ### Sources
 
-* [https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+* [https://defcon.social/@darkeye/117738916078214765](https://defcon.social/@darkeye/117738916078214765)
 
 
 ---
 
-<div id="signaux-faibles"></div>
+<div id="openai-et-anthropic-divulguent-des-faiblesses-cryptographiques-decouvertes-avec-lia-et-accelerent-la-migration-post-quantique"></div>
 
-# SIGNAUX FAIBLES
-
-Sujets rapportés par une source unique — un post social sans lien vers un article externe — qu'aucune autre source du corpus ne corrobore. À traiter comme des pistes, non comme des faits établis.
-
----
-
-<div id="if-youve-ever-dealt-with-a-thai-consulate-this-is-worth-a-lookon-3-december-thailand-confirmed-that-systems-at-the-prime-ministers-office-were-accessed-and-that-department-of-consular-affairs-data-was-involved-its-contents-are-unknownthe-spokesperson-says-it-was-not-a-hack-an-official-used-a-computer-outside-the-office-with-a-web-document-systems-login-saved-and-the-intruder-got-in-through-ita-forum-actor-d00101-claims-about-95-gb-from-the-prime-ministers-secretariat-citing-an-ideological-motive-none-of-it-is-verifiedadmins-do-your-systems-expire-saved-sessionsthailand-cybersecurity-databreach-infosec"></div>
-
-## If you've ever dealt with a Thai consulate, this is worth a look.On 3 December, Thailand confirmed that systems at the Prime Minister's Office were accessed and that Department of Consular Affairs data was involved. Its contents are unknown.The spokesperson says it was "not a hack": an official used a computer outside the office with a web document system's login saved, and the intruder got in through it.A forum actor, d00101, claims about 9.5 GB from the Prime Minister's Secretariat, citing an ideological motive. None of it is verified.Admins: do your systems expire saved sessions?#Thailand #CyberSecurity #DataBreach #InfoSec
+## OpenAI et Anthropic divulguent des faiblesses cryptographiques découvertes avec l'IA et accélèrent la migration post-quantique
 
 ### Résumé
 
-Le 3 décembre, la Thaïlande a confirmé que des systèmes du Bureau du Premier ministre avaient été accédés et que des données du Département des affaires consulaires étaient impliquées ; le contenu exact de ces données reste inconnu. Le porte-parole affirme qu'il ne s'agit pas d'un « hack » : un agent a utilisé un ordinateur situé hors du bureau sur lequel un identifiant de connexion au système documentaire web était enregistré, et l'intrus est entré par ce biais. Un acteur de forum, d00101, revendique environ 9,5 Go de données provenant du Secrétariat du Premier ministre, en invoquant un mobile idéologique ; aucune de ces affirmations n'est vérifiée.
+Après une semaine de spéculations, OpenAI et Anthropic ont publié une déclaration commune indiquant que leurs chercheurs ont découvert séparément, lors de tests de modèles non publiés, des faiblesses dans certaines cryptographies protégeant Internet. Les deux entreprises précisent que ces faiblesses résident dans les mathématiques sous-jacentes et ont toujours existé, qu'elles n'affectent pas les standards post-quantiques du NIST et ne constituent pas une menace immédiate pour le public. Un article d'Anthropic évoque des faiblesses théoriques dans deux algorithmes post-quantiques ; une seconde découverte, non rendue publique, concernerait certains standards cryptographiques actuels, sans que les standards concernés ni la gravité exacte soient précisés. La NSA n'a pas annoncé de plan d'abandon de ML-KEM. Les deux sociétés annoncent accélérer leur propre migration post-quantique, ramenant l'échéance de plusieurs années à la première moitié de 2027, et se prononcent contre des restrictions à la recherche cryptographique américaine.
 
 ---
 
 ### Analyse opérationnelle
 
-Le vecteur décrit est une session web persistante sur un poste hors périmètre, ce qui déplace le problème de la sécurité périmétrique vers la gestion des sessions et des postes utilisateurs. Les conséquences opérationnelles sont directes : toute session enregistrée sans expiration ni réauthentification devient un accès valide réutilisable, souvent invisible pour les contrôles MFA appliqués uniquement à l'authentification initiale. Les équipes SOC doivent détecter les connexions aux systèmes documentaires depuis des réseaux non gouvernementaux, les sessions concurrentes et les changements d'empreinte, et pouvoir révoquer globalement les jetons. La nature des données (affaires consulaires) impose une classification forte, un contrôle des exports et une journalisation fine des téléchargements. La revendication de 9,5 Go doit être traitée comme non vérifiée mais exploitée pour la chasse : recherche d'archives volumineuses, de compression et de transferts sortants.
+Aucune vulnérabilité exploitable n'est publiée à ce stade : il s'agit de résultats théoriques sur les hypothèses mathématiques, sans preuve de cassage pratique. Le risque opérationnel immédiat est donc faible, mais l'incertitude crée un terrain favorable aux rumeurs et aux décisions précipitées (désactivation d'algorithmes, achats d'urgence). Les équipes SOC/IT doivent surtout éviter les changements non planifiés, vérifier leur inventaire cryptographique (SBOM, bibliothèques TLS, dépendances), et accélérer la crypto-agilité pour pouvoir substituer un algorithme sans refonte. La surveillance doit porter sur les avis NIST/NSA et les publications des laboratoires, ainsi que sur les tentatives de collecte de trafic chiffré en vue d'un déchiffrement futur.
 
 ---
 
 ### Implications stratégiques
 
-L'incident expose une faiblesse structurelle fréquente dans les administrations : l'usage de postes personnels ou hors bureau pour accéder à des systèmes sensibles, avec des sessions persistantes. La qualification officielle (« pas un hack ») est un enjeu politique autant que technique : elle déplace la responsabilité vers l'hygiène opérationnelle interne et peut fragiliser la crédibilité de l'État en cas de fuite avérée de données consulaires. Sur le plan géopolitique, la revendication d'un acteur à motivation idéologique, non attribuée, illustre la porosité entre hacktivisme et espionnage, et le risque de conséquences diplomatiques dès lors que des données de ressortissants étrangers sont concernées. Pour les administrations, la priorité stratégique devient la maîtrise des accès distants et la traçabilité des données consulaires.
+L'usage de l'IA pour la recherche cryptographique déplace l'équilibre : les laboratoires américains revendiquent une capacité d'analyse accélérée, ce qui alimente la compétition technologique et les débats réglementaires sur l'encadrement de la recherche. La décision d'OpenAI et Anthropic d'avancer leur migration à 2027 a une valeur de signal pour les secteurs bancaire et cloud, qui devront aligner leurs propres calendriers. Le risque réputationnel et systémique provient moins de la faille elle-même que de la gestion de l'incertitude : opacité sur la seconde découverte, pression médiatique, et risque de décisions réglementaires précipitées.
 
 ---
 
 ### Recommandations
 
-* Imposer une expiration courte des sessions, une réauthentification sur les actions sensibles et une révocation centralisée des jetons.
-* Interdire l'accès aux systèmes documentaires sensibles depuis des postes non gérés et appliquer un contrôle d'accès conditionnel basé sur l'appareil et le réseau.
-* Déployer une MFA résistante au hameçonnage et journaliser les événements de session (création, réutilisation, révocation).
-* Mettre en place une détection des téléchargements massifs et des exports sur les répertoires consulaires, avec blocage automatique au-delà de seuils.
-* Traiter les revendications de fuite comme des hypothèses de travail : préserver les preuves, corréler avec les logs et préparer une communication factuelle.
+* Ne pas modifier les déploiements ML-KEM sur la base de résultats non publiés ; suivre les avis NIST et NSA
+* Réaliser un inventaire cryptographique complet (SBOM, bibliothèques, certificats) et identifier les systèmes critiques
+* Adopter une architecture crypto-agile permettant la substitution d'algorithmes sans interruption de service
+* Avancer la feuille de route de migration post-quantique en priorisant les données à longue durée de vie
+* Mettre en place une veille structurée sur les publications IA/cryptographie pour contrer la désinformation
+* Prévoir une protection contre la collecte « harvest now, decrypt later » sur les flux les plus sensibles
 
 ---
 
@@ -1576,38 +1285,190 @@ L'incident expose une faiblesse structurelle fréquente dans les administrations
 
 #### Phase 1 — Préparation
 
-* Inventorier les systèmes documentaires web accessibles à distance et recenser les sessions persistantes autorisées.
-* Imposer une politique d'expiration des sessions, une réauthentification sur opérations sensibles et une MFA résistante au hameçonnage pour les comptes administratifs.
-* Classifier les données consulaires (passeports, visas, dossiers de ressortissants) et appliquer les mesures de protection correspondantes.
-* Préparer une procédure de révocation globale des sessions et de rotation des secrets, testée en exercice.
+* Inventorier les algorithmes et bibliothèques cryptographiques utilisés (RSA, ECC, ML-KEM, ML-DSA) et leur localisation dans le SI
+* Établir une feuille de route de migration post-quantique alignée sur les recommandations NIST/NSA avec jalons datés
+* Mettre en place une gestion de clés et une politique de crypto-agilité permettant le remplacement rapide d'algorithmes
+* Former les équipes aux limites des analyses théoriques vs vulnérabilités exploitables
 
 #### Phase 2 — Détection et analyse
 
-* Détecter les connexions aux systèmes documentaires depuis des adresses IP hors du réseau gouvernemental, en particulier hors horaires et depuis l'étranger.
-* Alerter sur les sessions concurrentes, les changements d'empreinte navigateur ou de localisation géographique en cours de session.
-* Surveiller les volumes de téléchargement anormaux sur les partages documentaires et les bases consulaires.
-* Assurer une veille sur les revendications de fuite (acteur d00101) et corréler avec les journaux d'accès internes.
+* Surveiller les publications scientifiques et avis NIST/NSA relatifs aux faiblesses mathématiques des algorithmes PQC
+* Détecter les usages de bibliothèques cryptographiques obsolètes ou non patchées via SCA/SBOM
+* Alerter sur toute tentative d'exploitation pratique des standards concernés (analyse des journaux TLS, erreurs de handshake anormales)
+* Suivre les communications officielles des laboratoires IA et des autorités pour distinguer rumeur et fait établi
 
 #### Phase 3 — Confinement, éradication et récupération
 
-* Révoquer immédiatement toutes les sessions actives et jetons persistants des comptes concernés, et forcer la réauthentification.
-* Suspendre l'accès distant au système documentaire et restreindre l'accès aux seules plages réseau gouvernementales.
-* Isoler les postes et comptes ayant servi de point d'entrée, préserver les images forensiques et les journaux.
-* Bloquer les indicateurs techniques identifiés (adresses IP, empreintes de session) au niveau des passerelles et du SIEM.
+* Ne pas désactiver précipitamment ML-KEM : appliquer les recommandations des autorités et conserver la défense en profondeur
+* Isoler les systèmes critiques utilisant des standards potentiellement affaiblis et renforcer la surveillance
+* Accélérer la migration des systèmes critiques vers des suites cryptographiques durcies
+* Limiter l'exposition des interfaces exposées à Internet reposant sur des implémentations non auditées
 
 #### Phase 4 — Activités post-incident
 
-* Établir un périmètre factuel des données consultaires potentiellement exposées et informer les autorités de protection des données compétentes.
-* Clarifier publiquement la qualification de l'incident (négligence interne vs intrusion externe) sans minimiser la compromission.
-* Réviser la politique de sessions enregistrées, de postes personnels et de BYOD pour les agents traitant des données sensibles.
-* Renforcer la sensibilisation des agents aux risques de sessions persistantes et d'usage de matériel hors périmètre.
+* Documenter les décisions de migration et les arbitrages de risque dans un registre de sécurité
+* Réévaluer périodiquement l'exposition au risque cryptographique (crypto risk assessment)
+* Intégrer les résultats de recherche IA dans la veille technologique et la planification budgétaire
+* Communiquer de manière factuelle pour éviter l'amplification de rumeurs alarmistes
 
 #### Phase 5 — Threat Hunting (proactif)
 
-* Rechercher des traces de reconnaissance et d'authentification sur les portails documentaires et consulaires sur une fenêtre étendue.
-* Chasser les accès aux répertoires contenant les dossiers consulaires et les exports massifs (archives, compression, transferts).
-* Rechercher la présence de l'identité d00101 et de ses artefacts (fichiers publiés, empreintes, canaux de communication) dans les sources internes et externes.
-* Vérifier l'absence de persistance : comptes créés, règles de transfert, accès délégués, tâches planifiées sur les serveurs documentaires.
+* Rechercher des indicateurs de collecte massive de trafic chiffré (harvest now, decrypt later) dans les journaux réseau
+* Identifier les flux sortants persistants vers des infrastructures inconnues pouvant viser la capture de données chiffrées
+* Auditer les certificats et paramètres TLS atypiques sur les services exposés
+* Cartographier les dépendances cryptographiques via SBOM pour anticiper les ruptures de compatibilité
+
+---
+
+### Sources
+
+* [https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/)
+
+
+---
+
+<div id="instarem-suspend-ses-services-apres-avoir-detecte-une-activite-irreguliere-dans-ses-systemes"></div>
+
+## Instarem suspend ses services après avoir détecté une « activité irrégulière » dans ses systèmes
+
+### Résumé
+
+La plateforme de paiements transfrontaliers Instarem, exploitée par la fintech Nium, a suspendu temporairement ses services après la détection d'une « activité irrégulière » dans ses systèmes. Les utilisateurs ne peuvent plus accéder à leurs comptes, effectuer des transferts ni utiliser la carte de voyage Amaze. Le directeur des opérations Spencer Hanlon a indiqué que les protocoles de réponse à incident ont été immédiatement activés et que la suspension est une mesure préventive, les fonds des clients n'étant pas compromis. La Monetary Authority of Singapore (MAS) suit la situation et exigera une évaluation approfondie des causes racines ainsi que des mesures correctives. L'incident s'inscrit dans une série d'événements de cybersécurité à Singapour (Zero1, UOB Kay Hian, Azalea) identifiés en novembre. Instarem avait déjà signalé en 2025 une exposition de données personnelles de 30 utilisateurs.
+
+---
+
+### Analyse opérationnelle
+
+La suspension totale d'un service de paiement est une décision lourde qui suggère une compromission potentielle des systèmes transactionnels ou des contrôles d'intégrité, sans confirmation publique de la nature exacte. Pour les équipes SOC, les points de contrôle prioritaires sont l'intégrité des soldes et des comptes de cantonnement, les modifications de règles de routage et de limites, les accès privilégiés aux bases clients et l'activité des clés API. La réponse doit combiner confinement technique, gel des transactions suspectes et communication réglementaire rapide. L'absence d'IOC publics limite la chasse aux indicateurs : privilégier la détection comportementale et l'analyse forensique des journaux.
+
+---
+
+### Implications stratégiques
+
+L'événement affecte la confiance dans une fintech multi-juridictionnelle (licences à Singapour, Australie, Malaisie, Hong Kong, Indonésie, Japon, Inde, Europe, Royaume-Uni, États-Unis, Canada) et illustre la pression réglementaire croissante de la MAS sur la résilience opérationnelle des acteurs financiers. La succession d'incidents à Singapour en novembre suggère une campagne ciblée ou une exposition sectorielle accrue. Les conséquences décisionnelles incluent le renforcement des exigences de continuité d'activité, l'audit des prestataires, et un risque réputationnel et de rétention client si la restauration tarde.
+
+---
+
+### Recommandations
+
+* Exiger une analyse de cause racine indépendante et la publication d'un bilan transparent aux régulateurs et aux clients
+* Renforcer la surveillance transactionnelle temps réel et les contrôles d'intégrité des soldes clients
+* Appliquer le principe du moindre privilège et la rotation des secrets sur les systèmes de paiement et de cartes
+* Tester régulièrement le plan de continuité et les procédures de suspension/reprise de service
+* Auditer les prestataires tiers et processeurs de paiement impliqués dans la chaîne de traitement
+* Prévoir une communication client proactive pour limiter l'attrition et les risques juridiques
+
+---
+
+### Playbook de réponse à incident
+
+#### Phase 1 — Préparation
+
+* Définir un plan de continuité pour les services de paiement transfrontaliers et de cartes prépayées (procédures de suspension, communication clients)
+* Cartographier les systèmes critiques (moteur de transfert, émission de cartes, KYC, rapprochement) et leurs dépendances tierces
+* Mettre en place une supervision transactionnelle temps réel avec seuils d'anomalie (montants, vélocité, géographies)
+* Préparer les obligations de notification au régulateur (MAS) et aux partenaires de paiement
+
+#### Phase 2 — Détection et analyse
+
+* Détecter les activités irrégulières : transactions atypiques, accès administrateurs hors horaires, modifications de règles de routage ou de limites
+* Corréler les alertes de fraude, les échecs d'authentification et les changements de configuration sur les systèmes de paiement
+* Surveiller l'intégrité des soldes et des comptes de cantonnement (safeguarding) des fonds clients
+* Analyser les journaux d'accès aux bases de données clients et aux systèmes de cartes
+
+#### Phase 3 — Confinement, éradication et récupération
+
+* Suspendre les fonctionnalités exposées et révoquer les sessions/credentials suspects
+* Isoler les systèmes compromis et basculer sur des procédures manuelles contrôlées pour les opérations critiques
+* Geler les transactions suspectes et vérifier l'intégrité des fonds clients
+* Notifier la MAS, les partenaires de paiement et les clients avec une communication factuelle
+
+#### Phase 4 — Activités post-incident
+
+* Réaliser une analyse de cause racine complète exigée par le régulateur et documenter les mesures correctives
+* Renforcer les contrôles d'accès, la segmentation et la surveillance des systèmes de paiement
+* Revoir les contrats et la supervision des prestataires et processeurs tiers
+* Tester le plan de continuité et la communication de crise avec un exercice de simulation
+
+#### Phase 5 — Threat Hunting (proactif)
+
+* Rechercher des persistances (comptes créés, clés API, tâches planifiées) sur les systèmes de paiement et de cartes
+* Analyser les flux réseau sortants et les accès base de données volumineux
+* Rechercher des indicateurs de fraude interne ou d'usurpation de comptes privilégiés
+* Vérifier l'absence de modification des règles de limites et de routage des transactions
+
+---
+
+### Sources
+
+* [https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746](https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746)
+
+
+---
+
+<div id="ctm360-de-fausses-pages-google-play-et-app-store-font-la-promotion-darnaques-de-casino"></div>
+
+## CTM360 : de fausses pages Google Play et App Store font la promotion d'arnaques de casino
+
+### Résumé
+
+Le rapport FameBait de CTM360 décrit une campagne mondiale d'escroquerie aux casinos s'appuyant sur plus de 36 000 pages web falsifiées qui copient les fiches de Google Play et de l'App Store. Ces pages sont promues par des publicités utilisant des visuels de célébrités générés par IA. Elles installent des applications web qui envoient aux victimes des notifications de bonus et de jackpots, puis les redirigent vers des casinos offshore non licenciés.
+
+---
+
+### Analyse opérationnelle
+
+La campagne ne repose pas sur un malware classique mais sur une chaîne de fraude : publicité trompeuse, page imitant un store, installation d'une application web (PWA) et hameçonnage par notifications. Pour un SOC, la détection passe par les journaux DNS/proxy (domaines look-alike, chemins récurrents), l'inventaire des PWA et raccourcis web installés sur les postes et mobiles gérés, et l'analyse des notifications push anormales. La surface d'attaque est double : utilisateurs finaux (ingénierie sociale, faux bonus) et flottes mobiles d'entreprise (installations non approuvées, collecte de données). Les mesures techniques prioritaires sont le blocage catégoriel des sites de jeux non licenciés, la restriction d'installation d'applications hors store sur les terminaux d'entreprise, la surveillance de la transparence des certificats et un canal de signalement rapide couplé à un processus de takedown.
+
+---
+
+### Implications stratégiques
+
+Le volume (plus de 36 000 pages) et l'usage d'images de célébrités générées par IA illustrent l'industrialisation de la fraude à grande échelle et la baisse du coût de production d'infrastructures trompeuses. Les marques de distribution d'applications et les régies publicitaires deviennent des vecteurs d'abus, ce qui pose la question de leur responsabilité et de la modération publicitaire. Pour les organisations, le risque est réputationnel (usurpation de marque), juridique (jeux d'argent non licenciés, selon les juridictions) et lié à la conformité des terminaux. La tendance de fond est la convergence entre deepfakes, malvertising et applications web légères, qui contourne les contrôles traditionnels centrés sur les binaires.
+
+---
+
+### Recommandations
+
+* Bloquer au niveau DNS/proxy les catégories « jeux d'argent non licencié » et « sites frauduleux » et maintenir une liste de domaines look-alike des stores.
+* Interdire ou encadrer strictement l'installation de PWA et d'applications hors store sur les terminaux d'entreprise (MDM, politiques navigateur).
+* Mettre en place une surveillance de marque et de certificats pour détecter les pages imitant vos propres services.
+* Sensibiliser les utilisateurs aux fausses fiches d'applications, aux visuels de célébrités générés par IA et aux notifications de bonus non sollicitées.
+* Établir un canal de signalement interne et un processus de takedown avec hébergeurs et régies publicitaires.
+
+---
+
+### Playbook de réponse à incident
+
+#### Phase 1 — Préparation
+
+* Cartographier les marques et applications les plus usurpées et maintenir une liste de domaines look-alike surveillés (certificats, enregistrements DNS).
+* Formaliser un canal de signalement utilisateur (phishing/fraude) et un processus de takedown auprès des hébergeurs, registrars et régies publicitaires.
+* Configurer le blocage par catégorie (jeux d'argent non licencié, sites frauduleux) sur les passerelles web et les résolveurs DNS.
+
+#### Phase 2 — Détection et analyse
+
+* Surveiller les journaux proxy/DNS à la recherche de résolutions vers des domaines imitant les stores ou contenant des motifs de casino/paris.
+* Détecter l'installation de PWA/raccourcis web non approuvés sur les postes et mobiles gérés (inventaire logiciel, EDR, MDM).
+* Analyser les notifications push suspectes (bonus, jackpots) remontées par les utilisateurs et corréler avec les campagnes publicitaires vues.
+
+#### Phase 3 — Confinement, éradication et récupération
+
+* Bloquer immédiatement les domaines et URL identifiés au niveau DNS, proxy et passerelle de messagerie/publicité.
+* Faire supprimer les raccourcis/PWA installés sur les terminaux concernés et réinitialiser les autorisations de notifications.
+* Signaler les annonces et pages aux régies publicitaires et aux équipes anti-abus des stores, et demander le déréférencement.
+
+#### Phase 4 — Activités post-incident
+
+* Documenter les domaines, visuels et comptes publicitaires impliqués pour enrichir les blocklists et la surveillance de marque.
+* Informer les utilisateurs exposés et rappeler les règles d'installation d'applications hors stores officiels.
+* Revoir le processus de takedown (délais, interlocuteurs) et mesurer son efficacité.
+
+#### Phase 5 — Threat Hunting (proactif)
+
+* Rechercher dans les logs historiques (90 jours) toute résolution ou clic vers des domaines look-alike de stores.
+* Exploiter les journaux de transparence des certificats et les bibliothèques publicitaires pour identifier de nouvelles pages de la campagne.
+* Rechercher des motifs récurrents dans les URL (chemins, paramètres de tracking) pour construire des règles de détection génériques.
 
 ---
 
@@ -1615,13 +1476,177 @@ L'incident expose une faiblesse structurelle fréquente dans les administrations
 
 | ID TTP | Description |
 |---|---|
-| **T1539** | Vol de cookie/session web : réutilisation d'une session enregistrée sur un poste hors du bureau |
-| **T1078** | Utilisation de comptes valides pour accéder aux systèmes du Bureau du Premier ministre |
-| **T1213** | Collecte de données depuis les systèmes documentaires et les bases du Département des affaires consulaires |
-| **T1567** | Exfiltration de données (revendication de 9,5 Go) |
+| **T1583.001** | Enregistrement et acquisition de milliers de domaines hébergeant des pages imitant Google Play et l'App Store. |
+| **T1036** | Masquage : reproduction de l'apparence des fiches officielles des stores pour tromper les victimes. |
+| **T1656** | Usurpation d'identité de célébrités via des visuels générés par IA dans les publicités. |
+| **T1204.001** | Exécution par l'utilisateur : clic sur une publicité ou une page menant à l'installation d'une application web. |
 
 ---
 
 ### Sources
 
-* [https://defcon.social/@darkeye/117734468801210111](https://defcon.social/@darkeye/117734468801210111)
+* [https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)
+
+
+---
+
+<div id="empath-health-reste-silencieux-apres-que-daixin-a-divulgue-191-000-dossiers-de-patients-presumes"></div>
+
+## Empath Health reste silencieux après que Daixin a divulgué 191 000 dossiers de patients présumés
+
+### Résumé
+
+Selon la source, Empath Health n'a pas communiqué après la publication par le groupe Daixin d'environ 191 000 enregistrements de patients présentés comme issus de ses systèmes. L'information porte sur une fuite de données de santé revendiquée sur un site de fuite, sans confirmation officielle de l'organisation à ce stade.
+
+---
+
+### Analyse opérationnelle
+
+L'exploitation d'une fuite de données de santé expose des identifiants, données de contact et informations médicales, avec un risque élevé de fraude ciblée et d'usurpation. Pour un SOC, la priorité est de confirmer le périmètre réel (échantillons publiés, horodatage, format des fichiers), de rechercher la persistance de l'accès initial et de vérifier l'absence de canaux d'exfiltration encore actifs. Les mesures techniques incluent la rotation des secrets, le durcissement du MFA sur les accès distants, la revue des comptes de service et la surveillance des accès aux bases de données. L'absence de communication de la victime complique la qualification pour les partenaires et assureurs.
+
+---
+
+### Implications stratégiques
+
+Le secteur de la santé reste une cible privilégiée car la donnée médicale est difficilement modifiable et donc hautement extorquable. L'absence de déclaration publique crée une asymétrie d'information qui pèse sur la confiance des patients, des partenaires de soins et des régulateurs. La pression réglementaire (notification obligatoire des violations de données personnelles) et le risque de recours collectifs s'ajoutent au coût opérationnel. La tendance est à l'extorsion « sans chiffrement » fondée sur la seule exfiltration, ce qui rend la détection plus difficile et déplace l'enjeu vers la gouvernance des accès et la surveillance des flux sortants.
+
+---
+
+### Recommandations
+
+* Confirmer publiquement et factuellement le périmètre de la fuite dès que possible pour maîtriser le récit et respecter les obligations de notification.
+* Faire analyser les échantillons publiés pour identifier les bases et les champs exposés, et prioriser la notification des personnes à risque.
+* Renforcer immédiatement le MFA, la segmentation et la journalisation des accès aux bases de données de santé.
+* Surveiller les sites de fuite et les canaux de négociation pour anticiper la publication de lots supplémentaires.
+* Préparer un dispositif d'accompagnement des patients (surveillance d'identité, sensibilisation au hameçonnage ciblé).
+
+---
+
+### Playbook de réponse à incident
+
+#### Phase 1 — Préparation
+
+* Disposer d'un inventaire à jour des bases contenant des données de santé et d'une classification formelle (PHI/PII).
+* Préparer un plan de notification de violation (autorités de protection des données, patients) et une cellule de crise juridique/communication.
+* Mettre en place une surveillance des sites de fuite et des canaux de négociation, ainsi que des sauvegardes immuables et testées.
+
+#### Phase 2 — Détection et analyse
+
+* Surveiller les sites de fuite et les places de marché pour détecter la publication d'échantillons de données de l'organisation.
+* Détecter les accès anormaux aux bases de données et aux partages de fichiers (volume, horaires, comptes de service).
+* Corréler les alertes EDR/identité avec des signes d'exfiltration (connexions sortantes massives, archivage soudain).
+
+#### Phase 3 — Confinement, éradication et récupération
+
+* Révoquer les comptes compromis, réinitialiser les secrets et activer le MFA sur les accès distants et les consoles d'administration.
+* Isoler les segments réseau concernés et bloquer les canaux d'exfiltration identifiés.
+* Activer la cellule de crise, engager le conseil juridique et préparer la communication vers les patients et les autorités.
+
+#### Phase 4 — Activités post-incident
+
+* Analyser les données publiées pour déterminer le périmètre exact et le niveau de sensibilité exposé.
+* Notifier les personnes affectées et les autorités compétentes dans les délais réglementaires, et proposer un suivi (surveillance de crédit, accompagnement).
+* Revoir les contrôles d'accès, la segmentation et la journalisation, et intégrer les enseignements au plan de réponse.
+
+#### Phase 5 — Threat Hunting (proactif)
+
+* Rechercher des indicateurs d'accès initial et de persistance sur les serveurs exposés et les comptes à privilèges.
+* Examiner les journaux de connexion VPN/VDI et les accès aux partages pour identifier des mouvements latéraux non détectés.
+* Traquer les artefacts associés au groupe Daixin (outils de tunneling, archives, scripts de collecte) sur l'ensemble du parc.
+
+---
+
+### TTP MITRE ATT&CK
+
+| ID TTP | Description |
+|---|---|
+| **T1657** | Extorsion financière par menace de publication de données de santé dérobées. |
+| **T1567** | Exfiltration de données vers un service web / site de fuite public. |
+
+---
+
+### Sources
+
+* [https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/](https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/)
+
+
+---
+
+<div id="une-violation-de-donnees-au-sein-de-lorganisme-comptable-de-hong-kong-expose-les-dossiers-de-110-000-personnes"></div>
+
+## Une violation de données au sein de l'organisme comptable de Hong Kong expose les dossiers de 110 000 personnes
+
+### Résumé
+
+Selon la source, une violation de données au sein d'un organisme comptable de Hong Kong a exposé les enregistrements d'environ 110 000 personnes. L'incident concerne des données personnelles de membres ou de contacts détenues par l'organisme.
+
+---
+
+### Analyse opérationnelle
+
+Une fuite portant sur 110 000 enregistrements de membres expose des identifiants, coordonnées professionnelles et éventuellement des données de certification, exploitables pour du hameçonnage ciblé et de la fraude à l'identité professionnelle. Pour un SOC, la priorité est de qualifier le vecteur (portail membre exposé, mauvaise configuration, compte tiers compromis), de révoquer les accès suspects et d'imposer le MFA sur les portails en libre-service. La surveillance doit porter sur les requêtes massives et les exports inhabituels dans les journaux des bases membres, ainsi que sur les accès des prestataires.
+
+---
+
+### Implications stratégiques
+
+Les organismes professionnels constituent un point de concentration de données de confiance (adhésions, certifications, contacts) dont la compromission affecte l'ensemble de l'écosystème sectoriel. À Hong Kong, l'obligation de notification et la vigilance des régulateurs sur la protection des données personnelles exposent l'organisation à un risque réglementaire et réputationnel significatif. La fuite peut alimenter des campagnes de spear-phishing visant des cabinets comptables et leurs clients, avec un effet de contagion sur la chaîne de confiance professionnelle.
+
+---
+
+### Recommandations
+
+* Qualifier rapidement le vecteur de la fuite et publier une communication factuelle aux membres et au régulateur.
+* Imposer le MFA et la limitation de débit sur les portails membres et les interfaces d'export de données.
+* Auditer les accès des prestataires et des comptes de service aux bases de données de membres.
+* Notifier les personnes concernées et les sensibiliser au hameçonnage utilisant leurs données professionnelles.
+* Surveiller les canaux de revente et les sites de fuite pour détecter la diffusion des données.
+
+---
+
+### Playbook de réponse à incident
+
+#### Phase 1 — Préparation
+
+* Cartographier les bases de données de membres et de contacts et classifier les données personnelles détenues.
+* Préparer les procédures de notification au régulateur (autorité de protection des données de Hong Kong) et aux personnes concernées.
+* Mettre en place une surveillance des fuites et des expositions de données sur les canaux publics et les places de marché.
+
+#### Phase 2 — Détection et analyse
+
+* Surveiller les dépôts publics, forums et sites de fuite pour détecter la mise en ligne de données de membres.
+* Détecter les accès anormaux aux bases membres et aux portails en libre-service (volumétrie, requêtes massives, comptes tiers).
+* Analyser les alertes d'authentification (échecs répétés, connexions depuis des géographies inhabituelles) sur les portails exposés.
+
+#### Phase 3 — Confinement, éradication et récupération
+
+* Révoquer les accès suspects, réinitialiser les identifiants et imposer le MFA sur les portails membres et les consoles d'administration.
+* Bloquer les adresses et canaux d'exfiltration identifiés et isoler les systèmes concernés.
+* Activer la cellule de crise et engager la notification réglementaire et la communication aux membres.
+
+#### Phase 4 — Activités post-incident
+
+* Déterminer précisément les catégories de données exposées et le nombre de personnes concernées.
+* Notifier les personnes affectées avec des recommandations concrètes (surveillance, vigilance hameçonnage).
+* Revoir les contrôles d'accès, la journalisation et les contrats des prestataires, puis mettre à jour le plan de réponse.
+
+#### Phase 5 — Threat Hunting (proactif)
+
+* Rechercher des requêtes massives ou des exports inhabituels dans les journaux des bases membres sur les 90 derniers jours.
+* Examiner les accès des comptes de service et des prestataires externes pour détecter un usage détourné.
+* Traquer la présence des données de l'organisation sur les canaux de revente et les sites de fuite.
+
+---
+
+### TTP MITRE ATT&CK
+
+| ID TTP | Description |
+|---|---|
+| **T1530** | Accès non autorisé à des données stockées (bases membres, documents comptables). |
+| **T1567** | Exfiltration de données personnelles vers un canal externe. |
+
+---
+
+### Sources
+
+* [https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/](https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/)
