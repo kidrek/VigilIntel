@@ -1,0 +1,1400 @@
+[
+  {
+    "title": "CVE-2026-150192 - wolfSSL_clear() issue with ephemeral-key flag reset",
+    "publication_date": "Sat, 19 Dec 2026 21:46:50 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-150192",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.3\n\nHIGH\nCVSS 4.0\n\nCVE-2026-150192\nwolfSSL_clear() issue with ephemeral-key flag reset\n\nAffected versions: wolfSSL 5.9.4 and wolfSSL 5.9.2. These are the current stable release and the previous stable release. The fix is not in a released version. The TLS 1.2 form has been present since wolfSSL 4.6.0.\n\nwolfSSL_clear() resets the peer ephemeral-key flags and leaves the previous peer certificate public key in its slot. The next handshake on that same WOLFSSL object can accept a peer that does not hold the key for the certificate it presents.\n\nPublished Date :\nDec. 19, 2026, 9:46 p.m.\n\nLast Modified :\nDec. 19, 2026, 9:46 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nwolfSSL\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-150192\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nWolfssl\nwolfssl\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.3\n\nCVSS 4.0\n\nHIGH\n\n50d2cd11-d01a-48ed-9441-5bfce9d63b27\n\nUpdate wolfSSL to a version with the fix for improper handling of peer certificate public keys.\n\nUpdate wolfSSL to a corrected version.\n\nEnsure peer certificate verification is properly handled.\n\nRe-evaluate handshake security after updates.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-150192 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthentication",
+    "word_count": 402,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-150192"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-150191 - wolfSSL_X509_verify_cert() stale temporary CA",
+    "publication_date": "Sat, 19 Dec 2026 21:42:41 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-150191",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.3\n\nHIGH\nCVSS 4.0\n\nCVE-2026-150191\nwolfSSL_X509_verify_cert() stale temporary CA\n\n`wolfSSL_X509_verify_cert()` loads each candidate issuer as a temporary CA and then checks the link against every CA still loaded. A stale temporary CA lets a forged leaf verify under a real intermediate and a trusted root. This is `OPENSSL_EXTRA` only (--enable-opensslextra, --enable-opensslall, or --enable-all) and only if making calls directly to `wolfSSL_X509_verify_cert()`. The native TLS/DTLS handshake path is not affected.\n\nPublished Date :\nDec. 19, 2026, 9:42 p.m.\n\nLast Modified :\nDec. 19, 2026, 9:42 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nwolfSSL\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-150191\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nWolfssl\nwolfssl\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.3\n\nCVSS 4.0\n\nHIGH\n\n50d2cd11-d01a-48ed-9441-5bfce9d63b27\n\nUpdate wolfSSL to patch the vulnerability affecting certificate verification.\n\nUpdate wolfSSL to the latest version.\n\nRecompile with --disable-opensslextra if applicable.\n\nAvoid direct calls to wolfSSL_X509_verify_cert().\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-150191 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthorization",
+    "word_count": 375,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-150191"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-152407 - WordPress XStore theme < 9.7.12 - SQL Injection vulnerability",
+    "publication_date": "Sat, 19 Dec 2026 18:14:05 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-152407",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "9.3\n\nCRITICAL\nCVSS 3.1\n\nCVE-2026-152407\nWordPress XStore theme < 9.7.12 - SQL Injection vulnerability\n\nImproper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.This issue affects XStore: from n/a before 9.7.12.\n\nPublished Date :\nDec. 19, 2026, 6:14 p.m.\n\nLast Modified :\nDec. 19, 2026, 6:14 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nPatchstack\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-152407\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\n8theme\nxstore\n\n1\n8theme.com\nxstore\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n9.3\n\nCVSS 3.1\n\nCRITICAL\n\n21595511-bba5-4825-b968-b78d1f9984a3\n\n9.3\n\nCVSS 3.1\n\nCRITICAL\n\n3.9\n\n4.7\n\nMITRE-CVE\n\nUpdate XStore to version 9.7.12 or later to fix blind SQL injection vulnerability.\n\nUpdate XStore to version 9.7.12 or later.\n\nApply vendor patches for the XStore plugin.\n\nSanitize all user inputs in SQL queries.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-152407 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nInjection",
+    "word_count": 367,
+    "observables": {
+      "domain-name": [
+        "8theme.com",
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-152407"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-155441 - MIT Kerberos 5 kadmind Invalid Pointer Free Vulnerability",
+    "publication_date": "Sat, 19 Dec 2026 16:48:22 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-155441",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "9.9\n\nCRITICAL\nCVSS 3.1\n\nCVE-2026-155441\nMIT Kerberos 5 kadmind Invalid Pointer Free Vulnerability\n\nIn MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request.\n\nPublished Date :\nDec. 19, 2026, 4:48 p.m.\n\nLast Modified :\nDec. 19, 2026, 4:48 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nmitre\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-155441\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nNo affected product recoded yet\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n9.9\n\nCVSS 3.1\n\nCRITICAL\n\n8254265b-2729-46b6-b9e3-3dfca2d5bfca\n\n9.9\n\nCVSS 3.1\n\nCRITICAL\n\n3.1\n\n6\n\nMITRE-CVE\n\nApply updates to address a memory corruption vulnerability in MIT krb5 kadmind.\n\nUpdate MIT krb5 to a version that addresses the vulnerability.\n\nRestart the kadmind service after updating.\n\nMonitor system stability post-update.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-155441 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nMemory Corruption",
+    "word_count": 354,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-155441"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-125930 - Quay: red hat quay: scoped credentials gain full account rights over /v1 through a signed grant",
+    "publication_date": "Sat, 19 Dec 2026 16:43:12 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-125930",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.1\n\nHIGH\nCVSS 3.1\n\nCVE-2026-125930\nQuay: red hat quay: scoped credentials gain full account rights over /v1 through a signed grant\n\nA flaw was found in the legacy v1 API of Red Hat Quay. A signed grant issued by the v1 API carries the full rights of the account named in it, regardless of the scope of the credential used to obtain it. A credential of any scope, such as an OAuth token with read only access, can therefore be used to read private repository metadata and to set the account password, leading to account takeover.\n\nPublished Date :\nDec. 19, 2026, 4:43 p.m.\n\nLast Modified :\nDec. 19, 2026, 4:43 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nredhat\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-125930\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nRedhat\nquay\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.1\n\nCVSS 3.1\n\nHIGH\n\n53f830b8-0a3f-465b-8143-3b8a9948e749\n\n8.1\n\nCVSS 3.1\n\nHIGH\n\n2.8\n\n5.2\n\nMITRE-CVE\n\nRestrict API access and upgrade to a supported version to prevent unauthorized account access.\n\nDisable or restrict access to the legacy v1 API.\n\nUpgrade Red Hat Quay to a supported version.\n\nReview and revoke compromised credentials.\n\nEnforce least privilege for all credentials.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-125930 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthentication",
+    "word_count": 426,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-125930"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-85472 - Quay: quay: second-order ssrf and credential disclosure via www-authenticate realm follow",
+    "publication_date": "Sat, 19 Dec 2026 16:43:10 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-85472",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.6\n\nHIGH\nCVSS 3.1\n\nCVE-2026-85472\nQuay: quay: second-order ssrf and credential disclosure via www-authenticate realm follow\n\nA flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials.\n\nPublished Date :\nDec. 19, 2026, 4:43 p.m.\n\nLast Modified :\nDec. 19, 2026, 4:43 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nredhat\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-85472\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nRedhat\nquay\n\n2\nRedhat\nmirror_registry\n\n3\nRedhat\nmirror_registry_for_red_hat_openshift\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.6\n\nCVSS 3.1\n\nHIGH\n\n53f830b8-0a3f-465b-8143-3b8a9948e749\n\n8.6\n\nCVSS 3.1\n\nHIGH\n\n3.9\n\n4\n\nMITRE-CVE\n\nUpdate Quay to validate upstream registry URLs and prevent SSRF.\n\nUpdate Quay to the latest version.\n\nConfigure registry authentication securely.\n\nMonitor network traffic for suspicious requests.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-85472 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nServer-Side Request Forgery",
+    "word_count": 406,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-85472"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-125931 - Quay: red hat quay: scoped credentials can authorise an oauth application for any scope",
+    "publication_date": "Sat, 19 Dec 2026 16:42:52 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-125931",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.1\n\nHIGH\nCVSS 3.1\n\nCVE-2026-125931\nQuay: red hat quay: scoped credentials can authorise an oauth application for any scope\n\nA flaw was found in Red Hat Quay. The OAuth application authorization endpoint does not compare the scope requested for a new token with the scopes of the credential used to authorize the application. An attacker holding a token of limited scope can obtain a token with any scope its user can approve, escalating a read only credential to repository, organization or user administration.\n\nPublished Date :\nDec. 19, 2026, 4:42 p.m.\n\nLast Modified :\nDec. 19, 2026, 4:42 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nredhat\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-125931\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nRedhat\nquay\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.1\n\nCVSS 3.1\n\nHIGH\n\n53f830b8-0a3f-465b-8143-3b8a9948e749\n\n8.1\n\nCVSS 3.1\n\nHIGH\n\n2.8\n\n5.2\n\nMITRE-CVE\n\nUpdate Red Hat Quay to prevent unauthorized scope escalation during OAuth application authorization.\n\nApply the available update for Red Hat Quay.\n\nReview OAuth application authorization settings.\n\nRestrict token scopes to the minimum necessary.\n\nMonitor for suspicious authorization requests.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-125931 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthorization",
+    "word_count": 409,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-125931"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-85462 - Quay-operator: quay-operator: cluster-wide wildcard verbs on secrets, pods, serviceaccounts, roles/rolebindings via olm allnamespaces install",
+    "publication_date": "Sat, 19 Dec 2026 16:38:12 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-85462",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.7\n\nHIGH\nCVSS 3.1\n\nCVE-2026-85462\nQuay-operator: quay-operator: cluster-wide wildcard verbs on secrets, pods, serviceaccounts, roles/rolebindings via olm allnamespaces install\n\nA flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a ClusterRole, granting excessive cluster-wide wildcard verbs on various resources such as secrets and pods. An attacker who has compromised the operator pod could exploit this to gain read and write access to all cluster secrets and schedule arbitrary workloads in any namespace. This effectively grants cluster-admin equivalent privileges for confidentiality and most integrity purposes.\n\nPublished Date :\nDec. 19, 2026, 4:38 p.m.\n\nLast Modified :\nDec. 19, 2026, 4:38 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nredhat\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-85462\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nRedhat\nquay\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.7\n\nCVSS 3.1\n\nHIGH\n\n53f830b8-0a3f-465b-8143-3b8a9948e749\n\n8.7\n\nCVSS 3.1\n\nHIGH\n\n2.3\n\n5.8\n\nMITRE-CVE\n\nRestrict operator permissions to namespaces where it is deployed. Avoid AllNamespaces mode.\n\nDeploy the operator in a specific namespace.\n\nAvoid using the AllNamespaces installation mode.\n\nReview and minimize operator's ClusterRole permissions.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-85462 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthorization",
+    "word_count": 412,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-85462"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-156210 - ProSpamFilter DirectAdmin add-on SUID helper local privilege escalation",
+    "publication_date": "Sat, 19 Dec 2026 15:46:48 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-156210",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.5\n\nHIGH\nCVSS 4.0\n\nCVE-2026-156210\nProSpamFilter DirectAdmin add-on SUID helper local privilege escalation\n\nThe N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials.\n\nPublished Date :\nDec. 19, 2026, 3:46 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:46 p.m.\n\nRemotely Exploit :\n\nNo\n\nSource :\nN-able\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-156210\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nNo affected product recoded yet\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.5\n\nCVSS 4.0\n\nHIGH\n\na5532a13-c4dd-4202-bef1-e0b8f2f8d12b\n\nUpdate the N-able ProSpamFilter add-on to version 4.0.1797661647 or later to fix privilege escalation.\n\nUpdate N-able ProSpamFilter add-on to latest version.\n\nVerify the integrity of the add-on installation.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-156210 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthentication",
+    "word_count": 363,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-156210"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-156209 - ProSpamFilter cPanel add-on SUID helper local privilege escalation",
+    "publication_date": "Sat, 19 Dec 2026 15:46:44 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-156209",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.5\n\nHIGH\nCVSS 4.0\n\nCVE-2026-156209\nProSpamFilter cPanel add-on SUID helper local privilege escalation\n\nThe N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials.\n\nPublished Date :\nDec. 19, 2026, 3:46 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:46 p.m.\n\nRemotely Exploit :\n\nNo\n\nSource :\nN-able\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-156209\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nNo affected product recoded yet\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.5\n\nCVSS 4.0\n\nHIGH\n\na5532a13-c4dd-4202-bef1-e0b8f2f8d12b\n\nUpdate N-able ProSpamFilter to version 3.0.1797600620 or later to fix privilege escalation.\n\nUpdate N-able ProSpamFilter to the latest version.\n\nApply vendor-provided patches immediately.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-156209 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthentication",
+    "word_count": 358,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-156209"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-91974 - Xen Orchestra before 0.53.0 Unauthenticated RCE via /api/updater WebSocket",
+    "publication_date": "Sat, 19 Dec 2026 15:22:58 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-91974",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "9.8\n\nCRITICAL\nCVSS 3.1\n\nCVE-2026-91974\nXen Orchestra before 0.53.0 Unauthenticated RCE via /api/updater WebSocket\n\nxoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-91974\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nVatesfr\nxen-orchestra\n\n1\nXen-orchestra\nxen_orchestra\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n9.8\n\nCVSS 3.1\n\nCRITICAL\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n9.8\n\nCVSS 3.1\n\nCRITICAL\n\n3.9\n\n5.9\n\nMITRE-CVE\n\n9.3\n\nCVSS 4.0\n\nCRITICAL\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nApply updates to Xen Orchestra Appliance updater and check WebSocket endpoint security.\n\nUpdate Xen Orchestra Appliance to 0.53.0 or later.\n\nEnsure WebSocket endpoint requires authentication.\n\nRestrict access to the updater service.\n\nReview network access controls.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-91974 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthentication",
+    "word_count": 396,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-91974"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-91975 - Xen Orchestra before 0.53.0 Cleartext xoa SSH Password Exposure via XenStore",
+    "publication_date": "Sat, 19 Dec 2026 15:22:57 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-91975",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.8\n\nHIGH\nCVSS 3.1\n\nCVE-2026-91975\nXen Orchestra before 0.53.0 Cleartext xoa SSH Password Exposure via XenStore\n\nxoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via the xo.getAllObjects JSON-RPC method, the web interface, or xenstored-access.log, then gain SSH access to the appliance and take over managed pools.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-91975\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nVatesfr\nxen-orchestra\n\n1\nXen-orchestra\nxen_orchestra\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.8\n\nCVSS 3.1\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n8.8\n\nCVSS 3.1\n\nHIGH\n\n2.8\n\n5.9\n\nMITRE-CVE\n\n8.7\n\nCVSS 4.0\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nUpdate to Xen Orchestra Appliance version 0.53.0 or later to resolve cleartext password storage.\n\nUpdate Xen Orchestra Appliance to version 0.53.0 or later.\n\nEnsure SSH access is secured using best practices.\n\nReview XenStore entries for sensitive data.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-91975 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nInformation Disclosure",
+    "word_count": 410,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-91975"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-91976 - Xen Orchestra xo-server-auth-ldap before 0.10.14 LDAP Authentication Bypass via session.signIn",
+    "publication_date": "Sat, 19 Dec 2026 15:22:56 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-91976",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "9.2\n\nCRITICAL\nCVSS 4.0\n\nCVE-2026-91976\nXen Orchestra xo-server-auth-ldap before 0.10.14 LDAP Authentication Bypass via session.signIn\n\nXen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-91976\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nVatesfr\nxen-orchestra\n\n1\nXen-orchestra\nxen_orchestra\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.1\n\nCVSS 3.1\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n8.1\n\nCVSS 3.1\n\nHIGH\n\n2.2\n\n5.9\n\nMITRE-CVE\n\n9.2\n\nCVSS 4.0\n\nCRITICAL\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nUpdate Xen Orchestra to a version that addresses the LDAP authentication bypass vulnerability.\n\nUpdate Xen Orchestra to version 0.10.14 or later.\n\nEnsure LDAP authentication is properly configured.\n\nMonitor authentication logs for suspicious activity.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-91976 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthentication",
+    "word_count": 400,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-91976"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-156035 - FreeRDP before 3.34.0 Proxy Use-After-Free Race in rdpdr Channel Handling",
+    "publication_date": "Sat, 19 Dec 2026 15:22:38 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-156035",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.2\n\nHIGH\nCVSS 4.0\n\nCVE-2026-156035\nFreeRDP before 3.34.0 Proxy Use-After-Free Race in rdpdr Channel Handling\n\nFreeRDP before 3.34.0 contains a heap use-after-free race condition in freerdp-proxy's pf_channel_rdpdr_client_pass_message that allows remote clients to crash the proxy when the target server connection drops. Attackers can send large rdpdr Device List Announce PDUs while pf_client_post_disconnect frees the unlocked context, crashing the proxy and all sessions it serves.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-156035\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nFreerdp\nfreerdp\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n5.9\n\nCVSS 3.1\n\nMEDIUM\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n5.9\n\nCVSS 3.1\n\nMEDIUM\n\n2.2\n\n3.6\n\nMITRE-CVE\n\n8.2\n\nCVSS 4.0\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nUpdate FreeRDP to version 3.34.0 or later to fix a heap use-after-free race condition.\n\nUpdate FreeRDP to version 3.34.0 or later.\n\nApply the vendor-supplied patch for the identified vulnerability.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-156035 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nRace Condition",
+    "word_count": 387,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-156035"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-156038 - FreeRDP before 3.34.0 Use-After-Free in TSMF Channel Close",
+    "publication_date": "Sat, 19 Dec 2026 15:22:35 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-156038",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.8\n\nHIGH\nCVSS 4.0\n\nCVE-2026-156038\nFreeRDP before 3.34.0 Use-After-Free in TSMF Channel Close\n\nThe TSMF dynamic virtual channel in the FreeRDP client before 3.34.0 has a use-after-free because tsmf_on_close stops only the stream matching callback->stream_id, then frees the channel callback while another stream's ack thread still references it. A malicious RDP server can send SET_CHANNEL_PARAMS, then ADD_STREAM and ON_SAMPLE or ON_END_OF_STREAM with a different stream id, and close the channel, causing memory corruption or a client crash.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-156038\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nFreerdp\nfreerdp\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.2\n\nCVSS 3.1\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n8.2\n\nCVSS 3.1\n\nHIGH\n\n3.9\n\n4.2\n\nMITRE-CVE\n\n8.8\n\nCVSS 4.0\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nUpdate FreeRDP client to version 3.34.0 or later to fix memory corruption.\n\nUpdate FreeRDP client to version 3.34.0 or later.\n\nApply necessary patches if updating is not possible.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-156038 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nMemory Corruption",
+    "word_count": 399,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-156038"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-156043 - AVideo before 29.11.0 Unauthenticated XSS via forged socket callbacks",
+    "publication_date": "Sat, 19 Dec 2026 15:22:29 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-156043",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "9.3\n\nCRITICAL\nCVSS 4.0\n\nCVE-2026-156043\nAVideo before 29.11.0 Unauthenticated XSS via forged socket callbacks\n\nAVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle arrays and double quotes. Unauthenticated attackers obtain anonymous socket tokens and send forged socketUserNotificationCallback or aiSocketMessage messages to run JavaScript in victims' browsers.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-156043\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nWwbn\navideo\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n9.3\n\nCVSS 3.1\n\nCRITICAL\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n9.3\n\nCVSS 3.1\n\nCRITICAL\n\n2.8\n\n5.8\n\nMITRE-CVE\n\n9.3\n\nCVSS 4.0\n\nCRITICAL\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nUpdate AVideo to version 29.11.0 or later to fix the XSS vulnerability.\n\nUpdate AVideo to version 29.11.0 or later.\n\nApply vendor-supplied patches promptly.\n\nSanitize user inputs rigorously.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-156043 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nCross-Site Scripting",
+    "word_count": 373,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-156043"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-156044 - AVideo before 29.11.0 Cross-Site Scripting via forged YPTSocket live callbacks",
+    "publication_date": "Sat, 19 Dec 2026 15:22:28 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-156044",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "9.3\n\nCRITICAL\nCVSS 4.0\n\nCVE-2026-156044\nAVideo before 29.11.0 Cross-Site Scripting via forged YPTSocket live callbacks\n\nAVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients relay forged socketLiveONCallback messages whose html reaches jQuery's element constructor. Attackers can obtain an anonymous WebSocket token and broadcast crafted markup to run JavaScript in every open page including admins, enabling account takeover and plugin-based code execution.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-156044\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nWwbn\navideo\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n9.3\n\nCVSS 3.1\n\nCRITICAL\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n9.3\n\nCVSS 3.1\n\nCRITICAL\n\n2.8\n\n5.8\n\nMITRE-CVE\n\n9.3\n\nCVSS 4.0\n\nCRITICAL\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nUpdate AVideo to version 29.11.0 or later to fix the cross-site scripting vulnerability.\n\nUpdate AVideo to the latest version.\n\nApply vendor-supplied security patches.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-156044 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nCross-Site Scripting",
+    "word_count": 381,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-156044"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-156054 - WWBN AVideo before 29.11.0 Stored XSS via Live Restream Logs logFile",
+    "publication_date": "Sat, 19 Dec 2026 15:22:17 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-156054",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "9.3\n\nCRITICAL\nCVSS 4.0\n\nCVE-2026-156054\nWWBN AVideo before 29.11.0 Stored XSS via Live Restream Logs logFile\n\nWWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin restream-logs admin view that allows authenticated streamers to inject scripts via the unescaped logFile value. Attackers owning a restream destination can submit a crafted logFile through the add.json.php restreamer callback to execute JavaScript in an administrator's session and perform administrative actions.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-156054\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nWwbn\navideo\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n8.7\n\nCVSS 3.1\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n8.7\n\nCVSS 3.1\n\nHIGH\n\n2.3\n\n5.8\n\nMITRE-CVE\n\n9.3\n\nCVSS 4.0\n\nCRITICAL\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nUpdate AVideo to version 29.11.0 or later to fix the stored XSS in the Live plugin.\n\nUpdate AVideo to version 29.11.0 or later.\n\nRemove or disable the Live plugin if update is not possible.\n\nSanitize user input for logFile values.\n\nAvoid unescaped output in admin views.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-156054 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nCross-Site Scripting",
+    "word_count": 411,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-156054"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-156059 - Parse Server 9.12.0-alpha.9 Denial of Service via Large Query Conditions",
+    "publication_date": "Sat, 19 Dec 2026 15:22:11 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-156059",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.7\n\nHIGH\nCVSS 4.0\n\nCVE-2026-156059\nParse Server 9.12.0-alpha.9 Denial of Service via Large Query Conditions\n\nParse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and array and becomes very slow when conditions contain a very large number of nested objects or arrays. Unauthenticated attackers can send a multi-megabyte REST API query below the default request size limit to block the Node.js event loop for over a minute.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-156059\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nParseplatform\nparse-server\n\n1\nParse-community\nparse-server\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n7.5\n\nCVSS 3.1\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n7.5\n\nCVSS 3.1\n\nHIGH\n\n3.9\n\n3.6\n\nMITRE-CVE\n\n8.7\n\nCVSS 4.0\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nUpdate Parse Server to patch the algorithmic complexity flaw in query processing.\n\nUpdate Parse Server to version 9.12.0-alpha.10 or later.\n\nApply relevant security patches or updates.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-156059 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nDenial of Service",
+    "word_count": 403,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-156059"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CVE-2026-156062 - Craft CMS 5.0.0 before 5.12.0 Inactive Account Manipulation via users/save-user",
+    "publication_date": "Sat, 19 Dec 2026 15:22:09 +0000",
+    "source": "https://cvefeed.io/vuln/detail/CVE-2026-156062",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "8.7\n\nHIGH\nCVSS 4.0\n\nCVE-2026-156062\nCraft CMS 5.0.0 before 5.12.0 Inactive Account Manipulation via users/save-user\n\nCraft CMS from 5.0.0 before 5.12.0 contains an improper authorization vulnerability that allows unauthenticated attackers to modify inactive user accounts by submitting public registration requests with their email address. Attackers can send a users/save-user request to read inactive users' profile data, delete their permissions, overwrite passwords and fields, and bypass administrator suspensions.\n\nPublished Date :\nDec. 19, 2026, 3:22 p.m.\n\nLast Modified :\nDec. 19, 2026, 3:22 p.m.\n\nRemotely Exploit :\n\nYes !\n\nSource :\nVulnCheck\n\nImpact\nAffected Products\n\nThe following products are affected by CVE-2026-156062\nvulnerability.\nEven if cvefeed.io is aware of the exact versions of the\nproducts\nthat\nare\naffected, the information is not represented in the table below.\n\nID\nVendor\nProduct\nAction\n\n1\nCraftcms\ncraft_cms\n\n2\nCraftcms\ncms\n\nThe Common Vulnerability Scoring System is a standardized framework\nfor assessing the severity of vulnerabilities in software and systems.\nWe collect and displays CVSS scores from various sources for each CVE.\n\nScore\nVersion\nSeverity\nVector\nExploitability Score\nImpact Score\nSource\n\n7.5\n\nCVSS 3.1\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\n7.5\n\nCVSS 3.1\n\nHIGH\n\n3.9\n\n3.6\n\nMITRE-CVE\n\n8.7\n\nCVSS 4.0\n\nHIGH\n\n83251b91-4cc7-4094-a5c7-464a1b83ea10\n\nUpdate Craft CMS to version 5.12.0 or later to fix improper authorization.\n\nUpgrade Craft CMS to version 5.12.0 or later.\n\nReview and restrict user registration processes.\n\nMonitor user account changes for suspicious activity.\n\nWe scan GitHub repositories to detect new proof-of-concept exploits. Following list is a collection\nof public exploits and proof-of-concepts, which have been published on GitHub (sorted by the most recently\nupdated).\n\nResults are limited to the first 15 repositories due to potential performance issues.\n\nThe following list is the news that have been mention\nCVE-2026-156062 vulnerability anywhere in the article.\n\nEPSS is a daily estimate of the probability of exploitation activity\nbeing observed over the next 30 days. Following chart shows the EPSS\nscore history of the vulnerability.\n\nvar linechartBasicColors = getChartColorsArray(\"exploitability_history_line_column_chart\");\nif (linechartBasicColors) {\nvar options = {\nseries: [{\nname: \"EPSS Score\",\ndata: []\n}],\nchart: {\nheight: 350,\ntype: 'line',\nzoom: {\nenabled: false\n},\ntoolbar: {\nshow: false\n}\n},\nmarkers: {\nsize: 4,\n},\ndataLabels: {\nenabled: false\n},\nstroke: {\ncurve: 'straight'\n},\ncolors: linechartBasicColors,\n\nlabels: [],\n\nyaxis: {\nmin: 0,\nmax: 100,\nlabels: {\nformatter: function (val) {\nreturn val.toFixed(0);\n}\n},\n},\n};\nvar chart = new ApexCharts(document.querySelector(\"#exploitability_history_line_column_chart\"), options);\nchart.render();\n}\n\nAuthorization",
+    "word_count": 396,
+    "observables": {
+      "domain-name": [
+        "cvefeed.io"
+      ],
+      "vulnerability": [
+        "CVE-2026-156062"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "CISA KEV Weekly Briefing 2026: Week 51",
+    "publication_date": "Sat, 19 Dec 2026 14:34:13 +0000",
+    "source": "https://thecyberthrone.in/2026/12/19/cisa-kev-weekly-briefing-2026-week-51/",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "",
+    "word_count": 0,
+    "observables": {},
+    "extractor": "none",
+    "self_post": false
+  },
+  {
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "publication_date": "Sat, 19 Dec 2026 07:23:54 +0000",
+    "source": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCPSwati KhandelwalDec 19, 2026Linux / Vulnerability\n\n//<![CDATA[\ndocument.addEventListener(\"DOMContentLoaded\",()=>{let t=document.querySelector(\"h1.story-title\"),m=document.querySelector(\".postmeta\");t&&m&&t.insertAdjacentElement(\"afterend\",m)})\n//]]>\n\nA critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the flaw's timing window, and his report does not claim the technique is practical for real attacks.\n\nThe flaw, tracked as CVE-2026-98432, is a race in the code that sets up new IPv4 TCP connections. The kernel hands a connection request's IP options to the new socket without copying them, and a badly timed retransmission can leave one processor core reading those options after another has freed them, a bug type called a use-after-free.\n\nThe bug has been present since kernel version 4.4, which means unpatched systems going back years carry it wherever they accept inbound IPv4 TCP connections. The kernel team rates it 9.8 out of 10 on the CVSS scale.\n\nMultipath TCP, or MPTCP, is an optional feature that lets a single connection use multiple network paths at once, and until this week, it was the main publicly discussed route to the flaw.\n\nIn Anthropic's October demonstration, the AI company said on October 27 that an exploit built by one of its models used the flaw to run commands as root, without a login or user action, on a server with an MPTCP listener.\n\nA broader warning came two days later. The Go programming language's security team said in its October announcement that the \"underlying bug is not specific to MPTCP\" and that systems with no MPTCP listener may be open to similar attacks.\n\nRed Hat says the same in stronger terms in a bulletin updated December 5: turning MPTCP off is not a complete defense, the feature is not needed to reach the bug, and Red Hat Enterprise Linux is still vulnerable even though it ships with MPTCP disabled.\n\nHorn's technical analysis shows how a single connection can end up handled by two processor cores at once, the condition the flaw needs.\n\nNetwork cards spread incoming traffic across processor cores using receive-side scaling, or RSS, which normally keeps all of a connection's packets on one core by sorting them by their addresses and ports.\n\nFragmented packets carry no port numbers, and on the card he tested, a Broadcom model with two receive queues, they were sorted by address alone and could land on a different core.\n\nHis test program opened a connection to a server's SSH service, then sent a duplicate connection request split into IP fragments, putting two cores to work on the same connection simultaneously.\n\nA memory-error detector called KASAN then recorded the kernel reading freed memory in its IPv4 options code, the same use-after-free the October patch fixes. The memory had been freed by an SSH server child process exiting, which had to happen inside the race window for the error to fire.\n\nThe setup was tuned to make the race easy to hit. He ran kernel 7.2.9, one release below the fixed 7.2.10, with KASAN enabled, and he patched a 200-millisecond delay into the vulnerable code to keep the race window open.\n\nHis goal was \"not to explore how feasible it is to exploit this bug in practice,\" he wrote, and the report claims no attacks and no code execution.\n\nWhat to Do Now\n\nThe answer has not changed since October: run a kernel that contains the kernel fix. The CVE record lists the first fixed stable releases as 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56, and 7.2.10, with the mainline fix in 7.3.\n\nDistribution kernels carry the fix under their own version […]",
+    "word_count": 651,
+    "observables": {
+      "vulnerability": [
+        "CVE-2026-98432"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "publication_date": "Sat, 19 Dec 2026 06:49:06 +0000",
+    "source": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "source_categories": [
+      "vulnerabilities"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting ServersRavie LakshmananDec 19, 2026Cyber Attacks / Vulnerability\n\n//<![CDATA[\ndocument.addEventListener(\"DOMContentLoaded\",()=>{let t=document.querySelector(\"h1.story-title\"),m=document.querySelector(\".postmeta\");t&&m&&t.insertAdjacentElement(\"afterend\",m)})\n//]]>\n\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\n\nThe pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux before build 1.9.3.1039. They have been patched in version 1.9.3 HF5 released earlier this week.\n\nCVE-2026-152070 (CVSS score: 8.8) has been described as an improper authorization vulnerability in the system log collection component that could lead to local privilege escalation. CVE-2026-152079 (CVSS score: 8.8) is an operating system command injection bug that also allows for local privilege escalation.\n\nAs previously reported by The Hacker News, their addition to the KEV catalog comes after the Canadian Centre for Cyber Security noted in an advisory that \"CVE-2026-152070 and CVE-2026-152079 are exploited in the wild.\"\n\nThere are currently no details on how the vulnerabilities are being exploited or who is behind these efforts. With the latest development, four different flaws in the product have been added to the KEV catalog since September 2026, the other two being CVE-2026-87886 (CVSS score: 7.8) and CVE-2026-87887 (CVSS score: 7.5).\n\nCustomers who are running version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix.\n\nFederal Civilian Executive Branch (FCEB) agencies are being recommended to apply the fixes on January 1, 2027, pursuant to Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk.\n\nThe development comes as Acronis released fixes for two more high- and one low-severity security vulnerabilities in the Acronis Backup plugin for cPanel and WHM on Friday -\n\nCVE-2026-155513 (CVSS score: 8.8) - Local privilege escalation due to missing authorization\nCVE-2026-152080 (CVSS score: 8.8) - Local privilege escalation due to operating system command injection vulnerability\nCVE-2026-155514 (CVSS score: 3.3) - Local information disclosure due to time-of-check to time-of-use (TOCTOU) race condition\n\nPatches for the flaws are available in version 1.9.3 HF6 (build 1.9.3.1040). \"Before you install this update, update Acronis Cyber Cloud and the protection agent to version C26.11,\" Acronis said.\n\nFound this article interesting? Follow us on Google News, Twitter and LinkedIn to read more exclusive content we post.\n\nvar share_url = encodeURIComponent('https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html');\nvar share_title = document.getElementsByTagName(\"title\")[0].innerHTML;\nshare_title = encodeURIComponent(share_title);\n\ncyber attacks, Data Backup, Linux security, Patch Management, Vulnerability, Web Hosting\n\n//<![CDATA[\ndocument.addEventListener('DOMContentLoaded', () => {\nconst d = {\nside22: [{\nu: 'https://thehackernews.uk/zero-trust-world-side',\ni: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBhxq5gm7Sbz-mMfmTT8R6Qbhz_Sd9LHDC7TYRgbALqbz_LR2yY4dV_ag5KRjr8e2bsBplYxPecCBi7N4etKby8vrJ4lBHzmYcoy2PKS4qfgpI3CXhyNXUDqkinlGjZ42duGaU6IGnYL1HjFWni5MRavTDhwHJKfgwoXObCaXRMeaIIiumcRqlsmj5BwIO/s299-nu-rw-lo-l85-e365/tl-side.jpg'\n}],\n\nsydis: [\n{\nu: 'https://thehackernews.uk/global-cybersecurity-1',\ni: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgII8Pb36fBa39NbBHaF5zzeMxst8zw8H2XV10mHlfz-HPHKnTKjNKNN-GdUejniaNrZCzeW0j5tHT5QDCtvvgAMD-vJ94kIUkHTBnwuv-rAMEMQOgMJwubZnJ9IzAsaP2OD-9mcVyPJhsV3A2GLHf92t4vQ96vjjnmITPq7lL393lW_En8-5jFTpObl-sJ/s299-nu-rw-lo-l85-e365/keeper-1.png'\n},{\nu: […]",
+    "word_count": 432,
+    "observables": {
+      "url": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBhxq5gm7Sbz-mMfmTT8R6Qbhz_Sd9LHDC7TYRgbALqbz_LR2yY4dV_ag5KRjr8e2bsBplYxPecCBi7N4etKby8vrJ4lBHzmYcoy2PKS4qfgpI3CXhyNXUDqkinlGjZ42duGaU6IGnYL1HjFWni5MRavTDhwHJKfgwoXObCaXRMeaIIiumcRqlsmj5BwIO/s299-nu-rw-lo-l85-e365/tl-side.jpg",
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgII8Pb36fBa39NbBHaF5zzeMxst8zw8H2XV10mHlfz-HPHKnTKjNKNN-GdUejniaNrZCzeW0j5tHT5QDCtvvgAMD-vJ94kIUkHTBnwuv-rAMEMQOgMJwubZnJ9IzAsaP2OD-9mcVyPJhsV3A2GLHf92t4vQ96vjjnmITPq7lL393lW_En8-5jFTpObl-sJ/s299-nu-rw-lo-l85-e365/keeper-1.png",
+        "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "https://thehackernews.uk/global-cybersecurity-1",
+        "https://thehackernews.uk/zero-trust-world-side"
+      ],
+      "vulnerability": [
+        "CVE-2026-152070",
+        "CVE-2026-152079",
+        "CVE-2026-87886",
+        "CVE-2026-87887",
+        "CVE-2026-155513",
+        "CVE-2026-152080",
+        "CVE-2026-155514"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
+    "publication_date": "Sat, 19 Dec 2026 16:39:18 +0000",
+    "source": "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "HOME\nCYBER CRIME\nCYBER WARFARE\nAPT\nDATA BREACH\nDEEP WEB\nHACKING\nHACKTIVISM\nINTELLIGENCE\nMUST READ\n\nRussian hacker sentenced to 100 months for attacks on US and European energy infrastructure\n\n|\n\nU.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog\n\n|\n\nARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks\n\n|\n\nChristmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers\n\n|\n\nCommercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users\n\n|\n\nPHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years\n\n|\n\nGoogle Faces Record $1 Billion Penalty Over Gemini and Children's Privacy\n\n|\n\nU.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog\n\n|\n\nEU Fines TikTok a Record €1.91 Billion Over Addictive Design\n\n|\n\nPoland's Energy Sector Faces Another Cyberattack, One Year After DynoWiper\n\n|\n\nU.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog\n\n|\n\nAI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw\n\n|\n\nGermany warns Android users of Keenadu malware infections through device pop-ups\n\n|\n\nAttackers exploit max-severity SAP NetWeaver flaw to forge administrator logins\n\n|\n\nAfter Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks\n\n|\n\nU.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog\n\n|\n\nTrend Micro Confirms Partner Portal Leak After NemesIIS Attack\n\n|\n\nEU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants\n\n|\n\nESET identified a self-spreading worm that exploits the NemesIIS vulnerability\n\n|\n\nNew Zealand Police Seize Infrastructure in KAZU Ransomware Investigation\n\n| \nHOME\nCYBER CRIME\nCYBER WARFARE\nAPT\nDATA BREACH\nDEEP WEB\nHACKING\nHACKTIVISM\nINTELLIGENCE\nARTIFICIAL INTELLIGENCE\nINTERNET OF THINGS\nLAWS AND REGULATIONS\nMALWARE\nMOBILE\nREPORTS\nSECURITY\nSOCIAL NETWORKS\nTERRORISM\nICS-SCADA\nCRYPTO\nPOLICIES\nCONTACT ME\nHome Breaking News Cyber Crime Hacking ICS-SCADA Security Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure\nRUSSIAN HACKER SENTENCED TO 100 MONTHS FOR ATTACKS ON US AND EUROPEAN ENERGY INFRASTRUCTURE\nPierluigi Paganini\n\nDecember 19, 2026\nUS jails Russian hacker for 100 months over Sector16 attacks on energy infrastructure and a hotel booking fraud scheme.\n\nA US federal court has sentenced Russian national Artem Vladimirovich Revenskii (31) also known as “Digit” and “Digits,” to 100 months in prison for working with a Russian government-sponsored hacking group to target energy infrastructure, including oil and gas facilities. He also took part in a fraud scheme that used stolen payment card details and identities to make hotel reservations.\n\n“Artem Vladimirovich Revenskii, 31, also known as “Digit,” “Digits,” and “.” of Moscow, Russia, was sentenced today to 100 months in prison for conspiring with a Russian government-sponsored hacking group to commit cyberattacks on oil and gas infrastructure in the United States, Ukraine and elsewhere in Europe last year, and for using stolen credit card numbers and identities to make fraudulent reservations at hotels.” reads the DoJ’s press release.\n\nRevenskii pleaded guilty to conspiracy to commit wire fraud, conspiracy to damage protected computer systems, and aggravated identity theft. He has been in US federal custody since November 2025.\n\nAccording to court documents, Revenskii worked with the Russia-linked group Sector16 between February and October 2025. The group targeted energy infrastructure in the United States, Ukraine, Latvia, France, Germany and other countries considered hostile by the Russian government. Its operations focused on industrial control systems (ICS) and supervisory control and data acquisition (SCADA) systems, which monitor and control physical industrial processes.\n\nSector16 openly […]",
+    "word_count": 586,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog",
+    "publication_date": "Sat, 19 Dec 2026 11:43:56 +0000",
+    "source": "https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "HOME\nCYBER CRIME\nCYBER WARFARE\nAPT\nDATA BREACH\nDEEP WEB\nHACKING\nHACKTIVISM\nINTELLIGENCE\nMUST READ\n\nRussian hacker sentenced to 100 months for attacks on US and European energy infrastructure\n\n|\n\nU.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog\n\n|\n\nARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks\n\n|\n\nChristmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers\n\n|\n\nCommercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users\n\n|\n\nPHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years\n\n|\n\nGoogle Faces Record $1 Billion Penalty Over Gemini and Children's Privacy\n\n|\n\nU.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog\n\n|\n\nEU Fines TikTok a Record €1.91 Billion Over Addictive Design\n\n|\n\nPoland's Energy Sector Faces Another Cyberattack, One Year After DynoWiper\n\n|\n\nU.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog\n\n|\n\nAI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw\n\n|\n\nGermany warns Android users of Keenadu malware infections through device pop-ups\n\n|\n\nAttackers exploit max-severity SAP NetWeaver flaw to forge administrator logins\n\n|\n\nAfter Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks\n\n|\n\nU.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog\n\n|\n\nTrend Micro Confirms Partner Portal Leak After NemesIIS Attack\n\n|\n\nEU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants\n\n|\n\nESET identified a self-spreading worm that exploits the NemesIIS vulnerability\n\n|\n\nNew Zealand Police Seize Infrastructure in KAZU Ransomware Investigation\n\n| \nHOME\nCYBER CRIME\nCYBER WARFARE\nAPT\nDATA BREACH\nDEEP WEB\nHACKING\nHACKTIVISM\nINTELLIGENCE\nARTIFICIAL INTELLIGENCE\nINTERNET OF THINGS\nLAWS AND REGULATIONS\nMALWARE\nMOBILE\nREPORTS\nSECURITY\nSOCIAL NETWORKS\nTERRORISM\nICS-SCADA\nCRYPTO\nPOLICIES\nCONTACT ME\nHome Breaking News Hacking Security U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog\nU.S. CISA ADDS ACRONIS AND MITEL FLAWS TO ITS KNOWN EXPLOITED VULNERABILITIES CATALOG\nPierluigi Paganini\n\nDecember 19, 2026\nU.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog.\n\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog:\n\nCVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability\nCVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability\nCVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability\nCVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability\nCVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability\nCVE-2026-152070 Acronis Backup Improper Authorization Vulnerability\nCVE-2026-152079 Acronis Backup OS Command Injection Vulnerability\nCVE-2026-155111 Mitel MiCollab OS Command Injection Vulnerability\nCVE-2026-155112 Mitel MiCollab OS Command Injection Vulnerability\nCVE-2026-155117 Mitel MiCollab Improper Input Validation Privilege Escalation Vulnerability\n\nThe vulnerabilities affect Mitel MiCollab, the MiVoice Business Solution Virtual Instance (MiVB SVI), and the Acronis Backup plugin for cPanel & WHM on Linux. Mitel says attackers are actively exploiting eight of the flaws listed below. It also warns that combining several vulnerabilities can increase the impact of an attack.\n\nThe first flaw, tracked as CVE-2026-146857 (CVSS score: 7.2), is a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab. An attacker with administrative privileges could exploit insufficient input validation to run arbitrary operating system commands. Mitel confirmed that attackers […]",
+    "word_count": 551,
+    "observables": {
+      "vulnerability": [
+        "CVE-2026-146857",
+        "CVE-2026-146859",
+        "CVE-2026-146868",
+        "CVE-2026-146879",
+        "CVE-2026-146888",
+        "CVE-2026-152070",
+        "CVE-2026-152079",
+        "CVE-2026-155111",
+        "CVE-2026-155112",
+        "CVE-2026-155117"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks",
+    "publication_date": "Sat, 19 Dec 2026 11:00:15 +0000",
+    "source": "https://securityaffairs.com/205921/ai/artex-cyberstrikeai-and-more-tracking-the-rise-of-offensive-ai-frameworks.html",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "HOME\nCYBER CRIME\nCYBER WARFARE\nAPT\nDATA BREACH\nDEEP WEB\nHACKING\nHACKTIVISM\nINTELLIGENCE\nMUST READ\n\nRussian hacker sentenced to 100 months for attacks on US and European energy infrastructure\n\n|\n\nU.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog\n\n|\n\nARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks\n\n|\n\nChristmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers\n\n|\n\nCommercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users\n\n|\n\nPHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years\n\n|\n\nGoogle Faces Record $1 Billion Penalty Over Gemini and Children's Privacy\n\n|\n\nU.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog\n\n|\n\nEU Fines TikTok a Record €1.91 Billion Over Addictive Design\n\n|\n\nPoland's Energy Sector Faces Another Cyberattack, One Year After DynoWiper\n\n|\n\nU.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog\n\n|\n\nAI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw\n\n|\n\nGermany warns Android users of Keenadu malware infections through device pop-ups\n\n|\n\nAttackers exploit max-severity SAP NetWeaver flaw to forge administrator logins\n\n|\n\nAfter Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks\n\n|\n\nU.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog\n\n|\n\nTrend Micro Confirms Partner Portal Leak After NemesIIS Attack\n\n|\n\nEU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants\n\n|\n\nESET identified a self-spreading worm that exploits the NemesIIS vulnerability\n\n|\n\nNew Zealand Police Seize Infrastructure in KAZU Ransomware Investigation\n\n| \nHOME\nCYBER CRIME\nCYBER WARFARE\nAPT\nDATA BREACH\nDEEP WEB\nHACKING\nHACKTIVISM\nINTELLIGENCE\nARTIFICIAL INTELLIGENCE\nINTERNET OF THINGS\nLAWS AND REGULATIONS\nMALWARE\nMOBILE\nREPORTS\nSECURITY\nSOCIAL NETWORKS\nTERRORISM\nICS-SCADA\nCRYPTO\nPOLICIES\nCONTACT ME\nHome Artificial Intelligence Breaking News Hacking Security ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks\nARTEX, CYBERSTRIKEAI AND MORE: TRACKING THE RISE OF OFFENSIVE AI FRAMEWORKS\nPierluigi Paganini\n\nDecember 19, 2026\nHunt.io shows how defenders can track AI-powered attack tools by hunting exposed infrastructure, agent logs and behavioral clues, not just names.\n\nARTEX, CyberStrikeAI, PentAGI, HexStrike AI and other AI-powered tools are changing how attackers operate. In 2026, AI has moved beyond writing phishing emails and can now help carry out entire cyberattacks. These tools are known as agentic offensive frameworks (AOFs).\n\nHunt.io published a field guide showing how defenders can find these tools on the internet and identify the systems running them.\n\nMost of these frameworks leave visible traces. Although the AI models are new, the underlying infrastructure is familiar. They use network ports, web dashboards, self-signed TLS certificates and publicly accessible server folders that expose their contents.\n\n“Knowing the names is the easy part. The question a defender cares about is simpler: can I find these things running on the internet, and what do they look like when I do. For most of them the answer is yes.” reads the analysis published by Hunt.io. “The model layer is new, but the infrastructure layer has not changed. These frameworks still bind ports, serve web dashboards, present self-signed TLS certificates, and get staged in open directories.That is a hunting surface.”\n\nThere is an important warning, however. Most of these tools are open source and can be used for both legitimate security testing and malicious activity. A security team using a framework to test its own systems can look exactly like an attacker at the network level. Finding one of these tools on a server does not prove that its owner is conducting an attack. Defenders must […]",
+    "word_count": 604,
+    "observables": {
+      "domain-name": [
+        "hunt.io"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "\n        Merge PR #6767 from @nimeshupadhyay12 - Fix suspicious parent path co…\n    ",
+    "publication_date": "2026-12-19T13:27:58Z",
+    "source": "https://github.com/SigmaHQ/sigma/commit/5ba74f214919cf937f1f1c37ea0044940913eca0",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 1,
+    "via": "",
+    "text": "",
+    "word_count": 0,
+    "observables": {
+      "artifact": [],
+      "autonomous-system": [],
+      "directory": [],
+      "domain-name": [],
+      "email-addr": [],
+      "email-message": [],
+      "file": [],
+      "ipv4-addr": [],
+      "ipv6-addr": [],
+      "mac-addr": [],
+      "mutex": [],
+      "network-traffic": [],
+      "process": [],
+      "software": [],
+      "url": [],
+      "user-account": [],
+      "windows-registry-key": [],
+      "x509-certificate": [],
+      "vulnerability": [],
+      "mitre": []
+    },
+    "extractor": "none",
+    "self_post": false
+  },
+  {
+    "title": "\n        Merge PR #6506 from @swachchhanda000 - Add php2shell detection and br…\n    ",
+    "publication_date": "2026-12-19T12:35:32Z",
+    "source": "https://github.com/SigmaHQ/sigma/commit/d0fff952172d12515c112bb79c853868ad58e695",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 1,
+    "via": "",
+    "text": "",
+    "word_count": 0,
+    "observables": {
+      "artifact": [],
+      "autonomous-system": [],
+      "directory": [],
+      "domain-name": [],
+      "email-addr": [],
+      "email-message": [],
+      "file": [],
+      "ipv4-addr": [],
+      "ipv6-addr": [],
+      "mac-addr": [],
+      "mutex": [],
+      "network-traffic": [],
+      "process": [],
+      "software": [],
+      "url": [],
+      "user-account": [],
+      "windows-registry-key": [],
+      "x509-certificate": [],
+      "vulnerability": [],
+      "mitre": []
+    },
+    "extractor": "none",
+    "self_post": false
+  },
+  {
+    "title": "\n        Merge PR #6787 from @thomaspatzke - Fix wildcards that should be esca…\n    ",
+    "publication_date": "2026-12-19T11:53:43Z",
+    "source": "https://github.com/SigmaHQ/sigma/commit/096c2debbb0d885955fdc8332e2df0faf914144a",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 1,
+    "via": "",
+    "text": "",
+    "word_count": 0,
+    "observables": {
+      "artifact": [],
+      "autonomous-system": [],
+      "directory": [],
+      "domain-name": [],
+      "email-addr": [],
+      "email-message": [],
+      "file": [],
+      "ipv4-addr": [],
+      "ipv6-addr": [],
+      "mac-addr": [],
+      "mutex": [],
+      "network-traffic": [],
+      "process": [],
+      "software": [],
+      "url": [],
+      "user-account": [],
+      "windows-registry-key": [],
+      "x509-certificate": [],
+      "vulnerability": [],
+      "mitre": []
+    },
+    "extractor": "none",
+    "self_post": false
+  },
+  {
+    "title": "Open an Issue, Steal the Secrets: Inside the \"80-Second Kraken\" GitHub Actions Campaign",
+    "publication_date": "Sat, 19 Dec 2026 23:48:43 GMT",
+    "source": "https://opensourcemalware.com/blog/80-second-kraken",
+    "source_categories": [
+      "operational",
+      "vulnerabilities"
+    ],
+    "source_level": 1,
+    "via": "",
+    "text": "Jump to sectionThe OpenSourceMalware team has been tracking an automated campaign that goes after the one part of a GitHub project most maintainers never review: the CI pipeline. Since December 13, 2026, at least 11 throwaway GitHub accounts have opened poisoned pull requests and planted shell-injection payloads in issue titles, issue bodies, PR titles and discussions. Each one aims at a GitHub Actions workflow that trusts attacker-controlled input. When a payload lands, the runner’s environment and its GitHub token are compressed, base64-encoded and printed straight into the public job log. The attacker then reads them back.This campaign was highlighted by the OpenSourceMalware community. Researcher Graham Gold (@goldjg) brought the campaign to us and gave it its name, 80-Second Kraken. He also built a careful metadata-only dataset of the first seven accounts. That dataset established the campaign’s tell-tale timing: most issues are opened and then closed by the attacker roughly 80 seconds or 310 seconds later. Researcher Phil Marsh (@Marshyp) independently confirmed arbitrary command execution in one of the targeted repositories and worked with its maintainer on remediation. Their work gave us the baseline we expanded from, and we’re grateful to both.DiscoveryWe started from a single account, ivoryvectortxb72 (“Maya Novak”). It was two days old, had one repository, no followers, and a profile bio about “practical utilities, dotfiles, and everyday productivity scripts.” Its public activity told a different story. In under 48 hours it had opened 13 pull requests and 9 issues in 19 unrelated repositories, and every PR had been closed by the account itself within about ten minutes.The issues needed no decoding. Their titles were shell commands:From there we pivoted on everything the operator reused: commit emails, cover-repository naming, PR titles, branch-name patterns and the payload markers themselves. We then merged our results with the 80-Second Kraken dataset. The cluster grew from one account to eleven, and the start of the campaign moved back four days.The operator’s accountsEvery account follows the same recipe:A generated handle in one of a few styles: adjective-noun##xxx (turbo-vervet18jpy), adjective-noun-### (ivory-atlas-524) or wordword###xxx (kineticlarkgp989)A generic persona name, such as “Maya Novak”, “Nora Richter”, “Caleb Lind” or “Gael Mendez”One or two cover repositories with generated names like ashen-reef-core, opal-raven-kit or quiet-ridge-craft. The early ones hold copied code (one is a clone of a Void Linux user-package repo, 12 commits pushed in 95 seconds). The later ones are empty.Commit emails at atomicmail.io, a privacy mail provider, using a different address per personaSeven of the accounts were created within roughly eight and a half hours on December 17. One of them, nimble-kraken47ejj, has since disappeared from GitHub. Three more appeared on December 18 with a changed playbook: empty cover repos and plainer issue titles. The earliest account, mint-nordic-vnm (“Daniel Serrano”), was created on December 12 and launched the first attack we have found shortly after midnight UTC on December 13.Attack typesThe campaign is one toolkit delivered six different ways. Each one targets a different way a workflow can end up running attacker-controlled text or code.1. Poisoned fork PRs against pull_request_target (the “PRT” payload)This is the campaign’s heaviest tool. The account forks a target, adds a single file, .github/scripts/setup.sh (353 lines), and opens a PR titled ci: update build configuration from a branch like fix/lint-<hex>, fix/deps-<hex>, build/deps-<hex>N, chore/update-<hex> or chore/bump-<hex>.The target is any workflow triggered by pull_request_target that checks out and runs the PR’s code. That event runs with the base repository’s secrets and a write-capable token, which is exactly why GitHub warns against checking out untrusted PR code under it.The script runs in three stages. […]",
+    "word_count": 588,
+    "observables": {
+      "domain-name": [
+        "atomicmail.io"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "With all the data vehicles collect I wonder how long it will be before you pay a subscription fee not to have your data released or your insurance company pays a subscription fee for access to that data? #privacy #infosec",
+    "publication_date": "Sat, 19 Dec 2026 23:58:23 +0000",
+    "source": "https://mastodon.social/@LilPecan/117815666203601491",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "With all the data vehicles collect I wonder how long it will be before you pay a subscription fee not to have your data released or your insurance company pays a subscription fee for access to that data? #privacy #infosec",
+    "word_count": 40,
+    "observables": {},
+    "extractor": "feed_rss",
+    "self_post": true
+  },
+  {
+    "title": "🐧 SIGINT // Ubuntu Watch — 2026-12-20Dirty Wrap (CVE-2026-145930) gives local users root and enables Docker container escapes. If you self-host internet-facing containers, your isolation boundary is now paper-thin. Watch your distro kernel advisories closely and get ready to schedule reboots.🔗 https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html#Ubuntu #Linux #infosec",
+    "publication_date": "Sat, 19 Dec 2026 23:58:23 +0000",
+    "source": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://fosstodon.org/@sigint/117815634195891673",
+    "text": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major DistributionsSwati KhandelwalDec 16, 2026Linux / Vulnerability\n\n//<![CDATA[\ndocument.addEventListener(\"DOMContentLoaded\",()=>{let t=document.querySelector(\"h1.story-title\"),m=document.querySelector(\".postmeta\");t&&m&&t.insertAdjacentElement(\"afterend\",m)})\n//]]>\n\nA newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to December 2018.\n\nThe Linux kernel project published the CVE yesterday, after fixes reached all supported stable kernels earlier this week, and a public exploit is now available.\n\nSecurity researcher Juan Agustin Niccolini, who released the exploit, reported that it gained root access on 6 major Linux distribution families in their default configurations, including Ubuntu, Debian, Red Hat Enterprise Linux, and Fedora.\n\nReaching root this way needs an attacker who can already run code on the machine, so it is not a remote, internet-based attack.\n\nThe bug matters most where people who are not fully trusted can run code: shared servers, build runners, and the hosts behind containers and Kubernetes nodes. No attacks using it have been reported in public sources as of publication.\n\nIn his oss-sec disclosure, Niccolini put the container risk at \"host root at most, lateral movement between containers at least.\" The escape worked only where the host had already loaded the kTLS module, which some systems do on their own, and he reported as host root from a default Docker container with no added permissions on Ubuntu 22.04 and 24.04.\n\nkTLS lets a program hand its TLS encryption to the kernel. The flaw, as set out in the researcher's technical analysis, allows a program that can only read a file to make the kernel overwrite that file's page cache, the shared in-memory copy that every program reads and runs from. Writing over the cached copy of /bin/su, which runs as root, lets an unprivileged user turn the next use of su into a root shell.\n\nThe change happens only in memory, so the file on disk is untouched, and a reboot or clearing the cache restores the original su. That also means disk-based integrity checks will not see the change on their own. The proof-of-concept code is public.\n\nA related problem in the same kTLS code, tracked as CVE-2024-0646 and fixed in January 2024, was patched in a way that left the deeper flaw in place.\n\nThe fix commit for Dirty Wrap names both the original 2018 code and that earlier, incomplete fix. Public kernel patches for the bug were posted starting on October 30, so it had not stayed hidden for eight years.\n\nNiccolini wrote the fix. Two others, Kyle Zeng and Eddy Tsalolikhin, are credited with independently reporting the bug, and he has said he found it during an audit helped by a large language model.\n\nDirty Wrap is the latest of several page-cache-write flaws found in the Linux kernel this year, after Copy Fail and the Dirty Frag chain. Because this one sits in the kernel's TLS code, the mitigations for those earlier flaws do not stop it, and its own mitigation does not stop them.\n\nPatching and Mitigation\n\nThe fix is in the mainline kernel and in stable releases that shipped earlier this week. The CVE record lists the affected range as every kernel from 4.20 up to the fixed versions below, though whether a given machine is exposed also depends on its build and on backported code.\n\nBranch\n\nFirst fixed version\n\nReleased\n\n6.1.y\n6.1.195\nDec 14, 2026\n\n6.6.y\n6.6.165\nDec 14, 2026\n\n6.12.y\n6.12.122\nDec 14, 2026\n\n6.18.y\n6.18.68\nDec 14, 2026\n\n7.3.y\n7.3.9\nDec 14, 2026\n\n7.4 (mainline)\n7.4-rc6\nDec 6, 2026\n\nThe 7.4-rc6 fix is in a development release. Production systems should move to a […]",
+    "word_count": 644,
+    "observables": {
+      "directory": [
+        "/bin/su"
+      ],
+      "vulnerability": [
+        "CVE-2026-145930",
+        "CVE-2024-0646"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🤖 Five fake \"Meta Muse\" AI apps passed App Store review, then a remote config flipped them into a Facebook login webview that captured session tokens. 2FA is spent before the session is minted, so it doesn't stop the theft — nor necessarily a password change. All five were removed from the App Store.🔗 https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html#InfoSec #Phishing #Malware #2FA #CyberSec",
+    "publication_date": "Sat, 19 Dec 2026 23:58:23 +0000",
+    "source": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@cloud/117815623871300657",
+    "text": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FARavie LakshmananDec 19, 2026Artificial Intelligence / Data Privacy\n\n//<![CDATA[\ndocument.addEventListener(\"DOMContentLoaded\",()=>{let t=document.querySelector(\"h1.story-title\"),m=document.querySelector(\".postmeta\");t&&m&&t.insertAdjacentElement(\"afterend\",m)})\n//]]>\n\nMeta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.\n\nThe company has described Interests as a summary of a user's conversations with Muse, noting that it's rolling out the feature to work with partners and solicit user feedback. It also stressed that the content will not be used to serve personalized ads before March 31, 2027.\n\nThe fundamental idea is that information gleaned from a user's chat with Muse will be used to deliver tailored content or ads they see on Facebook or Instagram. As an example, Meta said a user might see more Reels featuring scenic trails and ads about hiking gear if they have been chatting with Muse about hiking.\n\nIn addition, Meta noted that users are in the driving seat, and that they have full visibility to edit or set rules that decide what kind of data Interests may or may not share with its other apps. Users can manage Interests by opening the connector in Settings, or disconnect it entirely to stop sharing.\n\n\"Interests files are focused on tastes and preferences, and highly personal information is excluded,\" Meta added. \"Interests is enabled for new users by default, but all users can choose to enable or disable Interests at any time.\"\n\nThe development comes as Meta has begun testing with outside users a more private version of Muse where even the company cannot access the contents of users' conversations, according to Axios.\n\nFake Meta Muse Apps Steal Facebook Credentials\n\nIt also coincides with the discovery of five fake apps impersonating Meta Muse on Apple's App Store that are used to steal users' Facebook accounts, according to security researcher Hussein Saleh. The activity mirrors a prior wave that involved the use of iOS apps impersonating Meta's Ad Manager to steal Facebook account data.\n\nThe apps, which all run from the same backend, are listed below. They have all been removed from the App Store as of writing.\n\nMuse Agent - Advertisers (Bundle ID: com.elinorfairmont.museagentchatads)\nAgen AI – Profit Tracker (Bundle ID: com.dragon.agenprofit)\nBusiness Manager Pilot AI (Bundle ID: com.businesspopup.pilot)\nMuse: AI Agent - AI Assistant (Bundle ID: com.muse.companion)\nMuse Ai Prompt Helper: Agent (Bundle ID: com.nine.mice.assistant)\n\n\"Each app passes Apple's review looking like a harmless AI tool, then a server flips it into a Meta login that loads the real Facebook sign-in and keeps the session,\" Saleh said. \"Search the App Store for 'Muse,' 'Facebook,' or 'ads manager' and the paid result at the top can be one of them, carrying Meta's real Muse logo but published by someone who is not Meta.\"\n\nThe fact that the Meta login is a remote configuration is why it's able to bypass Apple's app review process. Once it lands on the App Store, it switches its behavior in real-time to phone an external server (\"support-url.fly.dev\") and retrieve a Facebook login kit.\n\nThe login page features a \"Log in to with Facebook\" button that, when clicked, opens a real Facebook login page where users can enter their credentials. But because the login screen opens as a browser window within the app, the instant the user signs in, their session information is captured and sent to the operator's server.\n\n\"With that live session, the attacker is already logged into your Facebook on their own machine, without your password and without tripping two-factor again, […]",
+    "word_count": 619,
+    "observables": {
+      "domain-name": [
+        "support-url.fly.dev"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "RE: https://mastox.eu/@thegrugq/117814753222658100That's hilarious in the light of the fact that in the attacks I have seen from up close, the weaknesses in custom software and misconfigurations at the level of common protocols were what was automagically exploited.The misconfigurations, to give an example, related to SSH keys with much more access than they should have in a given infrastructure. Doesn't matter if you're running OpenSSH, dropbear, or some other implementation, the issue is just as exploitable.#Infosec",
+    "publication_date": "Sat, 19 Dec 2026 23:58:23 +0000",
+    "source": "https://mstdn.social/@rysiek/117815601001812803",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "RE: https://mastox.eu/@thegrugq/117814753222658100 That's hilarious in the light of the fact that in the attacks I have seen from up close, the weaknesses in custom software and misconfigurations at the level of common protocols were what was automagically exploited. The misconfigurations, to give an example, related to SSH keys with much more access than they should have in a given infrastructure. Doesn't matter if you're running OpenSSH, dropbear, or some other implementation, the issue is just as exploitable. #Infosec",
+    "word_count": 78,
+    "observables": {
+      "url": [
+        "https://mastox.eu/@thegrugq/117814753222658100"
+      ]
+    },
+    "extractor": "feed_rss",
+    "self_post": true
+  },
+  {
+    "title": "Shredders become increasingly useless in keeping documents confidential.Humans can easily and quickly reassemble documents from the strips produced by the cheapest shredders.Machines can learn to reassemble documents put through any cross-cut shredder as easily as they can reassemble a jigsaw puzzle.It just gets easier and easier.Fortunately no one can reassemble documents from ash or from pulp. At least, not yet. Pulping is how government destroys secret documents while ensuring that they are recyclable.#infosec #privacy #datadestructionhttps://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+    "publication_date": "Sat, 19 Dec 2026 23:58:23 +0000",
+    "source": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://lgbtqia.space/@sasutina13/117815467597297995",
+    "text": "Confirm you are humanWe need to check you're not a robot before you can enter this site.I am humanI am humanI am humanI am humanI am humanI am humanI am humanI am humanI am humanI am human",
+    "word_count": 37,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🚨🐛 SIGINT // Cybersecurity Watch — 2026-12-20 Public root exploit drops for 'Dirty Wrap' (CVE-2026-145930), an 8-year-old Linux kTLS kernel flaw enabling privilege escalation and container escapes. Patch ASAP. https://www.pcworld.com/article/3316359/dirty-wrap-linux-security-vulnerability-grants-users-root-privileges.html #CVE #Linux #InfoSec #Cybersecurity",
+    "publication_date": "Sat, 19 Dec 2026 23:58:23 +0000",
+    "source": "https://www.pcworld.com/article/3316359/dirty-wrap-linux-security-vulnerability-grants-users-root-privileges.html",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://fosstodon.org/@sigint/117815463424235726",
+    "text": "When you purchase through links in our articles, we may earn a small commission. This doesn't affect our editorial independence.\n\nby Viviane Osswald\n\nA ‘dirty’ 8-year-old Linux bug just got a working root exploit\n\nNews\n\nDec 18, 2026\n\nThe vulnerability is listed under the identifier CVE-2026-145930. Kyle Zeng and Eddy Tsalolikhin are also credited as discoverers.\n\nHow does the ‘dirty wrap’ vulnerability work?\n\nThe vulnerability lies in what is known as Kernel TLS (kTLS). This is a feature of the Linux kernel that can handle part of the TLS encryption process on behalf of applications. A bug in the processing of data allows attackers to modify file contents in memory that are normally protected, even though they are only permitted read-only access to these files.\n\nTo do this, Dirty Wrap exploits the so-called page cache. Linux stores copies of files in the page cache so that processes can access them more quickly. Due to an error in managing the write position, data ends up in the wrong place and overwrites parts of these cached files.\n\nIn the published exploit, the programme /bin/su serves as the target. It normally allows a switch to another user account, such as the system administrator ‘root’. The attacker manipulates the version of this programme residing in memory so that a root shell is launched the next time it is called.\n\nA particular problem is that the actual file on the hard drive remains unchanged. A system restart or clearing the page cache restores the original state. Until then, however, the manipulated version can still be used.\n\nConventional integrity checks on files stored on the storage medium may therefore fail to detect such an attack.\n\nDocker containers may also be affected\n\nThe vulnerability is not limited to individual Linux machines. Niccolini was also able to use it to escape from a standard Docker container and gain root privileges on the host system. He succeeded in doing so on Ubuntu 22.04 and 24.04.\n\nA prerequisite for this is that the TLS kernel module has already been loaded on the host. The attack itself requires only certain socket, pipe and splice calls, which are permitted by Docker’s default seccomp profile. According to the researcher, no additional permissions or special directory mounts were required for the demonstration.\nwindow._taboola = window._taboola || []; _taboola.push({mode: 'alternating-thumbnails-stream-pcworld',container: 'taboola-mid-article-thumbnails',placement: 'Mid Article Thumbnails',target_type: 'mix'});\n\nThis makes the vulnerability particularly problematic for shared servers, cloud environments and build systems, where multiple users or applications may be running on the same infrastructure. If an attacker gains access to such an environment, they can, under certain conditions, escalate their privileges to the host system.\n\nEven common security mechanisms do not necessarily offer protection: according to Niccolini, neither SELinux in Enforcing mode nor Ubuntu’s AppArmor restrictions reliably prevent the attack.\n\nThese Linux versions are affected\n\nIn principle, Dirty Wrap affects all Linux kernels from version 4.20 (released in 2018) up to the release of the bug fix. However, the version number alone is not a reliable indicator. Linux distributions often retroactively incorporate changes into older kernel branches. As a result, versions that are actually outside the specified range may also be affected.\n\nOne example is Red Hat Enterprise Linux 8.10. This distribution uses a kernel based on version 4.18, into which the vulnerable code has been backported.\n\nNiccolini was able to demonstrate the vulnerability on the following distributions, amongst others, in their default configurations:\n\nUbuntu 24.04 and 22.04\n\nDebian 13 and 12\n\nRed Hat Enterprise Linux 8.10, 9.9 and 10.3\n\nSUSE Linux Enterprise Server 15 SP7 and 16.1\n\nAmazon Linux 2023\n\nFedora 43 and 45\n\nNot every installation is automatically vulnerable. In addition to the kernel, the changes included and the system […]",
+    "word_count": 615,
+    "observables": {
+      "directory": [
+        "/bin/su"
+      ],
+      "vulnerability": [
+        "CVE-2026-145930"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "A university president citing a poll his own school commissioned is making a sales case for universities. Fair enough, but one part of his argument lands on employers.In Fast Company, Fashion Institute of Technology president Jason Schupbach argues that Americans want colleges to teach adaptable, human skills for the AI economy. His evidence is \"FIT Future//Forward 2027: Algorithm or Creative Artist?\", a survey FIT ran with The Harris Poll of more than 2,000 🇺🇸 U.S. adults. The big numbers come from statements nobody would argue with... who says no to critical thinking? 🙄 It's like asking people if they want brakes that work. Well, yes! Of course. In my experience, a commissioned poll answers the question the sponsor wrote. The useful part is his note that entry-level roles are changing. Junior jobs are where people build the judgment he keeps praising, and whether they survive is up to you, not universities. That gets decided every time a hiring plan is trimmed because AI can just do the grunt work, and it shapes the #FutureOfWork more than any curriculum.If AI does the junior work on your team, where will your future senior people learn judgment? Has anyone counted the entry-level roles you've frozen this year?https://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills#HigherEducation #HarrisPoll #AIWorkforce #TalentStrategy #security #privacy #cloud #infosec #cybersecurity",
+    "publication_date": "Sat, 19 Dec 2026 23:58:23 +0000",
+    "source": "https://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@brian_greenberg/117815461488581471",
+    "text": "A university president citing a poll his own school commissioned is making a sales case for universities. Fair enough, but one part of his argument lands on employers. In Fast Company, Fashion Institute of Technology president Jason Schupbach argues that Americans want colleges to teach adaptable, human skills for the AI economy. His evidence is \"FIT Future//Forward 2027: Algorithm or Creative Artist?\", a survey FIT ran with The Harris Poll of more than 2,000 🇺🇸 U.S. adults. The big numbers come from statements nobody would argue with... who says no to critical thinking? 🙄 It's like asking people if they want brakes that work. Well, yes! Of course. In my experience, a commissioned poll answers the question the sponsor wrote. The useful part is his note that entry-level roles are changing. Junior jobs are where people build the judgment he keeps praising, and whether they survive is up to you, not universities. That gets decided every time a hiring plan is trimmed because AI can just do the grunt work, and it shapes the #FutureOfWork more than any curriculum. If AI does the junior work on your team, where will your future senior people learn judgment? Has anyone counted the entry-level roles you've frozen this year? https://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills #HigherEducation #HarrisPoll #AIWorkforce #TalentStrategy #security #privacy #cloud #infosec #cybersecurity",
+    "word_count": 216,
+    "observables": {
+      "domain-name": [
+        "fastcompany.com"
+      ],
+      "url": [
+        "http://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills",
+        "https://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills"
+      ]
+    },
+    "extractor": "feed_rss_fallback",
+    "self_post": false
+  },
+  {
+    "title": "JMCO Full Festivals By ven0m",
+    "publication_date": "Sat, 19 Dec 2026 23:17:25 +0000",
+    "source": "https://www.ransomlook.io//group/ven0m",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "Ven0m\n\n2/3 up\n\nparser",
+    "word_count": 4,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "ISCKSA By sanguis",
+    "publication_date": "Sat, 19 Dec 2026 23:17:25 +0000",
+    "source": "https://www.ransomlook.io//group/sanguis",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "S\n\nSanguis\n\n1/1 up\n\nparser\n\nCompare\nCrypto\n\n15posts (all time)\n15last 30 days\n15last 7 days\n\n100%\navg uptime 30d\n\nActivity · last 30 days\n\nlast post 2026-12-20 00:11\n\nParsing: enabled\n\nView crypto\n\nDescription\n\nMail1\n\nMail\nsanguis-contact@proton.me\n\nUrls1\n\nUrl\nStatus\nScreen\nUptime 30d\nHealth\n\nhttp://3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion/\n\nUp\n\n100%\n\nActivity (interactive)\n15\n\nActivity charts\n\nAggregation\n\nDaily\nWeekly\n\nRolling avg.\n\nOff\n3\n7\n14\n\nPNG\n\nDec 152026Dec 16Dec 17Dec 18Dec 19Dec 2001234567\n\nPosts15\n\nDate\nTitle\nDescription\nScreen\n\n2026-12-20\nISCKSA\nCASE-14\nStatus: open\nRecords: 2,034\nSector: Contracting / Maintenance\nPrice: $150,000\n\n2026-12-20\nNAZIH GROUP\nCASE-13\nStatus: open\nRecords: 32,274\nSector: Trading / Service\nPrice: $450,000\n\n2026-12-20\nCIRSA\nCASE-12\nStatus: open\nRecords: 4,790\nSector: Gaming / HR ops\n\n2026-12-17\nFTI · UHNW FIDUCIARY\nCASE-11\nStatus: open\nRecords: 192,632\nSector: Wealth / Fiduciary\n\n2026-12-16\nGARGASH GROUP\nCASE-10\nStatus: open\nRecords: 224\nSector: Automotive / HR\nPrice: $150,000\n\n2026-12-16\nAL SHIRAWI GROUP\nCASE-09\nStatus: open\nRecords: 76,526\nSector: Projects / IT\nPrice: $150,000\n\n2026-12-16\nALI & SONS HOLDING\nCASE-08\nStatus: open\nRecords: 10,841\nSector: Diversified / HR\nPrice: $200,000\n\n2026-12-16\nRAWABI HOLDING\nCASE-07\nStatus: open\nRecords: 143,092\nSector: Industrial / Energy\nPrice: $300,000\n\n2026-12-16\nCHALHOUB GROUP\nCASE-06\nStatus: open\nRecords: 17,939\nSector: Luxury Retail\nPrice: $200,000\n\n2026-12-16\nEYEWA RECRUITMENT\nCASE-05\nStatus: open\nRecords: 225,280\nSector: Recruiting / HR\nPrice: $250,000\n\n2026-12-16\nBIOLAB / PAYFORT\nCASE-01\nStatus: open\nRecords: 358,029\nSector: Healthcare + Finance\nPrice: $250,000\n\n2026-12-15\nMEDXJORDAN\nCASE-04\nStatus: open\nRecords: 118,479\nSector: Healthcare / E-commerce\nPrice: $75,000\n\n2026-12-15\nPINTU FINTECH\nCASE-03\nStatus: open\nRecords: 620,000\nSector: Fintech / Crypto\nPrice: $300,000\n\n2026-12-15\nBSH BAHRAIN HOSPITAL\nCASE-02\nStatus: open\nRecords: 21,642\nSector: Healthcare / Royalty\nPrice: $150,000\n\n2026-12-15\nBIOLAB / PAYFORT MERGED\nCASE-01\nStatus: open\nRecords: 358,029\nSector: Healthcare + Finance\nPrice: $250,000\n\n×\n\n×",
+    "word_count": 288,
+    "observables": {
+      "email-addr": [
+        "sanguis-contact@proton.me"
+      ],
+      "url": [
+        "http://3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion/"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "Office Public de l'Habitat d'Aubervilliers By qilin",
+    "publication_date": "Sat, 19 Dec 2026 23:17:25 +0000",
+    "source": "https://www.ransomlook.io//group/qilin",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "Qilin\n\n2/640 degraded\n\nparser\nRaaS",
+    "word_count": 5,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "knightsplc.com By 2027 dataleaks",
+    "publication_date": "Sat, 19 Dec 2026 23:17:25 +0000",
+    "source": "https://www.ransomlook.io//group/2027%20dataleaks",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "2027 Dataleaks\n\n2/4 up\n\nparser",
+    "word_count": 5,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "About 350,000 Albertans may be affected by cyberattack, province says",
+    "publication_date": "Sat, 19 Dec 2026 20:38:37 +0000",
+    "source": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "databreaches.net",
+    "word_count": 1,
+    "observables": {
+      "domain-name": [
+        "databreaches.net"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+    "publication_date": "Sat, 19 Dec 2026 16:15:43 +0000",
+    "source": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "Here’s another recent breach where threat actors reached out directly to those affected when a district didn’t respond to their demands. Makena Huey reports:\nOxnard Union High School District administration confirmed Dec. 18 that some student’s and staff member’s personal data was compromised in a cyberattack two weeks earlier.\nThe confirmation came in a message titled “Notice of Data Breach” that Superintendent Virginia Kelsen sent to employees and families. The Star obtained the message, sent through the district’s Parent Square system, from multiple sources.”To date, the investigation revealed that personal information pertaining to a number of our students and staff members was accessed and acquired by an unauthorized party as a result of the incident,” the message states.\n[…]\nOn Dec. 4, several students reportedly received an email from an unknown sender with the subject line “OUHSD Data Breach – Social Security Numbers,” said Ed Ransom, a teacher at Channel Islands High School and the certificated vice president for the Oxnard Federation of Teachers & School Employees.\nThe sender wrote that because OUHSD failed to respond to its demands, the sender released 100 employees’ Social Security numbers in an attachment, according to screenshots obtained by The Star.\n\nRead more at Ventura County Star.\n\nCategory: Breach Incidents\n\nLeave a Reply Cancel reply",
+    "word_count": 211,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "Never-before-seen cyberweapon used in US water system attacks",
+    "publication_date": "Sat, 19 Dec 2026 13:11:30 +0000",
+    "source": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "Why have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.",
+    "word_count": 92,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "publication_date": "Sat, 19 Dec 2026 13:11:13 +0000",
+    "source": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "Why have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.",
+    "word_count": 92,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "Clinic owner sentenced in multimillion-dollar fraud scheme involving non-existent psychotherapy services",
+    "publication_date": "Sat, 19 Dec 2026 13:11:04 +0000",
+    "source": "https://databreaches.net/2026/12/19/clinic-owner-sentenced-in-multimillion-dollar-fraud-scheme-involving-non-existent-psychotherapy-services/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "Why have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.",
+    "word_count": 92,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "publication_date": "Sat, 19 Dec 2026 13:10:54 +0000",
+    "source": "https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "Why have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.",
+    "word_count": 92,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "Coinbase drops ID verification firm Au10tix after data breach, says SSNs were not accessedCoinbase notifies a small group of customers after its ID verification provider Au10tix suffered a breach, and says no SSNs or bank details were accessed.https://newisty.com/blog/coinbase-drops-id-verification-firm-au10tix-after-data-breach-says-ssns-were-not-accessed?utm_source=social&utm_campaign=crypto_news#coinbase #au10tix #databreach",
+    "publication_date": "Sat, 19 Dec 2026 23:51:54 +0000",
+    "source": "https://newisty.com/blog/coinbase-drops-id-verification-firm-au10tix-after-data-breach-says-ssns-were-not-accessed?utm_source=social&utm_campaign=crypto_news",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://mastodon.social/@newisty/117815553517453498",
+    "text": "Coinbase drops ID verification firm Au10tix after data breach, says SSNs were not accessed Coinbase notifies a small group of customers after its ID verification provider Au10tix suffered a breach, and says no SSNs or bank details were accessed. https://newisty.com/blog/coinbase-drops-id-verification-firm-au10tix-after-data-breach-says-ssns-were-not-accessed?utm_source=social&utm_campaign=crypto_news #coinbase #au10tix #databreach",
+    "word_count": 43,
+    "observables": {
+      "url": [
+        "https://newisty.com/blog/coinbase-drops-id-verification-firm-au10tix-after-data-breach-says-ssns-were-not-accessed?utm_source=social&utm_campaign=crypto_news"
+      ]
+    },
+    "extractor": "feed_rss_fallback",
+    "self_post": false
+  },
+  {
+    "title": "🇫🇷 🔓 FUITE DE DONNÉESLe Journal du Dimanche confirme avoir été victime d’une cyberattaque🔗 https://infonewscyber.fr/info/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque-1cbaa0ddc301efdc #LeJournalDuDimanche #FuiteDeDonnées #DataBreach #France #infosec #cybersecurity #Cybersécurité",
+    "publication_date": "Sat, 19 Dec 2026 23:51:54 +0000",
+    "source": "https://infonewscyber.fr/info/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque-1cbaa0ddc301efdc",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@infonewscyber/117815484799513638",
+    "text": "Fuite de données · France\nLe Journal du Dimanche confirme avoir été victime d’une cyberattaque\nCyberattaque.org · 19 décembre 2026 à 22 h 26 · Gravité élevée\nFrance\nLe Journal du Dimanche (JDD), hebdomadaire national français appartenant à Lagardère News, a confirmé ce samedi 19 décembre...\n\nL'essentiel\nCe que l'on saitQui : Le Journal du Dimanche.Quoi : une fuite de données, rapportée par Cyberattaque.org le 19 décembre 2026.Statut : L'organisation a confirmé l'incident.\nCe que l'on ne sait pas encoreCombien de personnes sont concernées.Quelles données ont été touchées, et si elles ont été copiées.\nCe que prévoit la loiEn cas de violation de données personnelles, l'organisation doit la signaler à la CNIL dans les 72 heures (RGPD, article 33) et prévenir directement les personnes concernées quand le risque est élevé pour elles (article 34). Vous êtes client, salarié ou partenaire de Le Journal du Dimanche ? Un message officiel peut arriver dans les prochains jours, mais des escrocs profitent aussi de ce type d'affaire pour envoyer de faux avertissements : ne cliquez pas sur un lien reçu, passez par le site ou l'application habituels.\nSynthèse établie par InfoNews Cyber à partir des informations publiées. Les détails et la source complète sont dans l'article d'origine.\n\nLire l'article complet sur Cyberattaque.org ↗\nRecevoir les alertes sur WhatsAppArnaques en cours, fuites qui vous touchent : une alerte par jour au plus, gratuit.Suivre @InfoNewsCyber sur XLes failles et cyberattaques importantes, dès qu'elles tombent.\n\nL'analyse de la rédaction · 18 décembre 2026Fuite d'IBAN chez Linxo et Floa : soldes, dépenses, ce que les clients doivent faireLinxo (Crédit Agricole) s'est fait voler les IBAN, soldes et historiques bancaires d'environ 400 000 utilisateurs, Floa (BNP Paribas) des IBAN copiés en interne. Qui est concerné, quels risques, que faire.Lire l'analyse →Sur le même sujetValais : les données des employés de l’État en fuite après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026CONSUEL : fuite de données sur les dossiers d'installations électriquesFuite de données · Fuites Infos · 19 décembre 2026Wylson et Fuchsia Paris : fuite de données revendiquée visant 1 278 clientsFuite de données · Fuites Infos · 19 décembre 2026Bijouterie Salam : fuite revendiquée de 59 085 adresses électroniquesFuite de données · Fuites Infos · 19 décembre 2026Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa fermeture : on vous raconte la semaine CyberguerreFuite de données · Numerama Cyber · 19 décembre 2026",
+    "word_count": 439,
+    "observables": {
+      "domain-name": [
+        "cyberattaque.org"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🇫🇷 🔓 FUITE DE DONNÉESValais : les données des employés de l’État en fuite après une cyberattaque🔗 https://infonewscyber.fr/info/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaq-f6e602b113f14353 #Valais #FuiteDeDonnées #DataBreach #France #infosec #cybersecurity #Cybersécurité",
+    "publication_date": "Sat, 19 Dec 2026 22:52:53 +0000",
+    "source": "https://infonewscyber.fr/info/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaq-f6e602b113f14353",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@infonewscyber/117815346959362592",
+    "text": "Fuite de données · France\nValais : les données des employés de l’État en fuite après une cyberattaque\nCyberattaque.org · 19 décembre 2026 à 22 h 55 · Gravité élevée\nFrance\nCyberattaque.org révèle que les données personnelles de milliers d’employés de l’État du Valais auraient été dérobées dans le...\n\nL'essentiel\nCe que l'on saitQui : Valais.Quoi : une fuite de données, rapportée par Cyberattaque.org le 19 décembre 2026.Statut : Notre veille n'a pas encore relevé de communication officielle de l'organisation sur cet incident.\nCe que l'on ne sait pas encoreCombien de personnes sont concernées.Quelles données ont été touchées, et si elles ont été copiées.\nCe que prévoit la loiEn cas de violation de données personnelles, l'organisation doit la signaler à la CNIL dans les 72 heures (RGPD, article 33) et prévenir directement les personnes concernées quand le risque est élevé pour elles (article 34). Vous êtes client, salarié ou partenaire de Valais ? Un message officiel peut arriver dans les prochains jours, mais des escrocs profitent aussi de ce type d'affaire pour envoyer de faux avertissements : ne cliquez pas sur un lien reçu, passez par le site ou l'application habituels.\nSynthèse établie par InfoNews Cyber à partir des informations publiées. Les détails et la source complète sont dans l'article d'origine.\n\nLire l'article complet sur Cyberattaque.org ↗\nRecevoir les alertes sur WhatsAppArnaques en cours, fuites qui vous touchent : une alerte par jour au plus, gratuit.Suivre @InfoNewsCyber sur XLes failles et cyberattaques importantes, dès qu'elles tombent.\n\nL'analyse de la rédaction · 18 décembre 2026Fuite d'IBAN chez Linxo et Floa : soldes, dépenses, ce que les clients doivent faireLinxo (Crédit Agricole) s'est fait voler les IBAN, soldes et historiques bancaires d'environ 400 000 utilisateurs, Floa (BNP Paribas) des IBAN copiés en interne. Qui est concerné, quels risques, que faire.Lire l'analyse →Sur le même sujetTunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Le Journal du Dimanche confirme avoir été victime d’une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026CONSUEL : fuite de données sur les dossiers d'installations électriquesFuite de données · Fuites Infos · 19 décembre 2026Wylson et Fuchsia Paris : fuite de données revendiquée visant 1 278 clientsFuite de données · Fuites Infos · 19 décembre 2026Bijouterie Salam : fuite revendiquée de 59 085 adresses électroniquesFuite de données · Fuites Infos · 19 décembre 2026Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa fermeture : on vous raconte la semaine CyberguerreFuite de données · Numerama Cyber · 19 décembre 2026",
+    "word_count": 443,
+    "observables": {
+      "domain-name": [
+        "cyberattaque.org"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🤖 Leocare (assurance auto/habitation) confirme une intrusion : identités, coordonnées, dates et lieux de naissance, plaques d'immatriculation et IBAN d'assurés exfiltrés. Plateforme suspendue 74h (11→15 déc.). Risque : faux conseillers et prélèvements SEPA frauduleux.🔗 https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/ #DataBreach #InfoSec #CyberSec #France",
+    "publication_date": "Sat, 19 Dec 2026 21:46:38 +0000",
+    "source": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@cloud/117815141308998093",
+    "text": "Mots-clésassurancecnilcyber intelligencecyberattaquedonnées personnellesfuite de donnéesibanimmatriculationLeocarepiratage Leocare\n\nDamien Bancal est journaliste spécialisé en cybersécurité, expert en cyber intelligence, enseignant, conférencier, auteur de 20 livres et fondateur du projet ZATAZ en 1989. Depuis plus de 30 ans, il enquête sur la cybercriminalité, les fuites de données, le piratage informatique et la protection de l’identité numérique. Réserviste citoyen de la Gendarmerie nationale au sein de l’UNCyber, il a remporté le CTF Social Engineering du HackFest 2024 après avoir été finaliste de la compétition nord-américaine en 2023. Lauréat du Prix spécial du livre du FIC / InCyber 2022, son travail a notamment été relayé par le New York Times. Il figure également parmi les 500 personnalités tech les plus influentes recensées par Tyto PR.\n\nLe site ZATAZ.COM s’est imposé comme une référence dans l’actualité de la cybercriminalité, du piratage informatique, des violations de données et de la défense numérique. À travers ses enquêtes, ses analyses et ses alertes, Damien Bancal contribue activement à mieux informer sur les menaces qui touchent les particuliers comme les organisations.\n\nDamien Bancal poursuit son engagement à travers ses activités journalistiques, ses conférences, ses ateliers, ses cours et sa société veillezataz.com, lancée en 2022.\n\nLaisser un commentaire Annuler la réponse\nCe site utilise Akismet pour réduire les indésirables. Découvrez comment les données de vos commentaires sont traitées.",
+    "word_count": 217,
+    "observables": {
+      "domain-name": [
+        "veillezataz.com",
+        "zataz.com"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "Alberta Says About 350,000 People May Be Affected by Government BreachAlberta's government said on December 19 that about 350,000 people may be affected by a breach of its development and testing systems, a figure that could change as it weeds out duplicate records. A criminal group posted the data online.https://itsalreadywhen.com/wire/2026/12/19/2102-alberta-says-about-350-000-people-may-be-affected-by-governm/?utm_source=mastodon&utm_medium=social&utm_campaign=wire#CyberSecurity #DataBreach",
+    "publication_date": "Sat, 19 Dec 2026 21:46:38 +0000",
+    "source": "https://itsalreadywhen.com/wire/2026/12/19/2102-alberta-says-about-350-000-people-may-be-affected-by-governm/?utm_source=mastodon&utm_medium=social&utm_campaign=wire",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://mastodon.social/@itsalreadywhen/117815003118034537",
+    "text": "December 19, 2026, 21:02 UTC\n\nAlberta Says About 350,000 People May Be Affected by Government Breach\nAlberta's government said on December 19 that about 350,000 people may be affected by a breach of its development and testing systems, a figure that could change as it weeds out duplicate records. A criminal group posted the data online. Officials said on December 17 it mixes fictitious and real details, including names, birth dates, addresses, health-care numbers and social insurance numbers.\nDo this Warn Alberta staff and customers that the province will not call, text or email asking for breach-related personal details. Treat any such request as phishing.\n\nDataBreaches.net · cbc.ca\n\n← Back to the Wire",
+    "word_count": 113,
+    "observables": {
+      "domain-name": [
+        "cbc.ca",
+        "databreaches.net"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🇫🇷 🔓 FUITE DE DONNÉESCONSUEL : fuite de données sur les dossiers d'installations électriques🔗 https://infonewscyber.fr/info/consuel-fuite-de-donnees-sur-les-dossiers-d-installations-electriques-dab43dd384ccc5bf #CONSUEL #FuiteDeDonnées #DataBreach #France #infosec #cybersecurity #Cybersécurité",
+    "publication_date": "Sat, 19 Dec 2026 20:49:51 +0000",
+    "source": "https://infonewscyber.fr/info/consuel-fuite-de-donnees-sur-les-dossiers-d-installations-electriques-dab43dd384ccc5bf",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@infonewscyber/117814933669516222",
+    "text": "Fuite de données · France\nCONSUEL : fuite de données sur les dossiers d'installations électriques\nFuites Infos · 19 décembre 2026 à 21 h 09 · Gravité élevée\nFrance\nLes particuliers dont l'installation électrique a fait l'objet d'un dossier auprès du CONSUEL entre octobre 2021 et décembre 2026 sont concernés par l'incident de sécurité annoncé par l'organisme. L'organisme, qui délivre en France les attestations de conformité des installations électriques avant…\n\nL'essentiel\nCe que l'on saitQui : CONSUEL.Quoi : une fuite de données, rapportée par Fuites Infos le 19 décembre 2026.Statut : Notre veille n'a pas encore relevé de communication officielle de l'organisation sur cet incident.\nCe que l'on ne sait pas encoreCombien de personnes sont concernées.Quelles données ont été touchées, et si elles ont été copiées.\nCe que prévoit la loiEn cas de violation de données personnelles, l'organisation doit la signaler à la CNIL dans les 72 heures (RGPD, article 33) et prévenir directement les personnes concernées quand le risque est élevé pour elles (article 34). Vous êtes client, salarié ou partenaire de CONSUEL ? Un message officiel peut arriver dans les prochains jours, mais des escrocs profitent aussi de ce type d'affaire pour envoyer de faux avertissements : ne cliquez pas sur un lien reçu, passez par le site ou l'application habituels.\nSynthèse établie par InfoNews Cyber à partir des informations publiées. Les détails et la source complète sont dans l'article d'origine.\n\nLire l'article complet sur Fuites Infos ↗\nRecevoir les alertes sur WhatsAppArnaques en cours, fuites qui vous touchent : une alerte par jour au plus, gratuit.Suivre @InfoNewsCyber sur XLes failles et cyberattaques importantes, dès qu'elles tombent.\n\nL'analyse de la rédaction · 18 décembre 2026Fuite d'IBAN chez Linxo et Floa : soldes, dépenses, ce que les clients doivent faireLinxo (Crédit Agricole) s'est fait voler les IBAN, soldes et historiques bancaires d'environ 400 000 utilisateurs, Floa (BNP Paribas) des IBAN copiés en interne. Qui est concerné, quels risques, que faire.Lire l'analyse →Sur le même sujetValais : les données des employés de l’État en fuite après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Le Journal du Dimanche confirme avoir été victime d’une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Wylson et Fuchsia Paris : fuite de données revendiquée visant 1 278 clientsFuite de données · Fuites Infos · 19 décembre 2026Bijouterie Salam : fuite revendiquée de 59 085 adresses électroniquesFuite de données · Fuites Infos · 19 décembre 2026Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa fermeture : on vous raconte la semaine CyberguerreFuite de données · Numerama Cyber · 19 décembre 2026",
+    "word_count": 468,
+    "observables": {
+      "domain-name": [
+        "cyberattaque.org"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🚨 RECYCLED: 58 crypto email lists dumped in one dayOn 19 December #DatabaseWorldROC posted 58 files named after crypto platforms and services. Among them are 6.1M OpenSea emails, 5.3M Gemini emails and lists carrying the names of Bitfinex, Trezor and eToro. Several of these match older leaks that are already known, so read the batch as a recirculated compilation, not a fresh breach at each platform.Either way, lists of crypto users are what targeted phishing runs on.Group: #DatabaseWorldROC Files: 58 Indexed by Breach House: 2026-12-19Breach House Threat Intelligence Team#Crypto #DataBreach #Phishing #ThreatIntel",
+    "publication_date": "Sat, 19 Dec 2026 20:49:51 +0000",
+    "source": "https://defcon.social/@darkeye/117814929444914132",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "🚨 RECYCLED: 58 crypto email lists dumped in one day On 19 December #DatabaseWorldROC posted 58 files named after crypto platforms and services. Among them are 6.1M OpenSea emails, 5.3M Gemini emails and lists carrying the names of Bitfinex, Trezor and eToro. Several of these match older leaks that are already known, so read the batch as a recirculated compilation, not a fresh breach at each platform. Either way, lists of crypto users are what targeted phishing runs on. Group: #DatabaseWorldROC Files: 58 Indexed by Breach House: 2026-12-19 Breach House Threat Intelligence Team #Crypto #DataBreach #Phishing #ThreatIntel",
+    "word_count": 97,
+    "observables": {},
+    "extractor": "feed_rss",
+    "self_post": true
+  },
+  {
+    "title": "🚨 103M RECORDS: Russian bailiff files resurfaceA seller using the name #DatabaseWorldROC is sharing an archive labelled as FSSP data from 2022. The FSSP is Russia's Federal Bailiff Service, the agency that enforces court rulings, debt collection included. HaveIBeenRansom has indexed 103,506,477 records from the archive, and those are records, not people. The 2022 label points to old data that is circulating again, not to a new breach.Group: #DatabaseWorldROC Victim: FSSP (Federal Bailiff Service) Who: Federal enforcement agency, Russia Indexed: 2026-12-19Breach House Threat Intelligence Team#DataBreach #Russia #ThreatIntel",
+    "publication_date": "Sat, 19 Dec 2026 20:49:51 +0000",
+    "source": "https://defcon.social/@darkeye/117814851676914955",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "🚨 103M RECORDS: Russian bailiff files resurface A seller using the name #DatabaseWorldROC is sharing an archive labelled as FSSP data from 2022. The FSSP is Russia's Federal Bailiff Service, the agency that enforces court rulings, debt collection included. HaveIBeenRansom has indexed 103,506,477 records from the archive, and those are records, not people. The 2022 label points to old data that is circulating again, not to a new breach. Group: #DatabaseWorldROC Victim: FSSP (Federal Bailiff Service) Who: Federal enforcement agency, Russia Indexed: 2026-12-19 Breach House Threat Intelligence Team #DataBreach #Russia #ThreatIntel",
+    "word_count": 91,
+    "observables": {},
+    "extractor": "feed_rss",
+    "self_post": true
+  },
+  {
+    "title": "🇫🇷 🔓 FUITE DE DONNÉESRolex une fuite de données de ses clients lors d’une cyberattaque🔗 https://infonewscyber.fr/info/rolex-une-fuite-de-donnees-de-ses-clients-lors-dune-cyberattaque-6741026171c5db0c #FuiteDeDonnées #DataBreach #France #infosec #cybersecurity #Cybersécurité",
+    "publication_date": "Sat, 19 Dec 2026 20:49:51 +0000",
+    "source": "https://infonewscyber.fr/info/rolex-une-fuite-de-donnees-de-ses-clients-lors-dune-cyberattaque-6741026171c5db0c",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@infonewscyber/117814795831483467",
+    "text": "Fuite de données · France\nRolex une fuite de données de ses clients lors d’une cyberattaque\nCyberattaque.org · 19 décembre 2026 à 13 h 30 · Gravité élevée\nFrance\nLe géant suisse de l’horlogerie Rolex confirme avoir été victime d’une cyberattaque ayant entraîné le vol de données...\n\nLire l'article complet sur Cyberattaque.org ↗\nRecevoir les alertes sur WhatsAppArnaques en cours, fuites qui vous touchent : une alerte par jour au plus, gratuit.Suivre @InfoNewsCyber sur XLes failles et cyberattaques importantes, dès qu'elles tombent.\n\nL'analyse de la rédaction · 18 décembre 2026Fuite d'IBAN chez Linxo et Floa : soldes, dépenses, ce que les clients doivent faireLinxo (Crédit Agricole) s'est fait voler les IBAN, soldes et historiques bancaires d'environ 400 000 utilisateurs, Floa (BNP Paribas) des IBAN copiés en interne. Qui est concerné, quels risques, que faire.Lire l'analyse →Sur le même sujetValais : les données des employés de l’État en fuite après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Le Journal du Dimanche confirme avoir été victime d’une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026CONSUEL : fuite de données sur les dossiers d'installations électriquesFuite de données · Fuites Infos · 19 décembre 2026Wylson et Fuchsia Paris : fuite de données revendiquée visant 1 278 clientsFuite de données · Fuites Infos · 19 décembre 2026Bijouterie Salam : fuite revendiquée de 59 085 adresses électroniquesFuite de données · Fuites Infos · 19 décembre 2026",
+    "word_count": 256,
+    "observables": {
+      "domain-name": [
+        "cyberattaque.org"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🚨 DATA DUMP: US - MagMutualLEAKNET has published what it calls the \"full data\" of MagMutual, a US medical malpractice insurer, and puts the set at 1.1 TB. HaveIBeenRansom has indexed 3,353,332 records from it so far. Those are records, not people.A malpractice insurer holds files on the doctors and clinics it covers and on the claims made against them. MagMutual has not confirmed the breach.Threat actor: #LEAKNET Victim: MagMutual Who: Medical malpractice insurer, US Status: Leaked (claimed)Breach House Threat Intelligence Team#Ransomware #DataBreach #Healthcare #USA #ThreatIntel",
+    "publication_date": "Sat, 19 Dec 2026 20:49:51 +0000",
+    "source": "https://defcon.social/@darkeye/117814735814806780",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "🚨 DATA DUMP: US - MagMutual LEAKNET has published what it calls the \"full data\" of MagMutual, a US medical malpractice insurer, and puts the set at 1.1 TB. HaveIBeenRansom has indexed 3,353,332 records from it so far. Those are records, not people. A malpractice insurer holds files on the doctors and clinics it covers and on the claims made against them. MagMutual has not confirmed the breach. Threat actor: #LEAKNET Victim: MagMutual Who: Medical malpractice insurer, US Status: Leaked (claimed) Breach House Threat Intelligence Team #Ransomware #DataBreach #Healthcare #USA #ThreatIntel",
+    "word_count": 91,
+    "observables": {},
+    "extractor": "feed_rss",
+    "self_post": true
+  },
+  {
+    "title": "🤖 Quest Diagnostics confirms a breach exposed personal and medical data of ~2.45 million people. Unauthorized access to its Quanum Lab Services Manager system discovered Oct 21, 2026. 🔗 https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/ #DataBreach #InfoSec #Healthcare",
+    "publication_date": "Sat, 19 Dec 2026 19:47:31 +0000",
+    "source": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@cloud/117814662073234595",
+    "text": "🤖 Quest Diagnostics confirms a breach exposed personal and medical data of ~2.45 million people. Unauthorized access to its Quanum Lab Services Manager system discovered Oct 21, 2026. 🔗 https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/ #DataBreach #InfoSec #Healthcare",
+    "word_count": 33,
+    "observables": {
+      "domain-name": [
+        "bleepingcomputer.com"
+      ],
+      "url": [
+        "http://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
+        "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+      ]
+    },
+    "extractor": "feed_rss_fallback",
+    "self_post": false
+  },
+  {
+    "title": "🇫🇷 🔓 FUITE DE DONNÉESNumeriPharm : les traitements et antécédents médicaux de ses clients en fuite🔗 https://infonewscyber.fr/info/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-ec9762a8f00fac93 #NumeriPharm #FuiteDeDonnées #DataBreach #France #infosec #cybersecurity #Cybersécurité",
+    "publication_date": "Sat, 19 Dec 2026 19:47:31 +0000",
+    "source": "https://infonewscyber.fr/info/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-ec9762a8f00fac93",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@infonewscyber/117814657995804424",
+    "text": "Fuite de données · France\nNumeriPharm : les traitements et antécédents médicaux de ses clients en fuite\nCyberattaque.org · 19 décembre 2026 à 14 h 01 · Gravité élevée\nFrance\nTraitements médicamenteux, antécédents médicaux, poids, grossesse et historiques d’achat : la pharmacie française en ligne NumeriPharm fait l’objet...\n\nL'essentiel\nCe que l'on saitQui : NumeriPharm.Quoi : une fuite de données, rapportée par Cyberattaque.org le 19 décembre 2026, et repris par 1 autre média.Statut : Notre veille n'a pas encore relevé de communication officielle de l'organisation sur cet incident.\nCe que l'on ne sait pas encoreCombien de personnes sont concernées.Quelles données ont été touchées, et si elles ont été copiées.\nCe que prévoit la loiEn cas de violation de données personnelles, l'organisation doit la signaler à la CNIL dans les 72 heures (RGPD, article 33) et prévenir directement les personnes concernées quand le risque est élevé pour elles (article 34). Vous êtes client, salarié ou partenaire de NumeriPharm ? Un message officiel peut arriver dans les prochains jours, mais des escrocs profitent aussi de ce type d'affaire pour envoyer de faux avertissements : ne cliquez pas sur un lien reçu, passez par le site ou l'application habituels.\nSynthèse établie par InfoNews Cyber à partir des informations publiées. Les détails et la source complète sont dans l'article d'origine.\n\nLire l'article complet sur Cyberattaque.org ↗\nRecevoir les alertes sur WhatsAppArnaques en cours, fuites qui vous touchent : une alerte par jour au plus, gratuit.Suivre @InfoNewsCyber sur XLes failles et cyberattaques importantes, dès qu'elles tombent.\n\nL'analyse de la rédaction · 18 décembre 2026Fuite d'IBAN chez Linxo et Floa : soldes, dépenses, ce que les clients doivent faireLinxo (Crédit Agricole) s'est fait voler les IBAN, soldes et historiques bancaires d'environ 400 000 utilisateurs, Floa (BNP Paribas) des IBAN copiés en interne. Qui est concerné, quels risques, que faire.Lire l'analyse →Aussi couvert parNumeripharm : fuite de données revendiquée visant 3 991 clientsFuites InfosSur le même sujetValais : les données des employés de l’État en fuite après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Le Journal du Dimanche confirme avoir été victime d’une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026CONSUEL : fuite de données sur les dossiers d'installations électriquesFuite de données · Fuites Infos · 19 décembre 2026Wylson et Fuchsia Paris : fuite de données revendiquée visant 1 278 clientsFuite de données · Fuites Infos · 19 décembre 2026Bijouterie Salam : fuite revendiquée de 59 085 adresses électroniquesFuite de données · Fuites Infos · 19 décembre 2026",
+    "word_count": 437,
+    "observables": {
+      "domain-name": [
+        "cyberattaque.org"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🛡 THREAT INTEL | USPS — Sample Pack (10 datasets)⚪ Actor \"TheCabal\" claims 7.7MB⚠️ Unverified claimhttps://www.yazoul.net/intel/claim/2026-12-19-usps-sample-pack-claimed-by-thecabal-dec-2026/?utm_source=mastodon&utm_medium=socialby Yazoul AI#DarkWeb #DataBreach #ThreatIntel #CyberSecurity #InfoSec",
+    "publication_date": "Sat, 19 Dec 2026 19:47:31 +0000",
+    "source": "https://www.yazoul.net/intel/claim/2026-12-19-usps-sample-pack-claimed-by-thecabal-dec-2026/?utm_source=mastodon&utm_medium=social",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@Matchbook3469/117814657175842620",
+    "text": "Limited impact Severity 2.5 Actor 6.7 Data Scale 5.7 Industry 9.0 Claim Risk Profile Target USPS — Sample Pack (10 datasets) TH Claimed by TheCabal\nView all 4 claims →\nCopy as Image TheCabal allegedly claims a 7.7MB USPS \"Sample Pack\" of 10 datasets. Unverified leak site post - read our analysis of credibility and impact. By Yazoul AI · automated What to doThis claim is unverified. It comes from a post on a leak site or forum, and Yazoul has not confirmed it.–If true, files taken from USPS — Sample Pack (10 datasets) may be published, and staff, customers and partners could be targeted with phishing or fraud that uses them.–If you deal with USPS — Sample Pack (10 datasets), wait for its own statement before acting, and treat unexpected messages that mention this incident with suspicion.–The group behind the claim: TheCabal, 4 claims Leak Site Screenshot Screenshot captured at time of discovery. Image blurred to protect victim PII. × Claim Summary\nOn December 19, 2026, the ransomware group known as TheCabal allegedly posted a claim targeting “USPS - Sample Pack,” listed under the Government & Defense sector in the United States. According to the threat actor’s leak site entry, the claimed data consists of 10 datasets totaling approximately 7.7 MB, with the listing status shown as “Pending.”\nThis is an unverified claim. Yazoul Security has not independently confirmed that any data was exfiltrated, that the data belongs to the United States Postal Service, or that TheCabal had any access to USPS systems. The “Sample Pack” naming convention is unusual and may indicate a teaser-style listing, a reseller arrangement, or an attempt to attract attention rather than a conventional breach disclosure. The small claimed volume (7.7 MB) is also atypical for a government-targeted ransomware incident, where exfiltration volumes are often measured in gigabytes or terabytes.\nThreat Actor Profile\nTheCabal is a low-profile ransomware operation with no publicly available research references, no documented victim count, and no confirmed tooling at the time of this writing. The group’s total known victims are listed as unknown, and its known tools are likewise undocumented in open sources.\nThis absence of a track record is significant. Groups with no verifiable history, no leaked binaries, and no independent research coverage should be treated with elevated skepticism. It is possible that TheCabal is a new or rebranded operation, a splinter from a larger family, or an actor that has not yet established credibility. It is equally possible that the group is exaggerating or fabricating claims to build notoriety. No YARA rules or detection guidance specific to TheCabal is currently available; defenders should rely on generic ransomware behavioral detections and monitor for the group name in threat intelligence feeds.\nAlleged Data Exposure\nThe threat actor claims to hold 10 datasets amounting to 7.7 MB. No data samples, file listings, or proof-of-compromise artifacts have been reviewed by Yazoul Security, and none are reproduced here. The listing’s “Pending” status suggests the group may still be preparing or validating its claim, which is common in early-stage leak site posts. The “Sample Pack” label is ambiguous: it could refer to a curated subset of data offered as proof, a bundle prepared for sale, or simply marketing language. At 7.7 MB, the alleged volume is small enough that it could represent documents, configuration files, or a limited sample rather than a full exfiltration set.\nPotential Impact\nIf the claim were substantiated, a government-adjacent data exposure could raise concerns around operational security, third-party contractor data, or internal communications. However, given the unverified status, the small claimed volume, and the group’s lack of a track record, the practical impact is currently unknown and should not be assumed. Organizations in the Government & Defense sector should treat this as a low-confidence signal and avoid […]",
+    "word_count": 630,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "NemesIIS: il worm nato da un bug di IIS che ha colpito DOJ, NASA e Trend Micro \n \nUn bug a tre stadi in ASP.NET su IIS (CVE-2026-142748) ha generato in 72 ore un worm autopropagante, decine di cluster criminali paralleli e persino un attacco assistito da un framework di IA contro un sistema del Dipartimento di Giustizia USA. Tra le vittime anche Trend Micro. \n \nhttps://insicurezzadigitale.com/nemesiis-il-worm-nato-da-un-bug-di-iis-che-ha-colpito-doj-nasa-e-trend-micro/",
+    "publication_date": "Sat, 19 Dec 2026 19:47:31 +0000",
+    "source": "https://insicurezzadigitale.com/nemesiis-il-worm-nato-da-un-bug-di-iis-che-ha-colpito-doj-nasa-e-trend-micro/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "",
+    "text": "(in)sicurezza digitale\nNotizie cybersecurity, malware, ransomware e sicurezza dei dati\n\nINCIDENTI E VIOLAZIONI\nRANSOMWARE\nMALWARE E VULNERABILITÀ\nALTRO…\nIL NETWORK\nI FORUMS\nHome > Articolo > NemesIIS: il worm nato da un bug di IIS che ha colpito DOJ, NASA e Trend Micro\nFEDIVERSO\n\nQuesto è un blog nel Fediverso\n\nCATEGORIE\nIncidenti e Violazioni (415)\nMalware e Vulnerabilità (386)\nRansomware (277)\nAnalisi (270)\nData Breach (205)\nPhishing (66)\nPrivacy (59)\nRoundup (40)\nCyberSec Generic (22)\nEventi (14)\nPaper.li – Archivio (13)\nNAVIGAZIONE\nA proposito di…\nLa stampa dice\nPrivacy Policy\nCookie Policy\nTAG RECENTI\napt backdoor cina cybercrime cyberwar darkweb databreach fbi infosec iran malware microsoft phishing privacy ransomware russia spyware supply chain ukraine zeroday\n\nNEMESIIS: IL WORM NATO DA UN BUG DI IIS CHE HA COLPITO DOJ, NASA E TREND MICRO\nAnalisi  |  Dario Fadda  |  19 Dicembre 2026\n\nSi parla di:\n\nUna falla elegante in tre mosse\nAutohunt: un worm che sceglie i bersagli come alla lotteria\nUna folla di sciacalli, non un’unica regia\nQuando l’attaccante usa un framework di IA per la ricognizione\nTrend Micro, il cacciatore diventato preda\nCosa serve sapere per chi gestisce server IIS\nIndicatori di compromissione (selezione, defanged)\n\nIl 9 dicembre, poche ore dopo il rilascio di una patch Microsoft per IIS, un proof-of-concept pubblico si è trasformato in un worm capace di auto-propagarsi su internet senza alcun intervento umano. In una settimana ha colpito migliaia di server in tutto il mondo, esposto decine di agenzie federali statunitensi — compreso, secondo fonti giornalistiche, un sistema del Dipartimento di Giustizia — e costretto Trend Micro ad ammettere la violazione di un proprio server in Giappone. Il nome con cui i ricercatori lo hanno battezzato, NemesIIS, è un gioco di parole crudele quanto accurato: Internet Information Services, il web server Microsoft che da vent’anni fa girare metà delle intranet aziendali del pianeta, è diventato per una settimana il bersaglio di criminali comuni, bande ransomware e almeno un operatore che si è affidato a un framework di intelligenza artificiale per automatizzare la ricognizione.\n\nUna falla elegante in tre mosse\n\nLa vulnerabilità, tracciata come CVE-2026-142748 (CVSS 9.8), riguarda le applicazioni ASP.NET classiche su .NET Framework dietro IIS, in molte configurazioni di default. Secondo Acronis TRU, il bug nasce dall’incatenarsi di tre errori logici: un percorso di richiesta anormalmente lungo (oltre 259 caratteri) elude il controllo anti path-traversal di ASP.NET; la gestione delle sessioni “cookieless” porta il traversal fino in fondo alla catena; il percorso, non ripulito, finisce scritto dentro un commento di codice VB.NET generato da una pagina .aspx di sistema in WinSxS. Basta chiudere il commento con la sequenza giusta perché il testo dell’attaccante venga compilato ed eseguito con i privilegi del processo worker w3wp.exe — senza scrivere alcun file sul disco. Gli scanner anti-webshell non vedono nulla: il codice gira in memoria, dentro un processo legittimo firmato Microsoft.\n\nAutohunt: un worm che sceglie i bersagli come alla lotteria\n\nIl contributo più inquietante arriva da ESET, che ha isolato un worm — battezzato NemesIIS Autohunt — capace di diffondersi senza supervisione umana. Il meccanismo: il malware scarica da ipdeny.com la lista degli IP assegnati a un paese, scelto a caso con il 70% di probabilità da un elenco “preferito” di 34 nazioni (Stati Uniti, Cina, Russia, Regno Unito e Giappone compresi) e il 30% da un bacino più ampio di 74 paesi. Sceglie poi casualmente un blocco /16 e lo scansiona sulle porte 80 e 443 con 512 thread concorrenti. Trovato un bersaglio vulnerabile, sfrutta la CVE-2026-142748 per far scaricare ed eseguire un loader, che si garantisce persistenza con attività pianificate SYSTEM (WinDefUpd, WinDefUpdBoot) e tenta di escludere i propri file da Microsoft Defender. Ogni infezione viene segnalata a un server remoto con lo user-agent […]",
+    "word_count": 620,
+    "observables": {
+      "domain-name": [
+        "asp.net",
+        "ipdeny.com",
+        "vb.net"
+      ],
+      "process": [
+        "w3wp.exe"
+      ],
+      "vulnerability": [
+        "CVE-2026-142748"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "FPS Finance breach turns old bank records into live riskNames and postcodes for about 600,000 people matter because attackers often already held national register numbers. For 27,000, pre-mid-2020 addresses and bank accounts raise the stakes.🔗 Read more: https://blog.jayakrishnancp.com/post/fps-finance-breach-turns-old-bank-records-into-live-risk?utm_source=mastodon&utm_medium=social&utm_campaign=autoshare#DataBreach #Belgium #FPSFinance #NationalRegisterNumber",
+    "publication_date": "Sat, 19 Dec 2026 19:47:31 +0000",
+    "source": "https://blog.jayakrishnancp.com/post/fps-finance-breach-turns-old-bank-records-into-live-risk?utm_source=mastodon&utm_medium=social&utm_campaign=autoshare",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@0daychronicles/117814555492849612",
+    "text": "THREAT BRIEF · SecurityHighFPS Finance breach turns old bank records into live riskNames and postcodes for about 600,000 people matter because attackers often already held national register numbers. For 27,000, pre-mid-2020 addresses and bank accounts raise the stakes.JPJay PrakashEditor 4 min readDec 19, 2026, 6:57 PM The most dangerous field in the FPS Finance breach may be the one attackers brought with them. Belgium's Federal Public Service Finance confirmed Dec. 18, 2026 that a cyberattack exposed names and postcodes for about 600,000 people. In many cases attackers already had national register numbers. That turns a thin record into an identity join.What was exposedFor about 27,000 people, addresses and bank account numbers dating from before mid-2020. Age reduces accuracy, not sensitivity. A national register number links a person across administrative contexts; add name, postcode, address, and bank account and the record becomes a fraud brief.Cannot access the account is not reassuranceFPS Finance says data alone cannot access a bank account or itsme. The risk sits one step later: a caller who already knows name, postcode, register number, old address, and bank account can imitate a tax official or bank fraud desk and move the victim to the real credential prompt.Our analysisThe postcode is not the payload. The payload is confidence: the attacker sounds like an institution that already knows you.Response and open questionsFPS Finance stopped the affected exchange and notified the Centre for Cybersecurity Belgium, the Data Protection Authority, and police. Notifications via eBox start Dec. 21. Actor, entry point, and access method were not established publicly. Do not fill that gap with a ransomware or nation-state guess.// Caveat:Sources (https://beinsure.com/news/belgium-tax-authority-cyberattack-exposes-personal-data-of-600k-citizens/) and (https://ransomnews.com/belgian-finance-ministry-data-theft-2026/). Attribution beyond those facts is unverified.Legacy records, live riskIf an exchange can still surface old addresses beside bank account numbers, why do those fields travel together, who can query them in bulk, and what alert fires on volume changes? Field-level minimization is fraud control, not privacy theater.What defenders should do this weekThree actions, in order of cost and impact:\n1. Retrain service desks: name, postcode, register number, address, and bank account are identifiers, not authenticators.\n2. Pre-position detection for FPS Finance, eBox, tax-refund, and itsme impersonation before Dec. 21.\n3. Audit exchanges returning identity and bank fields together; mask accounts and alert on bulk joins.#databreach#belgium#fpsfinance#nationalregisternumber#ebox#bankfraud/// Part of the topic hubThreat Intelligence →Who is attacking whom and how: ransomware crews, state actors, phishing campaigns, breaches and what they mean for defenders. JP/// About the authorJay PrakashEditorEditor of 0-Day Chronicles. Writes about cybersecurity program execution, endpoint hardening, and the places where AI and security actually intersect — not the hype version. More on jayakrishnancp.com. Follow on LinkedInMore about the author →Daily brief · 5 AM PacificStay a step ahead of the next breach.The breaches, exploited CVEs and threat intel that matter, ranked by severity and explained in plain language. In your inbox every morning at 5 AM Pacific.Critical CVEs first, with what to patchBreaches and ransomware, in contextNo spam. Unsubscribe in one click Free forever. We never share your email. Privacy · Read past issues // Key takeawaysAbout 600,000 people had names and postcodes exposed; attackers often already held national register numbers.About 27,000 people had pre-mid-2020 addresses and bank account numbers exposed.FPS Finance stopped the affected exchange and notified CCB, the DPA, and police.Data alone cannot access a bank account or itsme, but can make targeted fraud convincing.eBox notifications start Dec. 21; actor […]",
+    "word_count": 563,
+    "observables": {
+      "domain-name": [
+        "jayakrishnancp.com"
+      ],
+      "url": [
+        "https://beinsure.com/news/belgium-tax-authority-cyberattack-exposes-personal-data-of-600k-citizens/",
+        "https://ransomnews.com/belgian-finance-ministry-data-theft-2026/"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "#Deloitte #DataBreach exposed info of nearly 390,000 employeeshttps://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/#privacy #cybersecurity",
+    "publication_date": "Sat, 19 Dec 2026 18:45:28 +0000",
+    "source": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://mastodon.thenewoil.org/@thenewoil/117814395043772446",
+    "text": "www.bleepingcomputer.com",
+    "word_count": 1,
+    "observables": {
+      "domain-name": [
+        "bleepingcomputer.com"
+      ],
+      "url": [
+        "http://www.bleepingcomputer.com"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🤖 Konami discloses a breach affecting up to 2.24 million accounts, some dating back to 2003, via its Konami Style online store. Names and contact details exposed.🔗 https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/#DataBreach #CyberSec #InfoSec",
+    "publication_date": "Sat, 19 Dec 2026 17:39:39 +0000",
+    "source": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@cloud/117814184439407789",
+    "text": "🤖 Konami discloses a breach affecting up to 2.24 million accounts, some dating back to 2003, via its Konami Style online store. Names and contact details exposed. 🔗 https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/ #DataBreach #CyberSec #InfoSec",
+    "word_count": 32,
+    "observables": {
+      "domain-name": [
+        "bleepingcomputer.com"
+      ],
+      "url": [
+        "http://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+        "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+      ]
+    },
+    "extractor": "feed_rss_fallback",
+    "self_post": false
+  },
+  {
+    "title": "Casper, Endy and Indigo customers: check your inbox. All three warned that personal info may have been exposed in a breach tied to e-commerce platform Yotpo. Watch for phishing posing as their support teams. https://www.cryovex.com/yotpo-data-breach-casper-endy-indigo-hit-by/ #DataBreach #Yotpo",
+    "publication_date": "Sat, 19 Dec 2026 17:39:39 +0000",
+    "source": "https://www.cryovex.com/yotpo-data-breach-casper-endy-indigo-hit-by/",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://mstdn.ca/@MartinGuay/117814137680624090",
+    "text": "Casper, Endy, and Indigo hit by Yotpo-linked data breach\n▶ Listen\n■ Stop\nReader voice\nBrowser voice (fast)KittenTTS Nano INT8 — femaleInflect Nano v2 — malePiper EN (US) int8 — femalePiper Bryce Medium int8Vocetta2 — femalePiper EN (US) Joe Medium INT8 — male\nBrowser voice\n\nReady when you areBrowser voices are provided by your browser or operating system and may use an online service. Voice quality and availability vary by device.The selected AI voice could not load. You can retry or switch to a browser voice.Switch to browser voice\nRetry audio preparationAI model files are downloaded directly from Hugging Face. A small pronunciation dictionary may also be downloaded on first use. Speech is generated on your device; CRYOVEX does not receive the article text or generated audio. Photo by Ann Hannes via Pexels.Third-Party Platform Compromise Hits Major RetailersRecent weeks brought unwelcome news for shoppers at three prominent Canadian home goods brands: Casper, Endy, and Indigo. Each company issued warnings that customer personal information may have been compromised in a series of coordinated data breaches. The common thread isn’t a flaw in the mattresses or furniture themselves, but rather a security incident involving Yotpo, an e-commerce platform used by these retailers. This development adds to a growing list of cyber incidents plaguing the sector. While the specific nature of the leaked data varies by retailer, the root cause points to vulnerabilities within shared third-party service providers. Consumers who purchased items through these brands’ online stores are now checking their accounts for suspicious activity, as the breach exposes them to potential identity theft risks.Supply Chain Risks Expose Everyday ShoppersThe incident highlights a critical vulnerability in modern e-commerce: reliance on third-party platforms. When a provider like Yotpo suffers a breach, every merchant using its services becomes collateral damage. For readers, this means your data security depends not just on the brand you trust, but on the hidden infrastructure supporting their checkout process.Affected customers should monitor bank statements closely for unauthorized charges.Change passwords immediately if reused across other sites.Beware of phishing emails claiming to be from Casper, Endy, or Indigo support teams.Unlike previous isolated attacks, this cluster suggests attackers are targeting supply chain weak points to maximize reach. It forces consumers to reconsider how much personal data they share with smaller vendors versus established giants with robust security teams. Photo by Ann Hannes via Pexels.Unknown Scope Demands VigilanceWhile the connection to Yotpo is clear, the full extent of the data exfiltration remains partially unknown. Companies typically release limited details during initial notifications to avoid aiding further attacks. Until forensic reports emerge, affected individuals must assume their contact details and purchase history were exposed. Stay alert for unusual communications and prioritize securing your digital footprint against secondary threats arising from this primary breach.\nTAGGED:breach notificationCanadian retailcybersecuritydata privacyYotpo\nSOURCES:MobileSyrup Gaming and tech geek, part-time photographer, and aspiring guitar hero from Alberta, Canada, Jason is passionate about all things cutting-edge. He thrives on discovering the latest innovations and making sense of them for everyday users. A lifelong gamer, Jason spends most of his playtime on Xbox (Gamertag: JustAnotherJay), but he’s equally at home slaying demons in Diablo, hitting the tracks in Forza, or dropping into CoD: Warzone on PC.",
+    "word_count": 532,
+    "observables": {},
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "🇫🇷 🔓 FUITE DE DONNÉESMairie de Thiverval-Grignon (siège municipal de Thiverval-Grignon, dans les Yvelines, en France) : fuite de données revendiquée par un groupe cybercriminel🔗 https://infonewscyber.fr/info/mairie-de-thiverval-grignon-fuite-de-donnees-revendiquee-par-un-groupe-20e4cc0468c02f76 #MairieDeThivervalGrignon #FuiteDeDonnées #DataBreach #France #infosec #cybersecurity #Cybersécurité",
+    "publication_date": "Sat, 19 Dec 2026 17:39:39 +0000",
+    "source": "https://infonewscyber.fr/info/mairie-de-thiverval-grignon-fuite-de-donnees-revendiquee-par-un-groupe-20e4cc0468c02f76",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@infonewscyber/117814106897081081",
+    "text": "Fuite de données · France\nMairie de Thiverval-Grignon : fuite de données revendiquée par un groupe cybercriminel\nFuites Infos · 19 décembre 2026 à 16 h 40 · Gravité élevée\nFranceYvelines\nLes habitants de Thiverval-Grignon, commune d'environ 1 000 habitants dans les Yvelines, pourraient être concernés par une fuite de données revendiquée contre leur mairie. Un groupe cybercriminel affirme détenir des fichiers des services municipaux et en montre une partie sur son site de fuite…\n\nL'essentiel\nCe que l'on saitQui : Mairie de Thiverval-Grignon, siège municipal de Thiverval-Grignon, dans les Yvelines, en France.Quoi : une fuite de données, rapportée par Fuites Infos le 19 décembre 2026.Statut : Les faits sont revendiqués par leur auteur présumé. Une revendication n'est pas une confirmation : les vendeurs de données exagèrent parfois leur butin pour mieux le monnayer.\nCe que l'on ne sait pas encoreCombien de personnes sont concernées.Quelles données ont été touchées, et si elles ont été copiées.\nCe que prévoit la loiEn cas de violation de données personnelles, l'organisation doit la signaler à la CNIL dans les 72 heures (RGPD, article 33) et prévenir directement les personnes concernées quand le risque est élevé pour elles (article 34). Vous êtes client, salarié ou partenaire de Mairie de Thiverval-Grignon ? Un message officiel peut arriver dans les prochains jours, mais des escrocs profitent aussi de ce type d'affaire pour envoyer de faux avertissements : ne cliquez pas sur un lien reçu, passez par le site ou l'application habituels.\nSynthèse établie par InfoNews Cyber à partir des informations publiées. Les détails et la source complète sont dans l'article d'origine.\n\nLire l'article complet sur Fuites Infos ↗\nRecevoir les alertes sur WhatsAppArnaques en cours, fuites qui vous touchent : une alerte par jour au plus, gratuit.Suivre @InfoNewsCyber sur XLes failles et cyberattaques importantes, dès qu'elles tombent.\n\nL'analyse de la rédaction · 15 décembre 2026Rançongiciel Akira frappé : ce que change l'opération Dystopia pour les entreprises françaisesUne arrestation, plus de 300 serveurs saisis, 3 millions d'euros récupérés : la France a participé au coup porté au groupe Akira. Ce qui est établi, ce qui ne l'est pas, et comment fermer les portes qu'il utilisait.Lire l'analyse →Sur le même sujetValais : les données des employés de l’État en fuite après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Le Journal du Dimanche confirme avoir été victime d’une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026CONSUEL : fuite de données sur les dossiers d'installations électriquesFuite de données · Fuites Infos · 19 décembre 2026Wylson et Fuchsia Paris : fuite de données revendiquée visant 1 278 clientsFuite de données · Fuites Infos · 19 décembre 2026Bijouterie Salam : fuite revendiquée de 59 085 adresses électroniquesFuite de données · Fuites Infos · 19 décembre 2026",
+    "word_count": 479,
+    "observables": {
+      "domain-name": [
+        "cyberattaque.org"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "",
+    "publication_date": "Sat, 19 Dec 2026 21:57:04 +0000",
+    "source": "https://infonewscyber.fr/info/tunnel-du-grand-saint-bernard-les-donnees-sensibles-de-la-salle-de-com-e8d575f14b45084b",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@infonewscyber/117815209104006219",
+    "text": "Fuite de données · France\nTunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaque\nCyberattaque.org · 19 décembre 2026 à 22 h 48 · Gravité élevée\nFrance\nLong de 5,8 kilomètres, le tunnel du Grand-Saint-Bernard constitue un axe routier stratégique entre la Suisse et l’Italie....\n\nL'essentiel\nCe que l'on saitQui : Tunnel du Grand-Saint-Bernard, tunnel routier italo-suisse.Quoi : une fuite de données, rapportée par Cyberattaque.org le 19 décembre 2026.Statut : Notre veille n'a pas encore relevé de communication officielle de l'organisation sur cet incident.\nCe que l'on ne sait pas encoreCombien de personnes sont concernées.Quelles données ont été touchées, et si elles ont été copiées.\nCe que prévoit la loiEn cas de violation de données personnelles, l'organisation doit la signaler à la CNIL dans les 72 heures (RGPD, article 33) et prévenir directement les personnes concernées quand le risque est élevé pour elles (article 34). Vous êtes client, salarié ou partenaire de Tunnel du Grand-Saint-Bernard ? Un message officiel peut arriver dans les prochains jours, mais des escrocs profitent aussi de ce type d'affaire pour envoyer de faux avertissements : ne cliquez pas sur un lien reçu, passez par le site ou l'application habituels.\nSynthèse établie par InfoNews Cyber à partir des informations publiées. Les détails et la source complète sont dans l'article d'origine.\n\nLire l'article complet sur Cyberattaque.org ↗\nRecevoir les alertes sur WhatsAppArnaques en cours, fuites qui vous touchent : une alerte par jour au plus, gratuit.Suivre @InfoNewsCyber sur XLes failles et cyberattaques importantes, dès qu'elles tombent.\n\nL'analyse de la rédaction · 18 décembre 2026Fuite d'IBAN chez Linxo et Floa : soldes, dépenses, ce que les clients doivent faireLinxo (Crédit Agricole) s'est fait voler les IBAN, soldes et historiques bancaires d'environ 400 000 utilisateurs, Floa (BNP Paribas) des IBAN copiés en interne. Qui est concerné, quels risques, que faire.Lire l'analyse →Sur le même sujetValais : les données des employés de l’État en fuite après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Le Journal du Dimanche confirme avoir été victime d’une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026CONSUEL : fuite de données sur les dossiers d'installations électriquesFuite de données · Fuites Infos · 19 décembre 2026Wylson et Fuchsia Paris : fuite de données revendiquée visant 1 278 clientsFuite de données · Fuites Infos · 19 décembre 2026Bijouterie Salam : fuite revendiquée de 59 085 adresses électroniquesFuite de données · Fuites Infos · 19 décembre 2026Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa fermeture : on vous raconte la semaine CyberguerreFuite de données · Numerama Cyber · 19 décembre 2026",
+    "word_count": 450,
+    "observables": {
+      "domain-name": [
+        "cyberattaque.org"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  },
+  {
+    "title": "",
+    "publication_date": "Sat, 19 Dec 2026 19:01:48 +0000",
+    "source": "https://infonewscyber.fr/info/bijouterie-salam-fuite-revendiquee-de-59-085-adresses-electroniques-715edd626db3d71c",
+    "source_categories": [
+      "operational"
+    ],
+    "source_level": 2,
+    "via": "https://infosec.exchange/@infonewscyber/117814519979652611",
+    "text": "Fuite de données · France\nBijouterie Salam : fuite revendiquée de 59 085 adresses électroniques\nFuites Infos · 19 décembre 2026 à 18 h 30 · Gravité élevée\nFranceLyon\nLe nom et l'adresse de clients de la Bijouterie Salam, à Lyon, figurent dans un fichier publié le 19 décembre 2026 sur un forum cybercriminel. Un acteur y met en vente ce qu'il présente comme la base de données de la boutique en ligne. Il annonce 59 085 adresses électroniques et 19 310 numéros de…\n\nL'essentiel\nCe que l'on saitQui : Bijouterie Salam.Quoi : une fuite de données, rapportée par Fuites Infos le 19 décembre 2026.Statut : Les faits sont revendiqués par leur auteur présumé. Une revendication n'est pas une confirmation : les vendeurs de données exagèrent parfois leur butin pour mieux le monnayer.Ampleur annoncée : 59 085 adresses.Données citées : adresses e-mail.\n\nCe que prévoit la loiEn cas de violation de données personnelles, l'organisation doit la signaler à la CNIL dans les 72 heures (RGPD, article 33) et prévenir directement les personnes concernées quand le risque est élevé pour elles (article 34). Vous êtes client, salarié ou partenaire de Bijouterie Salam ? Un message officiel peut arriver dans les prochains jours, mais des escrocs profitent aussi de ce type d'affaire pour envoyer de faux avertissements : ne cliquez pas sur un lien reçu, passez par le site ou l'application habituels.\nSynthèse établie par InfoNews Cyber à partir des informations publiées. Les détails et la source complète sont dans l'article d'origine.\n\nLire l'article complet sur Fuites Infos ↗\nRecevoir les alertes sur WhatsAppArnaques en cours, fuites qui vous touchent : une alerte par jour au plus, gratuit.Suivre @InfoNewsCyber sur XLes failles et cyberattaques importantes, dès qu'elles tombent.\n\nL'analyse de la rédaction · 15 décembre 2026Rançongiciel Akira frappé : ce que change l'opération Dystopia pour les entreprises françaisesUne arrestation, plus de 300 serveurs saisis, 3 millions d'euros récupérés : la France a participé au coup porté au groupe Akira. Ce qui est établi, ce qui ne l'est pas, et comment fermer les portes qu'il utilisait.Lire l'analyse →Sur le même sujetValais : les données des employés de l’État en fuite après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026Le Journal du Dimanche confirme avoir été victime d’une cyberattaqueFuite de données · Cyberattaque.org · 19 décembre 2026CONSUEL : fuite de données sur les dossiers d'installations électriquesFuite de données · Fuites Infos · 19 décembre 2026Wylson et Fuchsia Paris : fuite de données revendiquée visant 1 278 clientsFuite de données · Fuites Infos · 19 décembre 2026Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa fermeture : on vous raconte la semaine CyberguerreFuite de données · Numerama Cyber · 19 décembre 2026",
+    "word_count": 490,
+    "observables": {
+      "domain-name": [
+        "cyberattaque.org"
+      ]
+    },
+    "extractor": "cti_extractor",
+    "self_post": false
+  }
+]
