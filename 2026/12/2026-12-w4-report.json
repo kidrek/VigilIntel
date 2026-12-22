@@ -1,0 +1,3078 @@
+{
+  "threat_level": {
+    "score": 5,
+    "label": {
+      "en": "Severe",
+      "fr": "Sévère"
+    },
+    "justification": {
+      "en": "The period combines active exploitation of CISA KEV-listed Mitel MiCollab flaws, max-severity Cisco ASA/FTD and Apache Traffic Server vulnerabilities, a 113% rise in Internet-detectable agentic offensive frameworks, and large-scale data breaches including AT&T (110M notified), Yazio (26.5M) and the UK tax authority (8.5M). ShinyHunters' indictment, including an alleged murder-for-hire plot, and WhiteArmor's 581 GB Ardian claim show cybercrime escalating toward violence and high-value extortion. CERT-FR/C4* confirms incidents linked to AI-agent intrusion platforms, compressing exploitation windows and raising risk for exposed SMEs, public bodies and supply chains.",
+      "fr": "La période combine l'exploitation active de failles Mitel MiCollab inscrites au CISA KEV, des vulnérabilités critiques Cisco ASA/FTD et Apache Traffic Server, une hausse de 113 % des frameworks offensifs agentiques détectables sur Internet, et des fuites massives incluant AT&T (110 M notifiés), Yazio (26,5 M) et l'administration fiscale britannique (8,5 M). L'acte d'accusation de ShinyHunters, incluant un projet de meurtre commandité, et la revendication de 581 Go chez Ardian par WhiteArmor montrent une escalade vers la violence et l'extorsion de données à forte valeur. Le CERT-FR/C4* confirme des incidents liés aux plateformes d'intrusion par agents IA, ce qui réduit les fenêtres d'exploitation et accroît le risque pour les PME exposées, les organismes publics et les chaînes d'approvisionnement."
+    },
+    "_triggers": [
+      "+8 — 9 CVE(s) CISA KEV",
+      "+4 — 10 CVE(s) CVSS ≥ 9.0",
+      "+3 — 5 opérateur(s) ransomware",
+      "+1 — ≥ 3 acteurs distincts actifs",
+      "+3 — 6 breach(es) ≥ 100k enregistrements",
+      "+2 — secteurs critiques ciblés : Critical_Infrastructure, Government_and_Defense",
+      "+1 — 22 TTPs distinctes"
+    ]
+  },
+  "executive_summary": {
+    "en": "Week 4 opens with a high operational threat level driven by 45 vulnerabilities, 24 data breaches and the public emergence of agentic offensive frameworks. CERT-FR/C4* report CERTFR-2026-CTI-011 confirms incidents linked to AI-agent intrusion platforms, while Unit 42 records a 113% rise in Internet-detectable AOF platforms (ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI, Pojun) between October and December 2026. CISA KEV-listed Mitel MiCollab flaws (CVE-2026-146868, CVE-2026-146888, CVE-2026-155112 and others) are actively exploited alongside max-severity Cisco ASA/FTD CVE-2026-131524 and Apache Traffic Server CVE-2026-150543. ShinyHunters' US indictment, including an alleged murder-for-hire plot, and WhiteArmor's 581 GB Ardian CRM/KYC claim show cybercrime escalating toward violence and high-value data extortion. Major breaches include AT&T (110M notified, $59M settlement), Yazio (26.5M), UK tax authority (8.5M), Guitar Center (4.37M), Quest Diagnostics (2.45M) and Nestlé (1M). Ransomware leak sites name Qilin, Dark Project, Space Bears, Global Secret Group and Interlock victims across healthcare, education, manufacturing and legal services. Regulatory pressure rises via US chip-location/kill-switch proposals, French judicial action over the €100M Crédit Mutuel Arkéa attack, and court-forced breach notification by Navigate360. Priority actions: patch Internet-facing KEV and 10.0 CVEs, enforce FIDO2 MFA, harden CI/CD preview builds, audit third-party integrations, and deploy behavioral detection for automated exploitation.",
+    "fr": "La semaine 4 s'ouvre sur un niveau de menace élevé, porté par 45 vulnérabilités, 24 violations de données et l'émergence publique des frameworks offensifs agentiques. Le rapport CERTFR-2026-CTI-011 du CERT-FR/C4* confirme des incidents liés aux plateformes d'intrusion par agents IA, tandis qu'Unit 42 enregistre une hausse de 113 % des plateformes AOF détectables sur Internet (ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI, Pojun) entre octobre et décembre 2026. Les failles Mitel MiCollab inscrites au CISA KEV (CVE-2026-146868, CVE-2026-146888, CVE-2026-155112 et autres) sont activement exploitées, aux côtés des vulnérabilités maximales Cisco ASA/FTD CVE-2026-131524 et Apache Traffic Server CVE-2026-150543. L'acte d'accusation américain contre ShinyHunters, incluant un projet de meurtre commandité, et la revendication de 581 Go chez Ardian par WhiteArmor montrent une escalade vers la violence et l'extorsion de données à forte valeur. Les principales fuites incluent AT&T (110 M notifiés, règlement de 59 M$), Yazio (26,5 M), l'administration fiscale britannique (8,5 M), Guitar Center (4,37 M), Quest Diagnostics (2,45 M) et Nestlé (1 M). Les sites de fuite de rançongiciels nomment des victimes de Qilin, Dark Project, Space Bears, Global Secret Group et Interlock dans la santé, l'éducation, l'industrie et les services juridiques. La pression réglementaire monte avec les propositions américaines de localisation/kill switch sur les puces, l'action judiciaire française sur l'attaque à 100 M€ contre Crédit Mutuel Arkéa et la notification forcée par un tribunal dans l'affaire Navigate360. Priorités : corriger les CVE KEV et 10.0 exposées, imposer le MFA FIDO2, durcir les builds CI/CD de prévisualisation, auditer les intégrations tierces et déployer une détection comportementale de l'exploitation automatisée."
+  },
+  "regulatory": {
+    "analyse": {
+      "en": "The period shows regulators and courts moving from guidance to enforceable expectations. CERT-FR/C4* published CERTFR-2026-CTI-011 on agentic offensive environments and called for immediate application of baseline exposure-reduction measures, effectively raising the compliance bar for NIS2/DORA-covered entities and their suppliers. In the United States, Congress advanced chip-security export-control measures while the Department of Commerce signalled location-verification and remote-disable rules for advanced chips, creating legal uncertainty for data-centre operators and integrators. French judicial authorities indicted nine people over the €100M Crédit Mutuel Arkéa cyberattack, reinforcing criminal accountability for financial-sector intrusions. A US court deadline forced Navigate360 to notify victims months after its breach, illustrating litigation-driven notification pressure. Operational guidance on SIEM logging and auditability (Kaspersky/SOC-CMM) reinforces the evidentiary value of centralised logs for regulatory controls and incident investigations.",
+      "fr": "La période montre un passage des régulateurs et des tribunaux de la recommandation à des attentes opposables. Le CERT-FR/C4* a publié CERTFR-2026-CTI-011 sur les environnements offensifs agentiques et appelé à appliquer immédiatement les mesures élémentaires de réduction de l'exposition, ce qui relève de fait le niveau d'exigence pour les entités couvertes par NIS2/DORA et leurs fournisseurs. Aux États-Unis, le Congrès a avancé des mesures de contrôle des exportations de puces tandis que le Département du Commerce a annoncé des règles de vérification de localisation et de désactivation à distance, créant une incertitude juridique pour les opérateurs de datacenters et les intégrateurs. La justice française a mis en examen neuf personnes dans l'affaire de la cyberattaque à 100 M€ contre Crédit Mutuel Arkéa, renforçant la responsabilité pénale des intrusions dans le secteur financier. Une échéance judiciaire américaine a contraint Navigate360 à notifier les victimes plusieurs mois après la compromission, illustrant la pression contentieuse sur la notification. Les recommandations sur l'exploitation d'un SIEM et l'auditabilité des journaux (Kaspersky/SOC-CMM) rappellent la valeur probante des journaux centralisés pour les contrôles réglementaires et les investigations."
+    },
+    "events": [
+      {
+        "title": {
+          "en": "CERT-FR/C4* report on agentic offensive environments",
+          "fr": "Rapport CERT-FR/C4* sur les environnements offensifs agentiques"
+        },
+        "issuing_body": "CERT-FR / C4* (ANSSI, COMCYBER, DGA, DGSE, DGSI)",
+        "date": "2026-12-21",
+        "jurisdiction": {
+          "region": "France",
+          "countries": [
+            "FR"
+          ]
+        },
+        "type": "Guidance",
+        "status": "Active",
+        "reference": "CERTFR-2026-CTI-011",
+        "affected_sectors": [
+          "Critical_Infrastructure",
+          "Government_and_Defense",
+          "Technology_and_Telecom",
+          "Business_Services",
+          "Industry_and_Manufacturing"
+        ],
+        "description": {
+          "en": "CERT-FR/C4* confirms knowledge of incidents involving AI-agent intrusion platforms and calls for immediate application of baseline exposure-reduction measures. The report warns that agentic offensive frameworks lower skill barriers and accelerate mass compromise of Internet-exposed systems, raising expectations for NIS2/DORA-covered entities and their suppliers.",
+          "fr": "Le CERT-FR/C4* confirme avoir connaissance d'incidents impliquant des plateformes d'intrusion par agents IA et appelle à appliquer immédiatement les mesures élémentaires de réduction de l'exposition. Le rapport avertit que les frameworks offensifs agentiques abaissent les barrières de compétence et accélèrent les compromissions de masse des systèmes exposés sur Internet, ce qui renforce les attentes pour les entités couvertes par NIS2/DORA et leurs fournisseurs."
+        },
+        "source_url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/"
+      },
+      {
+        "title": {
+          "en": "US chip-security export controls and Commerce kill-switch proposals",
+          "fr": "Contrôles américains des exportations de puces et propositions de kill switch du Commerce"
+        },
+        "issuing_body": "US Congress / Department of Commerce (BIS)",
+        "date": "2026-12-21",
+        "jurisdiction": {
+          "region": "United States",
+          "countries": [
+            "US"
+          ]
+        },
+        "type": "Proposal",
+        "status": "Under_Review",
+        "reference": "Chip Security Act / Export Administration Regulations",
+        "affected_sectors": [
+          "Technology_and_Telecom",
+          "Government_and_Defense",
+          "Industry_and_Manufacturing"
+        ],
+        "description": {
+          "en": "Congress advanced chip-security measures requiring diversion-detection mechanisms but excluding mandatory hardware-modifying location verification, kill switches and geofencing. The Commerce Secretary announced forthcoming rules on location-verification software and remote disablement, creating legal and technical uncertainty for data-centre operators and integrators.",
+          "fr": "Le Congrès a avancé des mesures de sécurité des puces imposant des mécanismes de détection de détournement, mais excluant la vérification de localisation impliquant une modification matérielle, les kill switches et le géorepérage obligatoires. Le secrétaire au Commerce a annoncé des règles à venir sur un logiciel de vérification de localisation et la désactivation à distance, créant une incertitude juridique et technique pour les opérateurs de datacenters et les intégrateurs."
+        },
+        "source_url": "https://www.healthcareinfosecurity.com/us-congress-holds-back-as-commerce-pushes-chip-kill-switches-a-33782"
+      },
+      {
+        "title": {
+          "en": "Nine indicted over €100M Crédit Mutuel Arkéa cyberattack",
+          "fr": "Neuf personnes mises en examen après la cyberattaque à 100 M€ contre Crédit Mutuel Arkéa"
+        },
+        "issuing_body": "French judicial authority (juge d'instruction)",
+        "date": "2026-12-21",
+        "jurisdiction": {
+          "region": "France",
+          "countries": [
+            "FR"
+          ]
+        },
+        "type": "Enforcement_Action",
+        "status": "Active",
+        "reference": "French criminal procedure / DORA and NIS2 incident context",
+        "affected_sectors": [
+          "Finance"
+        ],
+        "description": {
+          "en": "Nine people were placed under formal investigation over the cyberattack against Crédit Mutuel Arkéa, with estimated damages of about €100M. The case illustrates increasing criminal accountability for financial-sector intrusions and the need to preserve evidence and coordinate with judicial authorities.",
+          "fr": "Neuf personnes ont été mises en examen dans l'enquête sur la cyberattaque visant Crédit Mutuel Arkéa, pour un préjudice estimé à environ 100 M€. L'affaire illustre la judiciarisation croissante des intrusions dans le secteur financier et la nécessité de préserver les preuves et de coordonner avec les autorités judiciaires."
+        },
+        "source_url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html"
+      },
+      {
+        "title": {
+          "en": "SIEM operations guidance for logging and auditability",
+          "fr": "Guide d'exploitation SIEM pour la journalisation et l'auditabilité"
+        },
+        "issuing_body": "Kaspersky Security Services (Securelist)",
+        "date": "2026-12-21",
+        "jurisdiction": {
+          "region": "Global",
+          "countries": [
+            "FR",
+            "US",
+            "DE",
+            "GB"
+          ]
+        },
+        "type": "Guidance",
+        "status": "Active",
+        "reference": "SOC-CMM / logging auditability",
+        "affected_sectors": [
+          "Business_Services",
+          "Technology_and_Telecom",
+          "Finance",
+          "Healthcare_and_Life_Sciences"
+        ],
+        "description": {
+          "en": "Kaspersky published a four-stage SIEM operating model covering use-case foundations, context enrichment, alert triage and outcome management. It stresses that centralised logs support investigations and regulatory evidence, while SOC-CMM data shows maturity around 2.0-2.4/5 in many mature markets.",
+          "fr": "Kaspersky a publié un modèle d'exploitation SIEM en quatre étapes couvrant les fondations des cas d'usage, l'enrichissement du contexte, le triage des alertes et la gestion des résultats. Il souligne que les journaux centralisés servent les investigations et la preuve réglementaire, alors que les données SOC-CMM indiquent une maturité de 2,0 à 2,4/5 sur de nombreux marchés matures."
+        },
+        "source_url": "https://securelist.com/structured-approach-to-siem-operations/122372/"
+      },
+      {
+        "title": {
+          "en": "Court deadline forces Navigate360 breach notification",
+          "fr": "Une échéance judiciaire force Navigate360 à notifier sa violation"
+        },
+        "issuing_body": "US court / Navigate360",
+        "date": "2026-12-21",
+        "jurisdiction": {
+          "region": "United States",
+          "countries": [
+            "US"
+          ]
+        },
+        "type": "Court_Ruling",
+        "status": "Active",
+        "reference": "US state breach notification laws",
+        "affected_sectors": [
+          "Education_and_Research",
+          "Technology_and_Telecom"
+        ],
+        "description": {
+          "en": "Navigate360 notified victims only after months of delay and a US court deadline, exposing victims to prolonged credential-stuffing and phishing risk. The case reinforces contractual notification deadlines and litigation-driven compliance pressure for third-party breaches.",
+          "fr": "Navigate360 n'a notifié les victimes qu'après plusieurs mois de retard et une échéance imposée par un tribunal américain, exposant les victimes à un risque prolongé de credential stuffing et d'hameçonnage. L'affaire renforce les délais contractuels de notification et la pression contentieuse sur les violations chez les tiers."
+        },
+        "source_url": "https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/"
+      }
+    ]
+  },
+  "threats_actors": {
+    "geographic_analyse": [
+      {
+        "geographic_zone_name": {
+          "en": "Other",
+          "fr": "Autre"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "Transnational cybercriminal and RaaS ecosystems dominate the period: ShinyHunters, WhiteArmor, Qilin, Dark Project, Space Bears, Global Secret Group and Interlock operate across borders, targeting cloud/SaaS data, healthcare, education, legal services and manufacturing. Agentic offensive frameworks (ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI, Pojun) further lower barriers for opportunistic actors and state proxies, compressing exploitation windows.",
+          "fr": "Les écosystèmes cybercriminels transnationaux et RaaS dominent la période : ShinyHunters, WhiteArmor, Qilin, Dark Project, Space Bears, Global Secret Group et Interlock opèrent sans frontières, ciblant les données cloud/SaaS, la santé, l'éducation, les services juridiques et l'industrie. Les frameworks offensifs agentiques (ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI, Pojun) abaissent encore les barrières pour les acteurs opportunistes et les proxys étatiques, en réduisant les fenêtres d'exploitation."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "United States",
+          "fr": "États-Unis"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "US authorities are increasing legal and regulatory pressure: ShinyHunters members were indicted, AT&T settled for $59M over two breaches, and Congress/Commerce advanced chip-location and kill-switch measures. US victims dominate the breach set (AT&T, Guitar Center, Quest Diagnostics, Logan University, Dark Project victims), while state CIOs place quantum readiness on the 2027 agenda.",
+          "fr": "Les autorités américaines accentuent la pression juridique et réglementaire : des membres de ShinyHunters ont été inculpés, AT&T a réglé 59 M$ pour deux violations, et le Congrès/Commerce ont avancé des mesures de localisation et de kill switch sur les puces. Les victimes américaines dominent le corpus (AT&T, Guitar Center, Quest Diagnostics, Logan University, victimes de Dark Project), tandis que les CIO d'États inscrivent la préparation quantique à l'agenda 2027."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "China",
+          "fr": "Chine"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "China remains central to the geopolitical and supply-chain context: US chip controls target diversion to China, and Japan's revised defence strategy cites Chinese military expansion and Taiwan-related contingency. These tensions shape export-control compliance, semiconductor supply-chain risk and regional cyber threat perceptions.",
+          "fr": "La Chine reste centrale dans le contexte géopolitique et de chaîne d'approvisionnement : les contrôles américains sur les puces visent les détournements vers la Chine, et la stratégie de défense révisée du Japon cite l'expansion militaire chinoise et les scénarios liés à Taïwan. Ces tensions façonnent la conformité aux contrôles à l'exportation, le risque de chaîne d'approvisionnement des semi-conducteurs et la perception régionale de la menace cyber."
+        }
+      },
+      {
+        "geographic_zone_name": {
+          "en": "Russia",
+          "fr": "Russie"
+        },
+        "geographic_zone_strategic_analyse": {
+          "en": "Russia appears mainly through the broader geopolitical alignment with China and North Korea cited in Japan's defence review, and through the Russia-linked ransomware ecosystem that sustains RaaS operations such as Qilin. The report does not attribute a specific state campaign to Russia this period, but the RaaS ecosystem remains a persistent threat to European and US victims.",
+          "fr": "La Russie apparaît surtout à travers l'alignement géopolitique plus large avec la Chine et la Corée du Nord cité dans la revue de défense japonaise, et via l'écosystème de rançongiciels lié à la Russie qui alimente des opérations RaaS comme Qilin. Le rapport n'attribue pas de campagne étatique spécifique à la Russie sur cette période, mais l'écosystème RaaS reste une menace persistante pour les victimes européennes et américaines."
+        }
+      }
+    ],
+    "details": [
+      {
+        "threat_actor_name": "ShinyHunters",
+        "origin_country": "International",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Technology_and_Telecom",
+            "Finance",
+            "Retail_and_Consumer",
+            "Business_Services",
+            "Healthcare_and_Life_Sciences"
+          ],
+          "fr": [
+            "Technologie_et_Télécom",
+            "Finance",
+            "Commerce_de_Détail_et_Consommation",
+            "Services_aux_Entreprises",
+            "Santé_et_Sciences_du_Vivant"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global",
+            "United States",
+            "France",
+            "Netherlands"
+          ],
+          "fr": [
+            "Mondial",
+            "États-Unis",
+            "France",
+            "Pays-Bas"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078",
+          "T1530",
+          "T1567",
+          "T1657",
+          "T1585",
+          "T1110",
+          "T1621"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "BreachForums data theft and extortion",
+            "Cloud/SaaS credential abuse and MFA solicitation",
+            "US indictment and alleged murder-for-hire plot"
+          ],
+          "fr": [
+            "Vol de données et extorsion via BreachForums",
+            "Abus d'identifiants cloud/SaaS et sollicitation MFA",
+            "Acte d'accusation américain et projet présumé de meurtre commandité"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "WhiteArmor",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Cybercriminal",
+          "fr": "Cybercriminel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Finance",
+            "Business_Services"
+          ],
+          "fr": [
+            "Finance",
+            "Services_aux_Entreprises"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "France",
+            "Europe"
+          ],
+          "fr": [
+            "France",
+            "Europe"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1530",
+          "T1567",
+          "T1657",
+          "T1190",
+          "T1557",
+          "T1542",
+          "T1566"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Ardian CRM/KYC breach with 581 GB claimed"
+          ],
+          "fr": [
+            "Violation CRM/KYC d'Ardian avec 581 Go revendiqués"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Qilin",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "RaaS",
+          "fr": "RaaS"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Healthcare_and_Life_Sciences",
+            "Education_and_Research",
+            "Business_Services",
+            "Technology_and_Telecom"
+          ],
+          "fr": [
+            "Santé_et_Sciences_du_Vivant",
+            "Éducation_et_Recherche",
+            "Services_aux_Entreprises",
+            "Technologie_et_Télécom"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "Global",
+            "United States",
+            "Europe"
+          ],
+          "fr": [
+            "Mondial",
+            "États-Unis",
+            "Europe"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1657",
+          "T1490"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "ITS InfoCom leak-site claim",
+            "Logan University 592 GB claim"
+          ],
+          "fr": [
+            "Revendication ITS InfoCom sur site de fuite",
+            "Revendication de 592 Go contre Logan University"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Dark Project",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Healthcare_and_Life_Sciences",
+            "Education_and_Research",
+            "Nonprofit_and_NGO"
+          ],
+          "fr": [
+            "Santé_et_Sciences_du_Vivant",
+            "Éducation_et_Recherche",
+            "Associatif_et_ONG"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States"
+          ],
+          "fr": [
+            "États-Unis"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1567",
+          "T1657"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Pioneer Drive Baptist Church, Premier Care Dental, Totowa Public Schools and Casa Pacifica leak-site claims"
+          ],
+          "fr": [
+            "Revendications Pioneer Drive Baptist Church, Premier Care Dental, Totowa Public Schools et Casa Pacifica"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Space Bears",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Industry_and_Manufacturing",
+            "Retail_and_Consumer"
+          ],
+          "fr": [
+            "Industrie_et_Fabrication",
+            "Commerce_de_Détail_et_Consommation"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "India"
+          ],
+          "fr": [
+            "Inde"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Ravi Autos Sundar (Pvt) Ltd leak-site claim"
+          ],
+          "fr": [
+            "Revendication Ravi Autos Sundar (Pvt) Ltd"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Global Secret Group",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Industry_and_Manufacturing"
+          ],
+          "fr": [
+            "Industrie_et_Fabrication"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States"
+          ],
+          "fr": [
+            "États-Unis"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Tennsco LLC leak-site claim"
+          ],
+          "fr": [
+            "Revendication Tennsco LLC"
+          ]
+        }
+      },
+      {
+        "threat_actor_name": "Interlock",
+        "origin_country": "Unknown",
+        "type": {
+          "en": "Ransomware",
+          "fr": "Rançongiciel"
+        },
+        "targeted_sectors": {
+          "en": [
+            "Business_Services"
+          ],
+          "fr": [
+            "Services_aux_Entreprises"
+          ]
+        },
+        "targeted_regions": {
+          "en": [
+            "United States"
+          ],
+          "fr": [
+            "États-Unis"
+          ]
+        },
+        "mitre_attack_ttps_id": [
+          "T1486",
+          "T1657"
+        ],
+        "campaign_or_operation": {
+          "en": [
+            "Stillman Law Office leak-site claim"
+          ],
+          "fr": [
+            "Revendication Stillman Law Office"
+          ]
+        }
+      }
+    ]
+  },
+  "mitre_attack_ttps": {
+    "ttps_strategic_analyse": {
+      "en": "The period is dominated by initial access through exposed applications and valid accounts, followed by cloud data collection, exfiltration and extortion. Agentic offensive frameworks automate reconnaissance, exploitation and lateral movement, while ShinyHunters and WhiteArmor combine credential abuse, MFA solicitation and cloud/SaaS data theft. Ransomware actors Qilin, Dark Project, Space Bears, Global Secret Group and Interlock rely on encryption, backup inhibition and double extortion. Supply-chain compromise (T1195.002) and CI/CD secret exfiltration are increasingly prominent, alongside mobile kernel exploitation and credential-store theft.",
+      "fr": "La période est dominée par l'accès initial via des applications exposées et des comptes valides, suivi de la collecte de données cloud, de l'exfiltration et de l'extorsion. Les frameworks offensifs agentiques automatisent la reconnaissance, l'exploitation et les mouvements latéraux, tandis que ShinyHunters et WhiteArmor combinent abus d'identifiants, sollicitation MFA et vol de données cloud/SaaS. Les acteurs rançongiciels Qilin, Dark Project, Space Bears, Global Secret Group et Interlock s'appuient sur le chiffrement, l'inhibition des sauvegardes et la double extorsion. La compromission de la chaîne d'approvisionnement (T1195.002) et l'exfiltration de secrets CI/CD sont de plus en plus marquées, aux côtés de l'exploitation de noyaux mobiles et du vol de trousseaux d'identifiants."
+    },
+    "ttps_list": [
+      {
+        "id": "T1190",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Exploit Public-Facing Application",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Agentic offensive frameworks accelerate mass exploitation of Internet-exposed systems (CERTFR-2026-CTI-011, Unit 42).",
+            "Mitel MiCollab KEV flaws, Cisco ASA/FTD CVE-2026-131524 and Apache Traffic Server CVE-2026-150543 are exposed exploitation targets.",
+            "WordPress plugin iZooto CVE-2026-39673 and other CMS components are reachable from the Internet."
+          ],
+          "fr": [
+            "Les frameworks offensifs agentiques accélèrent l'exploitation de masse des systèmes exposés sur Internet (CERTFR-2026-CTI-011, Unit 42).",
+            "Les failles Mitel MiCollab au KEV, Cisco ASA/FTD CVE-2026-131524 et Apache Traffic Server CVE-2026-150543 sont des cibles d'exploitation exposées.",
+            "Le plugin WordPress iZooto CVE-2026-39673 et d'autres composants CMS sont accessibles depuis Internet."
+          ]
+        }
+      },
+      {
+        "id": "T1195.002",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Compromise Software Supply Chain",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "An agentic offensive framework was used in a software supply-chain attack affecting hundreds of entities.",
+            "An infostealer was delivered through a trusted diagnostic software updater.",
+            "CI/CD preview builds and GitHub Actions workflow_run chains leaked production secrets."
+          ],
+          "fr": [
+            "Un framework offensif agentique a été utilisé dans une attaque de chaîne d'approvisionnement logicielle touchant des centaines d'entités.",
+            "Un infostealer a été livré via un updater de logiciel de diagnostic de confiance.",
+            "Les builds CI/CD de prévisualisation et les chaînes GitHub Actions workflow_run ont fuité des secrets de production."
+          ]
+        }
+      },
+      {
+        "id": "T1486",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Data Encrypted for Impact",
+        "frequency": 1,
+        "severity": "critical",
+        "context": {
+          "en": [
+            "Qilin, Dark Project, Space Bears, Global Secret Group and Interlock are ransomware/RaaS actors.",
+            "Dark Project claims healthcare, education and nonprofit victims with hundreds of GB of data.",
+            "Manufacturing victims Tennsco LLC and Ravi Autos Sundar face production disruption risk."
+          ],
+          "fr": [
+            "Qilin, Dark Project, Space Bears, Global Secret Group et Interlock sont des acteurs rançongiciels/RaaS.",
+            "Dark Project revendique des victimes dans la santé, l'éducation et les associations avec des centaines de Go de données.",
+            "Les victimes industrielles Tennsco LLC et Ravi Autos Sundar font face à un risque d'arrêt de production."
+          ]
+        }
+      },
+      {
+        "id": "T1078",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Valid Accounts",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "ShinyHunters and WhiteArmor use valid credentials to access cloud/SaaS environments and CRM/KYC data.",
+            "Swiss canton staff database exposure may enable reuse of valid accounts for police and judges.",
+            "Credential stuffing and password spraying remain effective against exposed authentication surfaces."
+          ],
+          "fr": [
+            "ShinyHunters et WhiteArmor utilisent des identifiants valides pour accéder aux environnements cloud/SaaS et aux données CRM/KYC.",
+            "L'exposition de la base du personnel d'un canton suisse peut permettre la réutilisation de comptes valides de policiers et de juges.",
+            "Le credential stuffing et le password spraying restent efficaces contre les surfaces d'authentification exposées."
+          ]
+        }
+      },
+      {
+        "id": "T1530",
+        "tactic": {
+          "en": "Collection",
+          "fr": "Collecte"
+        },
+        "technique_name": "Data from Cloud Storage",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "WhiteArmor claimed 581 GB of Ardian CRM/KYC and investment data.",
+            "ShinyHunters targets cloud/SaaS repositories and customer databases for extortion.",
+            "Swiss canton staff database and HR data were accessed and published."
+          ],
+          "fr": [
+            "WhiteArmor a revendiqué 581 Go de données CRM/KYC et d'investissement d'Ardian.",
+            "ShinyHunters cible les dépôts cloud/SaaS et les bases clients à des fins d'extorsion.",
+            "La base du personnel et les données RH d'un canton suisse ont été consultées et publiées."
+          ]
+        }
+      },
+      {
+        "id": "T1567",
+        "tactic": {
+          "en": "Exfiltration",
+          "fr": "Exfiltration"
+        },
+        "technique_name": "Exfiltration Over Web Service",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Dark Project exfiltrates healthcare, education and nonprofit data before leak-site publication.",
+            "WhiteArmor and ShinyHunters move CRM/KYC and customer data to external services.",
+            "CI/CD preview builds exfiltrated secrets to public collection services such as ntfy.sh and webhook.site."
+          ],
+          "fr": [
+            "Dark Project exfiltre des données de santé, d'éducation et d'associations avant publication sur site de fuite.",
+            "WhiteArmor et ShinyHunters transfèrent des données CRM/KYC et clients vers des services externes.",
+            "Les builds CI/CD de prévisualisation ont exfiltré des secrets vers des services publics comme ntfy.sh et webhook.site."
+          ]
+        }
+      },
+      {
+        "id": "T1657",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Financial Theft",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "ShinyHunters, WhiteArmor, Qilin, Dark Project and Interlock use data theft for extortion and resale.",
+            "Double extortion combines leak-site publication with financial demands.",
+            "Crédit Mutuel Arkéa cyberattack caused an estimated €100M prejudice."
+          ],
+          "fr": [
+            "ShinyHunters, WhiteArmor, Qilin, Dark Project et Interlock utilisent le vol de données pour l'extorsion et la revente.",
+            "La double extorsion combine publication sur site de fuite et demandes financières.",
+            "La cyberattaque contre Crédit Mutuel Arkéa a causé un préjudice estimé à 100 M€."
+          ]
+        }
+      },
+      {
+        "id": "T1110",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Brute Force",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "ShinyHunters and credential-stuffing campaigns target exposed authentication services.",
+            "Account lockout alone does not stop low-volume password spraying or valid-credential stuffing."
+          ],
+          "fr": [
+            "ShinyHunters et les campagnes de credential stuffing ciblent les services d'authentification exposés.",
+            "Le verrouillage de compte seul n'arrête ni le password spraying à faible volume ni le credential stuffing sur identifiants valides."
+          ]
+        }
+      },
+      {
+        "id": "T1621",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Multi-Factor Authentication Request Generation",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "ShinyHunters uses fraudulent MFA solicitations to bypass multifactor authentication.",
+            "FIDO2/WebAuthn hardware keys are recommended to resist MFA fatigue and device-code phishing."
+          ],
+          "fr": [
+            "ShinyHunters utilise des sollicitations MFA frauduleuses pour contourner l'authentification multifacteur.",
+            "Les clés matérielles FIDO2/WebAuthn sont recommandées pour résister au MFA fatigue et au device-code phishing."
+          ]
+        }
+      },
+      {
+        "id": "T1566",
+        "tactic": {
+          "en": "Initial Access",
+          "fr": "Accès initial"
+        },
+        "technique_name": "Phishing",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "WhiteArmor's TTP set includes phishing for initial access to financial and CRM environments.",
+            "Post-breach phishing is expected against victims of AT&T, Yazio, UK tax authority and media leaks."
+          ],
+          "fr": [
+            "Le jeu de TTP de WhiteArmor inclut l'hameçonnage pour l'accès initial aux environnements financiers et CRM.",
+            "Un hameçonnage post-fuite est attendu contre les victimes d'AT&T, Yazio, de l'administration fiscale britannique et des médias."
+          ]
+        }
+      },
+      {
+        "id": "T1595",
+        "tactic": {
+          "en": "Reconnaissance",
+          "fr": "Reconnaissance"
+        },
+        "technique_name": "Active Scanning",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Agentic offensive frameworks automate large-scale scanning and reconnaissance.",
+            "Unit 42 observed a 113% rise in Internet-detectable AOF platforms between October and December 2026."
+          ],
+          "fr": [
+            "Les frameworks offensifs agentiques automatisent le balayage et la reconnaissance à grande échelle.",
+            "Unit 42 a observé une hausse de 113 % des plateformes AOF détectables sur Internet entre octobre et décembre 2026."
+          ]
+        }
+      },
+      {
+        "id": "T1021",
+        "tactic": {
+          "en": "Lateral Movement",
+          "fr": "Mouvement latéral"
+        },
+        "technique_name": "Remote Services",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Agentic frameworks accelerate lateral movement over SSH, SMB, RDP and WinRM.",
+            "Ransomware actors exploit remote services to propagate across healthcare, education and manufacturing networks."
+          ],
+          "fr": [
+            "Les frameworks agentiques accélèrent les mouvements latéraux via SSH, SMB, RDP et WinRM.",
+            "Les acteurs rançongiciels exploitent les services distants pour se propager dans les réseaux de santé, d'éducation et d'industrie."
+          ]
+        }
+      },
+      {
+        "id": "T1555",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Credentials from Password Stores",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "An infostealer delivered via a trusted updater targeted credential stores.",
+            "Mobile malware GhostBroker/DarkSwordBroker targets crypto keychains and wallets."
+          ],
+          "fr": [
+            "Un infostealer livré via un updater de confiance ciblait les trousseaux d'identifiants.",
+            "Le malware mobile GhostBroker/DarkSwordBroker cible les trousseaux de clés crypto et les portefeuilles."
+          ]
+        }
+      },
+      {
+        "id": "T1490",
+        "tactic": {
+          "en": "Impact",
+          "fr": "Impact"
+        },
+        "technique_name": "Inhibit System Recovery",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Qilin RaaS operations typically delete or disable backups and recovery mechanisms before encryption.",
+            "Ransomware playbooks emphasize immutable offline backups and restoration testing."
+          ],
+          "fr": [
+            "Les opérations RaaS de Qilin suppriment ou désactivent généralement les sauvegardes et mécanismes de restauration avant chiffrement.",
+            "Les playbooks rançongiciels insistent sur les sauvegardes hors ligne immuables et les tests de restauration."
+          ]
+        }
+      },
+      {
+        "id": "T1110.003",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Password Spraying",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Low-volume password spraying across many accounts evades account lockout thresholds.",
+            "Detection requires correlating failed authentications across Windows 4625 and IdP/SSO logs."
+          ],
+          "fr": [
+            "Le password spraying à faible volume sur de nombreux comptes contourne les seuils de verrouillage.",
+            "La détection exige de corréler les échecs d'authentification Windows 4625 et les journaux IdP/SSO."
+          ]
+        }
+      },
+      {
+        "id": "T1110.004",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Credential Stuffing",
+        "frequency": 1,
+        "severity": "high",
+        "context": {
+          "en": [
+            "Credential stuffing uses valid leaked credentials and does not trigger lockouts.",
+            "Breaches at AT&T, Yazio, UK tax authority and media outlets increase reusable credential exposure."
+          ],
+          "fr": [
+            "Le credential stuffing utilise des identifiants valides fuités et ne déclenche pas de verrouillage.",
+            "Les fuites chez AT&T, Yazio, l'administration fiscale britannique et des médias augmentent l'exposition à la réutilisation d'identifiants."
+          ]
+        }
+      },
+      {
+        "id": "T1585",
+        "tactic": {
+          "en": "Resource Development",
+          "fr": "Développement de ressources"
+        },
+        "technique_name": "Establish Accounts",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "ShinyHunters is associated with identity impersonation and account establishment for criminal operations.",
+            "BreachForums and leak-site personas support extortion and data resale."
+          ],
+          "fr": [
+            "ShinyHunters est associé à l'usurpation d'identité et à la création de comptes pour des opérations criminelles.",
+            "BreachForums et les personas de sites de fuite soutiennent l'extorsion et la revente de données."
+          ]
+        }
+      },
+      {
+        "id": "T1557",
+        "tactic": {
+          "en": "Credential Access",
+          "fr": "Accès aux identifiants"
+        },
+        "technique_name": "Adversary-in-the-Middle",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "WhiteArmor's TTP set includes adversary-in-the-middle techniques for credential and session interception.",
+            "Session token theft enables authenticated requests and cloud data access."
+          ],
+          "fr": [
+            "Le jeu de TTP de WhiteArmor inclut des techniques adversary-in-the-middle pour intercepter identifiants et sessions.",
+            "Le vol de jetons de session permet des requêtes authentifiées et l'accès aux données cloud."
+          ]
+        }
+      },
+      {
+        "id": "T1059.004",
+        "tactic": {
+          "en": "Execution",
+          "fr": "Exécution"
+        },
+        "technique_name": "Command and Scripting Interpreter: Unix Shell",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Sigma rule 'Linux HackTool Execution' was corrected to improve detection of hacking tools run from Unix shells.",
+            "Linux servers are primary targets for automated exploitation and post-exploitation tooling."
+          ],
+          "fr": [
+            "La règle Sigma 'Linux HackTool Execution' a été corrigée pour améliorer la détection des outils de hacking exécutés depuis des shells Unix.",
+            "Les serveurs Linux sont des cibles privilégiées pour l'exploitation automatisée et les outils de post-exploitation."
+          ]
+        }
+      },
+      {
+        "id": "T1105",
+        "tactic": {
+          "en": "Command and Control",
+          "fr": "Commande et contrôle"
+        },
+        "technique_name": "Ingress Tool Transfer",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Hacking tools are downloaded to Linux systems via curl, wget or scp before execution.",
+            "Sigma guidance recommends hunting binaries in /tmp, /dev/shm and user directories."
+          ],
+          "fr": [
+            "Des outils de hacking sont téléchargés sur des systèmes Linux via curl, wget ou scp avant exécution.",
+            "Les recommandations Sigma préconisent de chasser les binaires dans /tmp, /dev/shm et les répertoires utilisateurs."
+          ]
+        }
+      },
+      {
+        "id": "T1046",
+        "tactic": {
+          "en": "Discovery",
+          "fr": "Découverte"
+        },
+        "technique_name": "Network Service Discovery",
+        "frequency": 1,
+        "severity": "medium",
+        "context": {
+          "en": [
+            "Agentic offensive frameworks automate network service discovery before exploitation.",
+            "High-frequency internal scanning and service enumeration are detection opportunities."
+          ],
+          "fr": [
+            "Les frameworks offensifs agentiques automatisent la découverte des services réseau avant exploitation.",
+            "Le balayage interne à haute fréquence et l'énumération de services sont des opportunités de détection."
+          ]
+        }
+      },
+      {
+        "id": "T1542",
+        "tactic": {
+          "en": "Persistence",
+          "fr": "Persistance"
+        },
+        "technique_name": "Pre-OS Boot",
+        "frequency": 1,
+        "severity": "low",
+        "context": {
+          "en": [
+            "WhiteArmor's TTP list includes pre-OS boot persistence, relevant to long-term compromise of financial environments.",
+            "No specific bootkit sample is detailed in the report."
+          ],
+          "fr": [
+            "La liste de TTP de WhiteArmor inclut la persistance pré-OS, pertinente pour une compromission durable d'environnements financiers.",
+            "Aucun échantillon de bootkit spécifique n'est détaillé dans le rapport."
+          ]
+        }
+      }
+    ]
+  },
+  "vulnerabilities": {
+    "analyse": {
+      "en": "The vulnerability set is dominated by actively exploited CISA KEV Mitel MiCollab flaws (MISA-2026-0015), max-severity Cisco ASA/FTD CVE-2026-131524 and Apache Traffic Server CVE-2026-150543, and critical authentication bypasses in Keycloak (CVE-2026-127227) and Oracle Database (CVE-2026-127507). Active mobile exploitation targets Android kernel flaws CVE-2026-43499/CVE-2026-43284 and iOS CVE-2025-43520 via GhostBroker/DarkSwordBroker. Supply-chain and CI/CD exposure is reinforced by GitLab ExifTool RCE CVE-2026-151084 and AWS Serverless MCP template injection CVE-2026-155803. WordPress plugin iZooto CVE-2026-39673 has low EPSS (0.27%) but adds to CMS attack surface. Prioritise KEV, CVSS 10.0/9.x Internet-facing systems, then active mobile and CI/CD flaws.",
+      "fr": "Le corpus est dominé par les failles Mitel MiCollab inscrites au CISA KEV et activement exploitées (MISA-2026-0015), les vulnérabilités maximales Cisco ASA/FTD CVE-2026-131524 et Apache Traffic Server CVE-2026-150543, et les contournements d'authentification critiques dans Keycloak (CVE-2026-127227) et Oracle Database (CVE-2026-127507). L'exploitation mobile active cible les failles du noyau Android CVE-2026-43499/CVE-2026-43284 et iOS CVE-2025-43520 via GhostBroker/DarkSwordBroker. L'exposition chaîne d'approvisionnement et CI/CD est renforcée par le RCE GitLab ExifTool CVE-2026-151084 et l'injection de template AWS Serverless MCP CVE-2026-155803. Le plugin WordPress iZooto CVE-2026-39673 a un EPSS faible (0,27 %) mais accroît la surface d'attaque CMS. Prioriser les KEV, les systèmes exposés CVSS 10.0/9.x, puis les failles mobiles actives et CI/CD."
+    },
+    "list": [
+      {
+        "cve_id": "CVE-2026-146868",
+        "cvss_score": 9.9,
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Mitel MiCollab 10.3 (10.3.0.18) and earlier; MiVoice Business Solution Virtual Instance R2.1.0.9-5 and earlier",
+        "affected_product_vendor": "Mitel",
+        "vulnerability_type": {
+          "en": [
+            "Arbitrary File Upload",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Téléversement arbitraire de fichier",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Arbitrary file upload in MiCollab Client Service leads to code execution, web-shell deployment and domain credential theft. Apply Mitel MISA-2026-0015 and restrict MiCollab exposure.",
+          "fr": "Le téléversement arbitraire de fichier dans MiCollab Client Service conduit à l'exécution de code, au déploiement de web shells et au vol d'identifiants de domaine. Appliquer Mitel MISA-2026-0015 et restreindre l'exposition de MiCollab."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1105"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-146888",
+        "cvss_score": 9.0,
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Mitel MiCollab 10.3 and earlier; MiVB SVI R2.1.0.9-5 and earlier",
+        "affected_product_vendor": "Mitel",
+        "vulnerability_type": {
+          "en": [
+            "Command Injection",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Injection de commandes",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated command injection in the AWV component allows arbitrary system commands and full host compromise. Apply MISA-2026-0015 and restrict AWV exposure.",
+          "fr": "Une injection de commandes non authentifiée dans le composant AWV permet des commandes système arbitraires et la compromission complète de l'hôte. Appliquer MISA-2026-0015 et restreindre l'exposition d'AWV."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-155112",
+        "cvss_score": 8.8,
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Mitel MiCollab 10.3 and earlier; MiVB SVI R2.1.0.9-5 and earlier",
+        "affected_product_vendor": "Mitel",
+        "vulnerability_type": {
+          "en": [
+            "Command Injection",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Injection de commandes",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Authenticated command injection in AWV allows system command execution with service privileges. Apply MISA-2026-0015, enforce MFA and monitor AWV activity.",
+          "fr": "Une injection de commandes authentifiée dans AWV permet l'exécution de commandes système avec les privilèges du service. Appliquer MISA-2026-0015, imposer le MFA et surveiller l'activité AWV."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-155111",
+        "cvss_score": 8.1,
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Mitel MiCollab 10.3 and earlier; MiVB SVI R2.1.0.9-5 and earlier",
+        "affected_product_vendor": "Mitel",
+        "vulnerability_type": {
+          "en": [
+            "Command Injection",
+            "Insecure Web Server Configuration"
+          ],
+          "fr": [
+            "Injection de commandes",
+            "Configuration non sécurisée du serveur web"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Command injection in AWV via insecure web server configuration enables unauthenticated code execution. Apply MISA-2026-0015 and prohibit execution in upload directories.",
+          "fr": "Une injection de commandes dans AWV via une configuration non sécurisée du serveur web permet une exécution de code non authentifiée. Appliquer MISA-2026-0015 et interdire l'exécution dans les répertoires de téléversement."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-155117",
+        "cvss_score": 7.8,
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Mitel MiCollab 10.3 and earlier; MiVB SVI R2.1.0.9-5 and earlier",
+        "affected_product_vendor": "Mitel",
+        "vulnerability_type": {
+          "en": [
+            "Privilege Escalation"
+          ],
+          "fr": [
+            "Élévation de privilèges"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Privilege escalation in NuPoint Unified Messaging allows administrative/root command execution. Apply MISA-2026-0015 and restrict local access.",
+          "fr": "Une élévation de privilèges dans NuPoint Unified Messaging permet l'exécution de commandes administrateur/root. Appliquer MISA-2026-0015 et restreindre l'accès local."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2017-10271",
+        "cvss_score": 7.5,
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Oracle WebLogic Server (wls-wsat component)",
+        "affected_product_vendor": "Oracle",
+        "vulnerability_type": {
+          "en": [
+            "Unsafe XML Deserialization",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Désérialisation XML non sécurisée",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unsafe XML deserialization in wls-wsat enables remote code execution. The report links exploitation to exposure of 8.5M UK tax records. Patch or disable wls-wsat and remove WebLogic from direct Internet exposure.",
+          "fr": "Une désérialisation XML non sécurisée dans wls-wsat permet l'exécution de code à distance. Le rapport relie l'exploitation à l'exposition de 8,5 M d'enregistrements fiscaux britanniques. Corriger ou désactiver wls-wsat et retirer WebLogic de l'exposition directe à Internet."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-146859",
+        "cvss_score": 7.2,
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Mitel MiCollab 10.3 and earlier; MiVB SVI R2.1.0.9-5 and earlier",
+        "affected_product_vendor": "Mitel",
+        "vulnerability_type": {
+          "en": [
+            "Command Injection"
+          ],
+          "fr": [
+            "Injection de commandes"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Authenticated administrator command injection in AWV allows system command execution. Apply MISA-2026-0015, enforce MFA and monitor admin actions.",
+          "fr": "Une injection de commandes par un administrateur authentifié dans AWV permet l'exécution de commandes système. Appliquer MISA-2026-0015, imposer le MFA et surveiller les actions d'administration."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-146857",
+        "cvss_score": 7.2,
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Mitel MiCollab 10.3 and earlier; MiVB SVI R2.1.0.9-5 and earlier",
+        "affected_product_vendor": "Mitel",
+        "vulnerability_type": {
+          "en": [
+            "SQL Injection",
+            "Command Injection"
+          ],
+          "fr": [
+            "Injection SQL",
+            "Injection de commandes"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "SQL injection in AWV leads to system command execution and database compromise. Apply MISA-2026-0015 and monitor anomalous SQL queries.",
+          "fr": "Une injection SQL dans AWV conduit à l'exécution de commandes système et à la compromission de la base. Appliquer MISA-2026-0015 et surveiller les requêtes SQL anormales."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-146879",
+        "cvss_score": 6.5,
+        "epss_score": "N/A",
+        "cisa_kev": true,
+        "affected_product": "Mitel MiCollab 10.3 and earlier; MiVB SVI R2.1.0.9-5 and earlier",
+        "affected_product_vendor": "Mitel",
+        "vulnerability_type": {
+          "en": [
+            "Hardcoded Credentials"
+          ],
+          "fr": [
+            "Identifiants codés en dur"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Hardcoded credentials in AWV allow unauthenticated access to conferencing functions. Apply MISA-2026-0015 and restrict AWV exposure.",
+          "fr": "Des identifiants codés en dur dans AWV permettent un accès non authentifié aux fonctions de conférence. Appliquer MISA-2026-0015 et restreindre l'exposition d'AWV."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-131524",
+        "cvss_score": 10.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Cisco Secure Firewall ASA and FTD VPN web server",
+        "affected_product_vendor": "Cisco",
+        "vulnerability_type": {
+          "en": [
+            "Buffer Overflow",
+            "Remote Code Execution",
+            "Denial of Service"
+          ],
+          "fr": [
+            "Débordement de tampon",
+            "Exécution de code à distance",
+            "Déni de service"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Buffer overflow in the VPN web server can cause denial of service or root code execution on perimeter security devices. Apply Cisco fixes and restrict VPN web-server exposure.",
+          "fr": "Un débordement de tampon dans le serveur web VPN peut provoquer un déni de service ou une exécution de code root sur les équipements de sécurité périmétrique. Appliquer les correctifs Cisco et restreindre l'exposition du serveur web VPN."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-150543",
+        "cvss_score": 10.0,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Apache Traffic Server 10.2.0 to 10.2.1",
+        "affected_product_vendor": "Apache Software Foundation",
+        "vulnerability_type": {
+          "en": [
+            "Access Control Bypass"
+          ],
+          "fr": [
+            "Contournement de contrôle d'accès"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "IP-based remap ACL bypass allows unauthenticated access to protected proxy resources. Apply ASF fixes and verify plugin-provided client addresses.",
+          "fr": "Un contournement des ACL de remap basées sur l'IP client permet un accès non authentifié à des ressources protégées par le proxy. Appliquer les correctifs ASF et vérifier les adresses client fournies par les plugins."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156925",
+        "cvss_score": 9.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Ikaros 0.11.0 before 1.2.7",
+        "affected_product_vendor": "Ikaros",
+        "vulnerability_type": {
+          "en": [
+            "Missing Authentication",
+            "Administrative Compromise"
+          ],
+          "fr": [
+            "Authentification manquante",
+            "Compromission administrative"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Missing authentication for a critical function allows unauthenticated administrative compromise and secret exposure. Update to 1.2.7 and protect /actuator/** and /console.",
+          "fr": "L'absence d'authentification pour une fonction critique permet une compromission administrative non authentifiée et l'exposition de secrets. Mettre à jour vers 1.2.7 et protéger /actuator/** et /console."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-127507",
+        "cvss_score": 9.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Oracle Database XML Database component up to 23.26.3",
+        "affected_product_vendor": "Oracle",
+        "vulnerability_type": {
+          "en": [
+            "Remote Code Execution",
+            "Authentication Bypass"
+          ],
+          "fr": [
+            "Exécution de code à distance",
+            "Contournement d'authentification"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated remote code execution in Oracle XML Database can compromise database data and host. Apply the December 2026 Oracle patch and restrict network access.",
+          "fr": "Une exécution de code à distance non authentifiée dans Oracle XML Database peut compromettre les données et l'hôte. Appliquer le correctif Oracle de décembre 2026 et restreindre l'accès réseau."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156964",
+        "cvss_score": 9.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Khoj 1.42.0 before 2.0.0 (VNC port 5900)",
+        "affected_product_vendor": "Khoj",
+        "vulnerability_type": {
+          "en": [
+            "Insecure Default Configuration",
+            "Hardcoded Password"
+          ],
+          "fr": [
+            "Configuration par défaut non sécurisée",
+            "Mot de passe codé en dur"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Exposed VNC service with hardcoded password allows root host takeover. Update to 2.0.0 and restrict port 5900 to trusted networks.",
+          "fr": "Un service VNC exposé avec mot de passe codé en dur permet la prise de contrôle root de l'hôte. Mettre à jour vers 2.0.0 et restreindre le port 5900 aux réseaux de confiance."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156935",
+        "cvss_score": 9.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "SModelS before 3.3.0",
+        "affected_product_vendor": "SModelS",
+        "vulnerability_type": {
+          "en": [
+            "Eval Injection",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Injection eval",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated eval injection allows arbitrary code execution with server user privileges. Update to 3.3.0 and restrict database socket access.",
+          "fr": "Une injection eval non authentifiée permet l'exécution de code arbitraire avec les privilèges de l'utilisateur du serveur. Mettre à jour vers 3.3.0 et restreindre l'accès au socket de base de données."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-127227",
+        "cvss_score": 9.6,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Keycloak upstream 26.8.2; Red Hat build 26.4/26.6; RH-SSO 7.6 with external identity brokering",
+        "affected_product_vendor": "Keycloak / Red Hat",
+        "vulnerability_type": {
+          "en": [
+            "Authentication Bypass",
+            "Identity Spoofing"
+          ],
+          "fr": [
+            "Contournement d'authentification",
+            "Usurpation d'identité"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Authentication bypass via active-user manipulation in broker sessions can compromise realms and federated applications. Update to Keycloak 26.8.3 or apply RHSA-2026:115617/115627/115640; disable external brokering if patching is delayed.",
+          "fr": "Un contournement d'authentification via la manipulation de l'utilisateur actif dans les sessions broker peut compromettre les realms et applications fédérées. Mettre à jour vers Keycloak 26.8.3 ou appliquer RHSA-2026:115617/115627/115640 ; désactiver le brokering externe si le patch est retardé."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156583",
+        "cvss_score": 9.4,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "TOTOLINK A3700R firmware 9.1.2u.6322_20220609",
+        "affected_product_vendor": "TOTOLINK",
+        "vulnerability_type": {
+          "en": [
+            "OS Command Injection"
+          ],
+          "fr": [
+            "Injection de commandes OS"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "OS command injection via the mac parameter in setStaticDhcpRules allows arbitrary code execution on the router. Update firmware and disable WAN administration.",
+          "fr": "Une injection de commandes OS via le paramètre mac dans setStaticDhcpRules permet l'exécution de code arbitraire sur le routeur. Mettre à jour le firmware et désactiver l'administration WAN."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156926",
+        "cvss_score": 8.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Ikaros 0.13.0 before 1.2.7",
+        "affected_product_vendor": "Ikaros",
+        "vulnerability_type": {
+          "en": [
+            "Incorrect Authorization",
+            "Privilege Escalation"
+          ],
+          "fr": [
+            "Autorisation incorrecte",
+            "Élévation de privilèges"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Incorrect authorization allows an authenticated user to become administrator and compromise the Ikaros instance. Update to 1.2.7 and review role assignments.",
+          "fr": "Une autorisation incorrecte permet à un utilisateur authentifié de devenir administrateur et de compromettre l'instance Ikaros. Mettre à jour vers 1.2.7 et revoir les attributions de rôles."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-97391",
+        "cvss_score": 8.8,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Pheditor 2.0.6 and earlier",
+        "affected_product_vendor": "Pheditor",
+        "vulnerability_type": {
+          "en": [
+            "Command Whitelist Bypass",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Contournement de liste blanche de commandes",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Argument injection bypasses the command whitelist and enables remote code execution. Update to 2.0.7 and restrict terminal/admin access.",
+          "fr": "Une injection d'arguments contourne la liste blanche de commandes et permet l'exécution de code à distance. Mettre à jour vers 2.0.7 et restreindre l'accès terminal/administration."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156928",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Xastir up to 2.2.6 (UDP server port 2023)",
+        "affected_product_vendor": "Xastir",
+        "vulnerability_type": {
+          "en": [
+            "NULL Pointer Dereference",
+            "Denial of Service"
+          ],
+          "fr": [
+            "Déréférencement de pointeur NULL",
+            "Déni de service"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "NULL pointer dereference causes UDP server denial of service until restart. Update beyond 2.2.6 and restrict UDP 2023 exposure.",
+          "fr": "Un déréférencement de pointeur NULL provoque un déni de service du serveur UDP jusqu'au redémarrage. Mettre à jour au-delà de 2.2.6 et restreindre l'exposition UDP 2023."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156927",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Xastir up to 2.2.6 (TCP/UDP server port 2023)",
+        "affected_product_vendor": "Xastir",
+        "vulnerability_type": {
+          "en": [
+            "Stack-Based Buffer Overflow",
+            "Denial of Service"
+          ],
+          "fr": [
+            "Débordement de tampon basé sur la pile",
+            "Déni de service"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Stack-based buffer overflow causes Xastir server denial of service. Update to a fixed commit and restrict port 2023 access.",
+          "fr": "Un débordement de tampon basé sur la pile provoque un déni de service du serveur Xastir. Mettre à jour vers un commit corrigé et restreindre l'accès au port 2023."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156956",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Bowser 2.8.0 before 2.15.0",
+        "affected_product_vendor": "Bowser",
+        "vulnerability_type": {
+          "en": [
+            "Regular Expression Denial of Service"
+          ],
+          "fr": [
+            "Déni de service par expression régulière"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "ReDoS in Firefox-on-iPad parsing blocks the Node.js event loop and causes application denial of service. Update to 2.15.0 and limit User-Agent size.",
+          "fr": "Un ReDoS dans l'analyse Firefox sur iPad bloque la boucle d'événements Node.js et provoque un déni de service applicatif. Mettre à jour vers 2.15.0 et limiter la taille des User-Agent."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156952",
+        "cvss_score": 8.7,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Semantic MediaWiki 2.5.0 to 7.4.x (fixed in 7.5.0)",
+        "affected_product_vendor": "Semantic MediaWiki",
+        "vulnerability_type": {
+          "en": [
+            "Algorithmic Complexity Denial of Service"
+          ],
+          "fr": [
+            "Déni de service par complexité algorithmique"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Algorithmic complexity causes CPU saturation and MediaWiki unavailability. Update to 7.5.0 and apply rate limiting.",
+          "fr": "Une complexité algorithmique provoque une saturation CPU et l'indisponibilité de MediaWiki. Mettre à jour vers 7.5.0 et appliquer un rate limiting."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156939",
+        "cvss_score": 8.5,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Cogent3 up to 2026.12.11",
+        "affected_product_vendor": "Cogent3",
+        "vulnerability_type": {
+          "en": [
+            "Unsafe Deserialization",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Désérialisation non sécurisée",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unsafe JSON deserialization allows arbitrary code execution when loading untrusted files. Update and avoid loading untrusted JSON.",
+          "fr": "Une désérialisation JSON non sécurisée permet l'exécution de code arbitraire lors du chargement de fichiers non fiables. Mettre à jour et éviter de charger du JSON non fiable."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156938",
+        "cvss_score": 8.5,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "FinalCif up to 182",
+        "affected_product_vendor": "FinalCif",
+        "vulnerability_type": {
+          "en": [
+            "Eval Injection",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Injection eval",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Eval injection allows arbitrary code execution with user privileges. Update and sanitize symmetry-operation translations.",
+          "fr": "Une injection eval permet l'exécution de code arbitraire avec les privilèges de l'utilisateur. Mettre à jour et assainir les traductions d'opérations de symétrie."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156937",
+        "cvss_score": 8.5,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "cmaqsatproc before 0.5.3",
+        "affected_product_vendor": "cmaqsatproc",
+        "vulnerability_type": {
+          "en": [
+            "Eval Injection",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Injection eval",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Eval injection in GRIDDESC processing allows arbitrary code execution. Update to 0.5.3 and validate inputs.",
+          "fr": "Une injection eval dans le traitement GRIDDESC permet l'exécution de code arbitraire. Mettre à jour vers 0.5.3 et valider les entrées."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156934",
+        "cvss_score": 8.5,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Crystals up to 1.7.0 (fixed in 1.7.1)",
+        "affected_product_vendor": "Crystals",
+        "vulnerability_type": {
+          "en": [
+            "Eval Injection",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Injection eval",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Eval injection when loading CIF files allows arbitrary code execution. Update to 1.7.1 and avoid untrusted CIF parsing.",
+          "fr": "Une injection eval lors du chargement de fichiers CIF permet l'exécution de code arbitraire. Mettre à jour vers 1.7.1 et éviter l'analyse de CIF non fiables."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156933",
+        "cvss_score": 8.5,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "cif2ice before 0.4.2",
+        "affected_product_vendor": "cif2ice",
+        "vulnerability_type": {
+          "en": [
+            "Eval Injection",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Injection eval",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Eval injection allows arbitrary code and system command execution. Update to 0.4.2 and avoid untrusted CIF files.",
+          "fr": "Une injection eval permet l'exécution de code arbitraire et de commandes système. Mettre à jour vers 0.4.2 et éviter les fichiers CIF non fiables."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156932",
+        "cvss_score": 8.5,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "pywatershed through 3.0.0",
+        "affected_product_vendor": "DOI-USGS",
+        "vulnerability_type": {
+          "en": [
+            "Unsafe Deserialization",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Désérialisation non sécurisée",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unsafe PyYAML yaml.Loader deserialization allows arbitrary code execution. Update, use yaml.safe_load and sign configuration files.",
+          "fr": "Une désérialisation PyYAML yaml.Loader non sécurisée permet l'exécution de code arbitraire. Mettre à jour, utiliser yaml.safe_load et signer les fichiers de configuration."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156963",
+        "cvss_score": 8.4,
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "WebToApp before 2.8.2 (WtaExtBridge JavaScript interface)",
+        "affected_product_vendor": "WebToApp",
+        "vulnerability_type": {
+          "en": [
+            "Incorrect Authorization",
+            "Session Cookie Theft"
+          ],
+          "fr": [
+            "Autorisation incorrecte",
+            "Vol de cookies de session"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Incorrect authorization in WtaExtBridge allows session cookie theft and authenticated requests. Update to 2.8.2 and verify caller validation.",
+          "fr": "Une autorisation incorrecte dans WtaExtBridge permet le vol de cookies de session et des requêtes authentifiées. Mettre à jour vers 2.8.2 et vérifier la validation des appelants."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-39673",
+        "cvss_score": 5.3,
+        "epss_score": "0.27%",
+        "cisa_kev": false,
+        "affected_product": "WordPress plugin izooto-web-push up to 3.7.20",
+        "affected_product_vendor": "shrikantkale",
+        "vulnerability_type": {
+          "en": [
+            "Missing Authorization"
+          ],
+          "fr": [
+            "Autorisation manquante"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Missing authorization in izooto-web-push allows unauthenticated modification of plugin configuration. Update the plugin and restrict /wp-admin access.",
+          "fr": "Une autorisation manquante dans izooto-web-push permet la modification non authentifiée de la configuration du plugin. Mettre à jour le plugin et restreindre l'accès à /wp-admin."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-155803",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "AWS Serverless MCP Server before 0.2.5",
+        "affected_product_vendor": "AWS",
+        "vulnerability_type": {
+          "en": [
+            "Template Injection",
+            "Cloud Resource Abuse"
+          ],
+          "fr": [
+            "Injection de template",
+            "Abus de ressources cloud"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Template injection in the MCP deployment tool allows unauthorized AWS resources, IAM roles and CloudFront content alteration. Update to 0.2.5 or disable --allow-write.",
+          "fr": "Une injection de template dans l'outil de déploiement MCP permet la création non autorisée de ressources AWS, de rôles IAM et l'altération de contenu CloudFront. Mettre à jour vers 0.2.5 ou désactiver --allow-write."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1078"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-151084",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "GitLab CE/EE 19.6.4, 19.5.11 and 19.4.13 (embedded ExifTool)",
+        "affected_product_vendor": "GitLab",
+        "vulnerability_type": {
+          "en": [
+            "Perl Code Execution",
+            "Remote Code Execution"
+          ],
+          "fr": [
+            "Exécution de code Perl",
+            "Exécution de code à distance"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Embedded ExifTool image processing allows Perl code execution on the GitLab server. Update to 19.6.4, 19.5.11 or 19.4.13 and restrict image uploads.",
+          "fr": "Le traitement d'images ExifTool embarqué permet l'exécution de code Perl sur le serveur GitLab. Mettre à jour vers 19.6.4, 19.5.11 ou 19.4.13 et restreindre les téléversements d'images."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-43499",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Android Linux kernel (exploited by GhostBroker)",
+        "affected_product_vendor": "Google / Android",
+        "vulnerability_type": {
+          "en": [
+            "Local Privilege Escalation"
+          ],
+          "fr": [
+            "Élévation de privilèges locale"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Android kernel local privilege escalation exploited by GhostBroker enables full device compromise and crypto theft. Apply Android kernel patches, block auroraex[.]info and disable sideloading.",
+          "fr": "Une élévation de privilèges locale du noyau Android exploitée par GhostBroker permet la compromission complète de l'appareil et le vol de crypto. Appliquer les correctifs du noyau Android, bloquer auroraex[.]info et désactiver le sideload."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1555"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-43284",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Android Linux kernel (exploited by GhostBroker)",
+        "affected_product_vendor": "Google / Android",
+        "vulnerability_type": {
+          "en": [
+            "Local Privilege Escalation"
+          ],
+          "fr": [
+            "Élévation de privilèges locale"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Android kernel local privilege escalation exploited by GhostBroker enables device takeover and financial fraud. Apply patches and monitor accessibility/remote-control apps.",
+          "fr": "Une élévation de privilèges locale du noyau Android exploitée par GhostBroker permet la prise de contrôle de l'appareil et la fraude financière. Appliquer les correctifs et surveiller les applications d'accessibilité/contrôle à distance."
+        },
+        "mitre_attack_ttps_id": [
+          "T1078",
+          "T1555"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-43520",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "iOS kernel (exploited by DarkSwordBroker)",
+        "affected_product_vendor": "Apple",
+        "vulnerability_type": {
+          "en": [
+            "Kernel Exploitation",
+            "Sandbox Escape"
+          ],
+          "fr": [
+            "Exploitation du noyau",
+            "Évasion de sandbox"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "iOS kernel exploitation and sandbox escape allow keychain and crypto wallet theft. Update iOS, block auroraex[.]info and monitor unapproved VPN apps.",
+          "fr": "L'exploitation du noyau iOS et l'évasion de sandbox permettent le vol du trousseau et des portefeuilles crypto. Mettre à jour iOS, bloquer auroraex[.]info et surveiller les applications VPN non approuvées."
+        },
+        "mitre_attack_ttps_id": [
+          "T1555"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-77437",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "Kiwi TCMS User.filter RPC method",
+        "affected_product_vendor": "Kiwi TCMS",
+        "vulnerability_type": {
+          "en": [
+            "ORM Filter Injection",
+            "Password Hash Exposure"
+          ],
+          "fr": [
+            "Injection de filtre ORM",
+            "Exposition de hachages de mots de passe"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "ORM filter injection in User.filter can extract password hashes and user data. Restrict RPC access and reset exposed passwords.",
+          "fr": "Une injection de filtre ORM dans User.filter peut extraire des hachages de mots de passe et des données utilisateurs. Restreindre l'accès RPC et réinitialiser les mots de passe exposés."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190",
+          "T1555"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-67441",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "FUXA static file routes",
+        "affected_product_vendor": "FUXA",
+        "vulnerability_type": {
+          "en": [
+            "Unauthenticated Data Exposure"
+          ],
+          "fr": [
+            "Exposition de données non authentifiée"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Unauthenticated static routes expose user data and webcam captures. Apply vendor fix, require authentication and limit network exposure.",
+          "fr": "Des routes statiques non authentifiées exposent des données utilisateurs et des captures webcam. Appliquer le correctif éditeur, imposer une authentification et limiter l'exposition réseau."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-156936",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "liquidpy 0.10.0 to 0.10.3 (fixed in 0.10.4)",
+        "affected_product_vendor": "liquidpy",
+        "vulnerability_type": {
+          "en": [
+            "Sandbox Escape"
+          ],
+          "fr": [
+            "Évasion de sandbox"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "Sandbox escape via attr, map and where filters allows unauthorized data access and code execution. Update to 0.10.4 and avoid untrusted templates.",
+          "fr": "Une évasion de sandbox via les filtres attr, map et where permet un accès non autorisé aux données et l'exécution de code. Mettre à jour vers 0.10.4 et éviter les templates non fiables."
+        },
+        "mitre_attack_ttps_id": [
+          "T1059.004"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-141174",
+        "cvss_score": "N/A",
+        "epss_score": "N/A",
+        "cisa_kev": false,
+        "affected_product": "qcadoo MES",
+        "affected_product_vendor": "qcadoo",
+        "vulnerability_type": {
+          "en": [
+            "Unspecified Software Vulnerability"
+          ],
+          "fr": [
+            "Vulnérabilité logicielle non spécifiée"
+          ]
+        },
+        "vulnerability_description": {
+          "en": "CERT Polska published CVE-2026-141174 for qcadoo MES without technical details. A compromised MES can alter production orders and disrupt manufacturing; restrict network exposure and patch when available.",
+          "fr": "Le CERT Polska a publié CVE-2026-141174 pour qcadoo MES sans détails techniques. Un MES compromis peut altérer les ordres de fabrication et perturber la production ; restreindre l'exposition réseau et corriger dès disponibilité."
+        },
+        "mitre_attack_ttps_id": [
+          "T1190"
+        ]
+      }
+    ]
+  },
+  "data_breaches": [
+    {
+      "victim": "AT&T (dual breaches)",
+      "sector": "Technology_and_Telecom",
+      "country": "United States",
+      "records_count": 110000000,
+      "data_types": {
+        "en": [
+          "Names",
+          "Postal addresses",
+          "Dates of birth",
+          "Social Security numbers",
+          "AT&T passcodes",
+          "Call and SMS logs",
+          "Third-party carrier customer data"
+        ],
+        "fr": [
+          "Noms",
+          "Adresses postales",
+          "Dates de naissance",
+          "Numéros de sécurité sociale",
+          "Passcodes AT&T",
+          "Journaux d'appels et de SMS",
+          "Données de clients d'opérateurs tiers"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": 59000000,
+      "source_url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+    },
+    {
+      "victim": "Yazio",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "Germany",
+      "records_count": 26500000,
+      "data_types": {
+        "en": [
+          "Account identifiers",
+          "Email addresses",
+          "Names",
+          "Profile and usage data",
+          "Dietary habits",
+          "Weight goals",
+          "Fasting activity"
+        ],
+        "fr": [
+          "Identifiants de compte",
+          "Adresses e-mail",
+          "Noms",
+          "Données de profil et d'usage",
+          "Habitudes alimentaires",
+          "Objectifs de poids",
+          "Activité de jeûne"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+    },
+    {
+      "victim": "UK tax authority",
+      "sector": "Government_and_Defense",
+      "country": "United Kingdom",
+      "records_count": 8500000,
+      "data_types": {
+        "en": [
+          "Tax records",
+          "Identity data",
+          "Contact details",
+          "Declarative information"
+        ],
+        "fr": [
+          "Enregistrements fiscaux",
+          "Données d'identité",
+          "Coordonnées",
+          "Informations déclaratives"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://theperimetersite.com/report/627"
+    },
+    {
+      "victim": "Guitar Center",
+      "sector": "Retail_and_Consumer",
+      "country": "United States",
+      "records_count": 4370000,
+      "data_types": {
+        "en": [
+          "Payment card numbers",
+          "Financial account information",
+          "Transaction histories",
+          "Customer account data"
+        ],
+        "fr": [
+          "Numéros de cartes de paiement",
+          "Informations de comptes financiers",
+          "Historiques de transactions",
+          "Données de comptes clients"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/"
+    },
+    {
+      "victim": "Quest Diagnostics",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "United States",
+      "records_count": 2450000,
+      "data_types": {
+        "en": [
+          "Names",
+          "Contact details",
+          "Gender",
+          "Dates of birth",
+          "Social Security numbers",
+          "Test orders",
+          "Diagnostic codes",
+          "Lab results"
+        ],
+        "fr": [
+          "Noms",
+          "Coordonnées",
+          "Genre",
+          "Dates de naissance",
+          "Numéros de sécurité sociale",
+          "Commandes de tests",
+          "Codes diagnostic",
+          "Résultats d'analyses"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.healthcareinfosecurity.com/quest-diagnostics-lab-order-system-hack-affects-245-million-a-33768"
+    },
+    {
+      "victim": "Nestlé",
+      "sector": "Retail_and_Consumer",
+      "country": "Switzerland",
+      "records_count": 1000000,
+      "data_types": {
+        "en": [
+          "Login identifiers",
+          "Email addresses",
+          "Names",
+          "Profile data",
+          "Service usage preferences"
+        ],
+        "fr": [
+          "Identifiants de connexion",
+          "Adresses e-mail",
+          "Noms",
+          "Données de profil",
+          "Préférences d'utilisation des services"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+    },
+    {
+      "victim": "Argenta",
+      "sector": "Finance",
+      "country": "Belgium",
+      "records_count": 3000,
+      "data_types": {
+        "en": [
+          "Contact form data"
+        ],
+        "fr": [
+          "Données de formulaires de contact"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://blog.jayakrishnancp.com/post/belgium-bpost-carrefour-argenta-cyber-weekend"
+    },
+    {
+      "victim": "Hostile Harbor (265 organizations)",
+      "sector": "Technology_and_Telecom",
+      "country": "Global",
+      "records_count": 2800,
+      "data_types": {
+        "en": [
+          "Microsoft 365 credentials",
+          "Sessions"
+        ],
+        "fr": [
+          "Identifiants Microsoft 365",
+          "Sessions"
+        ]
+      },
+      "threat_actor": "Hostile Harbor",
+      "financial_impact_usd": null,
+      "source_url": "https://cyberveille.curated.co/issues/598"
+    },
+    {
+      "victim": "Ardian",
+      "sector": "Finance",
+      "country": "France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Investor contacts",
+          "Email addresses",
+          "KYC files",
+          "Identity documents",
+          "Investment files",
+          "Financial information",
+          "Confidential internal exchanges"
+        ],
+        "fr": [
+          "Contacts investisseurs",
+          "Adresses e-mail",
+          "Dossiers KYC",
+          "Pièces d'identité",
+          "Dossiers d'investissement",
+          "Informations financières",
+          "Échanges internes confidentiels"
+        ]
+      },
+      "threat_actor": "WhiteArmor",
+      "financial_impact_usd": null,
+      "source_url": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/"
+    },
+    {
+      "victim": "Logan University",
+      "sector": "Education_and_Research",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Social Security numbers",
+          "Passports and alien registration numbers",
+          "Driver's licenses and state IDs",
+          "Medical and health insurance information",
+          "Financial account and payment card data",
+          "Tax identifiers",
+          "Electronic signatures",
+          "Student records"
+        ],
+        "fr": [
+          "Numéros de sécurité sociale",
+          "Passeports et numéros d'enregistrement d'étrangers",
+          "Permis de conduire et cartes d'identité étatiques",
+          "Informations médicales et d'assurance santé",
+          "Données de comptes financiers et cartes de paiement",
+          "Identifiants fiscaux",
+          "Signatures électroniques",
+          "Dossiers étudiants"
+        ]
+      },
+      "threat_actor": "Qilin",
+      "financial_impact_usd": null,
+      "source_url": "https://beyondmachines.net/event_details/logan-university-reports-data-breach-involving-sensitive-personal-records-k-6-f-0-3/gD2P6Ple2L"
+    },
+    {
+      "victim": "Premier Care Dental Management & Dental 365",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Medical records",
+          "Practitioner reports",
+          "Customer and employee personal data",
+          "Banking and financial data"
+        ],
+        "fr": [
+          "Dossiers médicaux",
+          "Rapports de praticiens",
+          "Données personnelles de clients et d'employés",
+          "Données bancaires et financières"
+        ]
+      },
+      "threat_actor": "Dark Project",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/dark%20project"
+    },
+    {
+      "victim": "Casa Pacifica",
+      "sector": "Healthcare_and_Life_Sciences",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Patient records",
+          "Mental health treatment plans",
+          "Partnership agreements",
+          "Correspondence",
+          "Incident reports"
+        ],
+        "fr": [
+          "Dossiers patients",
+          "Plans de traitement en santé mentale",
+          "Accords de partenariat",
+          "Correspondance",
+          "Rapports d'incident"
+        ]
+      },
+      "threat_actor": "Dark Project",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/dark%20project"
+    },
+    {
+      "victim": "Pioneer Drive Baptist Church",
+      "sector": "Nonprofit_and_NGO",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Confidential information",
+          "Personal documents",
+          "Internal information"
+        ],
+        "fr": [
+          "Informations confidentielles",
+          "Documents personnels",
+          "Informations internes"
+        ]
+      },
+      "threat_actor": "Dark Project",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/dark%20project"
+    },
+    {
+      "victim": "Totowa Public Schools",
+      "sector": "Education_and_Research",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Teacher records",
+          "Student records",
+          "School incident reports"
+        ],
+        "fr": [
+          "Dossiers d'enseignants",
+          "Dossiers d'élèves",
+          "Signalements d'incidents scolaires"
+        ]
+      },
+      "threat_actor": "Dark Project",
+      "financial_impact_usd": null,
+      "source_url": "https://www.ransomlook.io//group/dark%20project"
+    },
+    {
+      "victim": "Charlie Hebdo",
+      "sector": "Media_and_Communication",
+      "country": "France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Subscriber identity data",
+          "Contact details",
+          "Subscription information"
+        ],
+        "fr": [
+          "Données d'identité d'abonnés",
+          "Coordonnées",
+          "Informations d'abonnement"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.cyberattaque.org/charlie-hebdo-confirme-une-fuite-de-donnees/"
+    },
+    {
+      "victim": "Paris Saint-Germain (PSG)",
+      "sector": "Hospitality_and_Entertainment",
+      "country": "France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Identity data",
+          "Postal addresses",
+          "Dates of birth",
+          "Phone numbers"
+        ],
+        "fr": [
+          "Données d'identité",
+          "Adresses postales",
+          "Dates de naissance",
+          "Numéros de téléphone"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.numerama.com/cyberguerre/2405531-fuite-de-donnees-au-psg-adresse-date-de-naissance-et-numero-de-telephone-ont-ete-exposes.html"
+    },
+    {
+      "victim": "L'Express",
+      "sector": "Media_and_Communication",
+      "country": "France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Subscriber email addresses"
+        ],
+        "fr": [
+          "Adresses e-mail d'abonnés"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://infonewscyber.fr/info/l-express-cyberattaque-contre-l-outil-de-gestion-des-abonnements-609a46a5e6707905"
+    },
+    {
+      "victim": "Commission de la carte de presse",
+      "sector": "Media_and_Communication",
+      "country": "France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Journalist personal information",
+          "Identity data",
+          "Contact details",
+          "Administrative press-card file data"
+        ],
+        "fr": [
+          "Informations personnelles de journalistes",
+          "Données d'identité",
+          "Coordonnées",
+          "Éléments administratifs du dossier de carte de presse"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html"
+    },
+    {
+      "victim": "Sleep Country Canada",
+      "sector": "Retail_and_Consumer",
+      "country": "Canada",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Customer names",
+          "Email addresses"
+        ],
+        "fr": [
+          "Noms de clients",
+          "Adresses e-mail"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://beyondmachines.net/event_details/sleep-country-reports-data-breach-compromising-customer-personal-records-2-3-l-b-y/gD2P6Ple2L"
+    },
+    {
+      "victim": "Eurostar",
+      "sector": "Hospitality_and_Entertainment",
+      "country": "United Kingdom/France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Passenger names",
+          "Contact details",
+          "Email addresses",
+          "Booking details",
+          "Loyalty data",
+          "Payment information"
+        ],
+        "fr": [
+          "Noms de voyageurs",
+          "Coordonnées",
+          "Adresses e-mail",
+          "Détails de réservation",
+          "Données de fidélité",
+          "Informations de paiement"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+    },
+    {
+      "victim": "Coinbase",
+      "sector": "Finance",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "KYC identity documents",
+          "Supporting documents",
+          "Verification selfies",
+          "Names",
+          "Addresses",
+          "Dates of birth",
+          "Contact details"
+        ],
+        "fr": [
+          "Documents d'identité KYC",
+          "Pièces justificatives",
+          "Selfies de vérification",
+          "Noms",
+          "Adresses",
+          "Dates de naissance",
+          "Coordonnées"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+    },
+    {
+      "victim": "Carrefour Belgium",
+      "sector": "Retail_and_Consumer",
+      "country": "Belgium",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Names",
+          "Addresses",
+          "Language preference",
+          "Dates of birth",
+          "Phone numbers",
+          "Email addresses",
+          "Loyalty card numbers"
+        ],
+        "fr": [
+          "Noms",
+          "Adresses",
+          "Préférence linguistique",
+          "Dates de naissance",
+          "Numéros de téléphone",
+          "Adresses e-mail",
+          "Numéros de carte de fidélité"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://blog.jayakrishnancp.com/post/belgium-bpost-carrefour-argenta-cyber-weekend"
+    },
+    {
+      "victim": "bpost",
+      "sector": "Business_Services",
+      "country": "Belgium",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Personal data (exfiltration unconfirmed)"
+        ],
+        "fr": [
+          "Données personnelles (exfiltration non confirmée)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://blog.jayakrishnancp.com/post/belgium-bpost-carrefour-argenta-cyber-weekend"
+    },
+    {
+      "victim": "Booking.com",
+      "sector": "Hospitality_and_Entertainment",
+      "country": "Netherlands",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Passports",
+          "Identity cards",
+          "Photographs",
+          "Identity verification results"
+        ],
+        "fr": [
+          "Passeports",
+          "Cartes d'identité",
+          "Photographies",
+          "Résultats de vérification d'identité"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://cyberveille.curated.co/issues/598"
+    },
+    {
+      "victim": "Deloitte (US branch)",
+      "sector": "Business_Services",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Names",
+          "Social Security numbers",
+          "Dates of birth",
+          "Bank details",
+          "Compensation data"
+        ],
+        "fr": [
+          "Noms",
+          "Numéros de sécurité sociale",
+          "Dates de naissance",
+          "Coordonnées bancaires",
+          "Données de rémunération"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://cyberveille.curated.co/issues/598"
+    },
+    {
+      "victim": "IKEA / Yotpo",
+      "sector": "Retail_and_Consumer",
+      "country": "Sweden/Global",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Customer review data"
+        ],
+        "fr": [
+          "Données d'avis clients"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://cyberveille.curated.co/issues/598"
+    },
+    {
+      "victim": "Trend Micro",
+      "sector": "Technology_and_Telecom",
+      "country": "Japan/Global",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Partner portal identifiers",
+          "Passwords"
+        ],
+        "fr": [
+          "Identifiants du portail partenaires",
+          "Mots de passe"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://cyberveille.curated.co/issues/598"
+    },
+    {
+      "victim": "US Department of Justice",
+      "sector": "Government_and_Defense",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Federal staff phone numbers",
+          "SMS data (suspected)"
+        ],
+        "fr": [
+          "Numéros de téléphone de personnels fédéraux",
+          "Données SMS (suspecté)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://cyberveille.curated.co/issues/598"
+    },
+    {
+      "victim": "Reserve Bank of New Zealand",
+      "sector": "Finance",
+      "country": "New Zealand",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Unspecified breach data"
+        ],
+        "fr": [
+          "Données de violation non spécifiées"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://cyberveille.curated.co/issues/598"
+    },
+    {
+      "victim": "Swiss canton staff database (police and judges)",
+      "sector": "Government_and_Defense",
+      "country": "Switzerland",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Police and judge identities",
+          "Functions",
+          "Contact details"
+        ],
+        "fr": [
+          "Identités de policiers et de juges",
+          "Fonctions",
+          "Coordonnées"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/"
+    },
+    {
+      "victim": "Le Point (via OPPER)",
+      "sector": "Media_and_Communication",
+      "country": "France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Subscriber data"
+        ],
+        "fr": [
+          "Données d'abonnés"
+        ]
+      },
+      "threat_actor": "OPPER",
+      "financial_impact_usd": null,
+      "source_url": "https://frenchbreaches.com/en/alertes/le-point-cyberattack-subscriber-data-leak-opper-mxxu30if9ypvyn6co49"
+    },
+    {
+      "victim": "TADAAM (via ShopWeDo)",
+      "sector": "Technology_and_Telecom",
+      "country": "Belgium",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Customer data"
+        ],
+        "fr": [
+          "Données clients"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://frenchbreaches.com/en/alertes/tadaam-cyberattack-customer-data-leak-shopwedo-qls-belgium-mxxrqynxfrudvg0dr9f"
+    },
+    {
+      "victim": "Navigate360",
+      "sector": "Education_and_Research",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Victim personal data (details not public)"
+        ],
+        "fr": [
+          "Données personnelles des victimes (détails non publics)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/"
+    },
+    {
+      "victim": "Apple (claimed leak)",
+      "sector": "Technology_and_Telecom",
+      "country": "United States",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Internal product plans",
+          "Confidential design data (unconfirmed)"
+        ],
+        "fr": [
+          "Plans de produits internes",
+          "Données de conception confidentielles (non confirmé)"
+        ]
+      },
+      "threat_actor": "SafePay",
+      "financial_impact_usd": null,
+      "source_url": "https://infonewscyber.fr/info/apple-vise-par-une-cyberattaque-des-plans-confidentiels-de-ses-dernier-75dc6bad9676b773"
+    },
+    {
+      "victim": "Ivanti Cloud ITSM customers",
+      "sector": "Technology_and_Telecom",
+      "country": "Global",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Integration credentials",
+          "Microsoft 365 directory and mailbox data"
+        ],
+        "fr": [
+          "Identifiants d'intégration",
+          "Données d'annuaire et de boîtes mail Microsoft 365"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": null,
+      "source_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
+    {
+      "victim": "ShinyHunters multi-victim ecosystem",
+      "sector": "Technology_and_Telecom",
+      "country": "Global",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Customer databases",
+          "Personal information",
+          "Authentication data",
+          "Business data"
+        ],
+        "fr": [
+          "Bases de données clients",
+          "Informations personnelles",
+          "Données d'authentification",
+          "Données métier"
+        ]
+      },
+      "threat_actor": "ShinyHunters",
+      "financial_impact_usd": null,
+      "source_url": "https://databreaches.net/2026/12/21/doj-unseals-indictment-of-shinyhunters-and-trihash/"
+    },
+    {
+      "victim": "Crédit Mutuel Arkéa",
+      "sector": "Finance",
+      "country": "France",
+      "records_count": null,
+      "data_types": {
+        "en": [
+          "Unspecified cyberattack data",
+          "Financial and customer data (details not public)"
+        ],
+        "fr": [
+          "Données de cyberattaque non spécifiées",
+          "Données financières et clients (détails non publics)"
+        ]
+      },
+      "threat_actor": null,
+      "financial_impact_usd": 100000000,
+      "source_url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html"
+    }
+  ],
+  "target": {
+    "sectors": {
+      "en": [
+        "Critical_Infrastructure",
+        "Government_and_Defense",
+        "Finance",
+        "Healthcare_and_Life_Sciences",
+        "Technology_and_Telecom",
+        "Industry_and_Manufacturing",
+        "Retail_and_Consumer",
+        "Education_and_Research",
+        "Business_Services",
+        "Media_and_Communication",
+        "Hospitality_and_Entertainment",
+        "Nonprofit_and_NGO"
+      ],
+      "fr": [
+        "Infrastructure_Critique",
+        "Gouvernement_et_Défense",
+        "Finance",
+        "Santé_et_Sciences_du_Vivant",
+        "Technologie_et_Télécom",
+        "Industrie_et_Fabrication",
+        "Commerce_de_Détail_et_Consommation",
+        "Éducation_et_Recherche",
+        "Services_aux_Entreprises",
+        "Médias_et_Communication",
+        "Hôtellerie_et_Divertissement",
+        "Associatif_et_ONG"
+      ]
+    },
+    "countries": {
+      "en": [
+        "United States",
+        "France",
+        "Belgium",
+        "United Kingdom",
+        "Canada",
+        "Switzerland",
+        "Australia",
+        "Netherlands",
+        "Germany",
+        "Global"
+      ],
+      "fr": [
+        "États-Unis",
+        "France",
+        "Belgique",
+        "Royaume-Uni",
+        "Canada",
+        "Suisse",
+        "Australie",
+        "Pays-Bas",
+        "Allemagne",
+        "Mondial"
+      ]
+    },
+    "narrative": {
+      "en": "- **Finance:** Crédit Mutuel Arkéa suffered an estimated €100M cyberattack with nine people indicted; Ardian faced a 581 GB CRM/KYC claim by WhiteArmor; Coinbase exposed KYC documents; AT&T settled for $59M over two breaches affecting up to 110M customers; ShinyHunters' indictment includes an alleged murder-for-hire plot.\n- **Healthcare & Life Sciences:** Quest Diagnostics exposed 2.45M patients' lab orders and SSNs; Logan University (592 GB claimed by Qilin) and Premier Care Dental (348 GB, 600k files) and Casa Pacifica (290 GB mental-health records) were named by Dark Project; Yazio exposed 26.5M users' dietary and wellness data.\n- **Government & Defense:** UK tax authority exposed 8.5M tax records; a Swiss canton published police and judges' HR data; US DOJ staff phone/SMS data was suspected exposed; Reserve Bank of New Zealand and Ivanti Cloud ITSM customers faced third-party access risk; CERT-FR/C4* warned on agentic offensive frameworks.\n- **Technology & Telecom:** AT&T's dual breaches affected 110M notified customers; Booking.com, Trend Micro, IKEA/Yotpo and Hostile Harbor (2,800 Microsoft 365 accounts across 265 organizations) were exposed; GitLab CI/CD preview builds leaked Gemini, Supabase and Vercel secrets; Keycloak CVE-2026-127227 and Cisco CVE-2026-131524 require urgent patching.\n- **Retail & Consumer:** Guitar Center exposed 4.37M people's payment and account data; Nestlé exposed 1M accounts; Carrefour Belgium, Sleep Country Canada and Euroguitar reported customer data leaks; Eurostar exposed booking and loyalty data.\n- **Education & Research:** Totowa Public Schools lost 24 GB/155k files including student and teacher records; Logan University exposed highly sensitive student and health data; Navigate360 delayed victim notification until a US court deadline; Semantic MediaWiki, Cogent3 and pywatershed vulnerabilities affect research platforms.\n- **Media & Communication:** Charlie Hebdo, L'Express, Le Point (via OPPER) and the Commission de la carte de presse exposed subscriber or journalist data, creating phishing, doxxing and source-protection risks.\n- **Industry & Manufacturing:** Tennsco LLC was named by Global Secret Group and Ravi Autos Sundar by Space Bears; qcadoo MES CVE-2026-141174 and FUXA CVE-2026-67441 affect industrial environments; Mitel MiCollab KEV flaws and TOTOLINK CVE-2026-156583 expand the exposed perimeter.\n- **Geopolitical context:** EU-US spectrum rivalry (2 GHz MSS, IRIS², Starlink), Japan's accelerated defence review, US chip export controls and Australia's second-wave warning shape supply-chain and critical-infrastructure risk.",
+      "fr": "- **Finance :** Crédit Mutuel Arkéa a subi une cyberattaque estimée à 100 M€ avec neuf personnes mises en examen ; Ardian fait face à une revendication de 581 Go CRM/KYC par WhiteArmor ; Coinbase a exposé des documents KYC ; AT&T a réglé 59 M$ pour deux violations touchant jusqu'à 110 M de clients ; l'acte d'accusation de ShinyHunters inclut un projet présumé de meurtre commandité.\n- **Santé et sciences de la vie :** Quest Diagnostics a exposé les commandes de laboratoire et numéros de sécurité sociale de 2,45 M de patients ; Logan University (592 Go revendiqués par Qilin), Premier Care Dental (348 Go, 600k fichiers) et Casa Pacifica (290 Go de dossiers de santé mentale) ont été nommés par Dark Project ; Yazio a exposé les données alimentaires et de bien-être de 26,5 M d'utilisateurs.\n- **Gouvernement et défense :** l'administration fiscale britannique a exposé 8,5 M d'enregistrements fiscaux ; un canton suisse a publié les données RH de policiers et de juges ; des données téléphoniques/SMS de personnels du DOJ américain auraient été exposées ; la Reserve Bank of New Zealand et les clients d'Ivanti Cloud ITSM font face à un risque d'accès tiers ; le CERT-FR/C4* a alerté sur les frameworks offensifs agentiques.\n- **Technologie et télécommunications :** les deux violations d'AT&T ont touché 110 M de clients notifiés ; Booking.com, Trend Micro, IKEA/Yotpo et Hostile Harbor (2 800 comptes Microsoft 365 dans 265 organisations) ont été exposés ; les builds CI/CD de prévisualisation GitLab ont fuité des secrets Gemini, Supabase et Vercel ; Keycloak CVE-2026-127227 et Cisco CVE-2026-131524 exigent un patch urgent.\n- **Commerce de détail et consommation :** Guitar Center a exposé les données de paiement et de compte de 4,37 M de personnes ; Nestlé a exposé 1 M de comptes ; Carrefour Belgium, Sleep Country Canada et Euroguitar ont signalé des fuites de données clients ; Eurostar a exposé des données de réservation et de fidélité.\n- **Éducation et recherche :** Totowa Public Schools a perdu 24 Go/155k fichiers incluant dossiers d'élèves et d'enseignants ; Logan University a exposé des données étudiantes et de santé très sensibles ; Navigate360 a retardé la notification jusqu'à une échéance judiciaire américaine ; les vulnérabilités Semantic MediaWiki, Cogent3 et pywatershed affectent les plateformes de recherche.\n- **Médias et communication :** Charlie Hebdo, L'Express, Le Point (via OPPER) et la Commission de la carte de presse ont exposé des données d'abonnés ou de journalistes, créant des risques d'hameçonnage, de doxxing et de protection des sources.\n- **Industrie et fabrication :** Tennsco LLC a été nommée par Global Secret Group et Ravi Autos Sundar par Space Bears ; qcadoo MES CVE-2026-141174 et FUXA CVE-2026-67441 affectent les environnements industriels ; les failles Mitel MiCollab au KEV et TOTOLINK CVE-2026-156583 élargissent le périmètre exposé.\n- **Contexte géopolitique :** la rivalité UE-États-Unis sur le spectre (2 GHz MSS, IRIS², Starlink), la revue de défense accélérée du Japon, les contrôles américains sur les puces et l'alerte australienne sur une seconde vague façonnent le risque de chaîne d'approvisionnement et d'infrastructures critiques."
+    }
+  },
+  "trends": {
+    "emerging_techniques": {
+      "en": [
+        "Agentic offensive frameworks (ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI, Pojun) automating reconnaissance, exploitation and lateral movement",
+        "AI-assisted mass exploitation compressing patch-to-exploit windows",
+        "CI/CD preview-build secret exfiltration via Vercel/Netlify, GitHub Actions workflow_run and npm/pip hooks",
+        "Cloud/SaaS data theft and MFA solicitation by ShinyHunters and WhiteArmor",
+        "Double extortion and leak-site publication targeting healthcare, education and nonprofits",
+        "Mobile kernel exploitation and crypto keychain theft via GhostBroker/DarkSwordBroker",
+        "Third-party and supply-chain breach notification failures (Ivanti Cloud ITSM, Navigate360, TADAAM/ShopWeDo)",
+        "Harvest-now-decrypt-later planning and post-quantum cryptography inventory (NASCIO 2027 agenda)"
+      ],
+      "fr": [
+        "Frameworks offensifs agentiques (ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI, Pojun) automatisant reconnaissance, exploitation et mouvements latéraux",
+        "Exploitation de masse assistée par IA comprimant les fenêtres patch-exploit",
+        "Exfiltration de secrets via builds CI/CD de prévisualisation Vercel/Netlify, GitHub Actions workflow_run et hooks npm/pip",
+        "Vol de données cloud/SaaS et sollicitation MFA par ShinyHunters et WhiteArmor",
+        "Double extorsion et publication sur sites de fuite ciblant santé, éducation et associations",
+        "Exploitation de noyaux mobiles et vol de trousseaux crypto via GhostBroker/DarkSwordBroker",
+        "Défaillances de notification chez les tiers et la chaîne d'approvisionnement (Ivanti Cloud ITSM, Navigate360, TADAAM/ShopWeDo)",
+        "Planification harvest-now-decrypt-later et inventaire de cryptographie post-quantique (agenda NASCIO 2027)"
+      ]
+    },
+    "declining_techniques": {
+      "en": [
+        "Account lockout as a primary authentication control",
+        "Signature-only detection relying on single hashes",
+        "Classic Cobalt Strike/Sliver-centric tooling replaced by agentic frameworks",
+        "Manual low-volume brute force without credential reuse",
+        "Delayed breach notification without contractual deadlines"
+      ],
+      "fr": [
+        "Verrouillage de compte comme contrôle principal d'authentification",
+        "Détection par signature unique fondée sur un seul hachage",
+        "Outillage classique centré Cobalt Strike/Sliver remplacé par les frameworks agentiques",
+        "Brute force manuel à faible volume sans réutilisation d'identifiants",
+        "Notification tardive des violations sans délais contractuels"
+      ]
+    },
+    "geopolitical_context": {
+      "en": "Geopolitical tensions amplify cyber risk: EU-US rivalry over satellite spectrum (2 GHz MSS, IRIS², Starlink) and US chip export controls create supply-chain and sovereignty exposure; Japan's accelerated defence review cites China, North Korea and Russia; Australia warns of a second cyberattack wave; the Turkey-Azerbaijan rift and maritime resource competition add regional instability. Cybercriminal ecosystems exploit these fractures, while judicial cooperation (US, Netherlands, France) intensifies against ShinyHunters.",
+      "fr": "Les tensions géopolitiques amplifient le risque cyber : la rivalité UE-États-Unis sur le spectre satellitaire (2 GHz MSS, IRIS², Starlink) et les contrôles américains sur les puces créent une exposition de chaîne d'approvisionnement et de souveraineté ; la revue de défense accélérée du Japon cite la Chine, la Corée du Nord et la Russie ; l'Australie alerte sur une seconde vague de cyberattaques ; la crise turco-azerbaïdjanaise et la compétition pour les ressources maritimes ajoutent de l'instabilité régionale. Les écosystèmes cybercriminels exploitent ces fractures, tandis que la coopération judiciaire (États-Unis, Pays-Bas, France) s'intensifie contre ShinyHunters."
+    }
+  },
+  "recommendations": {
+    "strategic": {
+      "en": [
+        {
+          "title": "Treat Agentic Offensive Frameworks as Tier-One Threat",
+          "detail": "CERT-FR/C4* report CERTFR-2026-CTI-011 confirms incidents involving AI-agent intrusion platforms, and Unit 42 observed a 113% rise in Internet-detectable AOF platforms (ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI, Pojun). Reduce Internet exposure, enforce a <48h patch SLA for critical exposed systems, and deploy behavioral detection for high-velocity scanning and multi-CVE exploitation. This mitigates mass compromise and lateral movement before traditional patch cycles complete."
+        },
+        {
+          "title": "Enforce FIDO2 MFA on Cloud and Admin Accounts",
+          "detail": "ShinyHunters and WhiteArmor abuse valid accounts, credential stuffing and MFA solicitation (T1078, T1110, T1621) to access cloud/SaaS and CRM/KYC data. Deploy FIDO2/WebAuthn hardware keys (YubiKey 5, Google Titan) for all cloud, CI/CD and administrative accounts, revoke active sessions, and block legacy MFA methods. This directly reduces the impact of phishing, MFA fatigue and credential reuse."
+        },
+        {
+          "title": "Patch Mitel MiCollab and Max-Severity Internet CVEs",
+          "detail": "CISA KEV-listed Mitel MiCollab flaws CVE-2026-146868, CVE-2026-146888, CVE-2026-155112 and CVE-2026-155111 are actively exploited; Cisco ASA/FTD CVE-2026-131524 and Apache Traffic Server CVE-2026-150543 are CVSS 10.0. Apply Mitel MISA-2026-0015, Cisco/ASF fixes, Oracle December 2026 patches and Keycloak 26.8.3/RHSA-2026:115617/115627/115640. Restrict VPN, AWV and proxy administration to trusted networks."
+        },
+        {
+          "title": "Harden CI/CD Against Fork-Based Secret Exfiltration",
+          "detail": "Vercel/Netlify preview builds, GitHub Actions workflow_run chains and npm/pip install hooks leaked Gemini, Supabase and Vercel secrets to public collection services. Treat fork PR builds as untrusted: no production secrets, ephemeral least-privilege tokens, network-isolated runners, disable pull_request_target by default, and block ntfy.sh/webhook.site egress. Rotate all secrets exposed to preview environments and purge public artifacts."
+        },
+        {
+          "title": "Govern Third-Party Breach Notification and Access",
+          "detail": "Ivanti Cloud ITSM, Navigate360, TADAAM/ShopWeDo, Booking.com and Deloitte incidents show third-party compromise and delayed notification risk. Require 24-72h contractual breach notification, audit rights, least-privilege OAuth/API scopes and immediate token revocation. Maintain an inventory of SaaS integrations and test degraded-mode procedures for critical suppliers."
+        },
+        {
+          "title": "Prepare for Harvest-Now-Decrypt-Later with PQC Inventory",
+          "detail": "NASCIO reports only 14% of state CIOs have a post-quantum initiative and 22% confidence in securing public data, while long-lived data remains exposed to harvest-now-decrypt-later. Build a cryptographic bill of materials (CBOM), require crypto-agility in contracts, and prioritise PQC migration for identity, health and public-safety data. Align with NIST, ANSSI and ENISA guidance."
+        },
+        {
+          "title": "Shift from Account Lockout to Identity-Centric Controls",
+          "detail": "Account lockout does not stop low-volume password spraying (T1110.003) or valid-credential stuffing (T1110.004) and degrades availability. Reconfigure AD to 5-10 attempts, 5-10 minute lockout and 10-15 minute counter reset, add progressive delays, and make MFA, conditional access and behavioral detection the primary controls. Use Fine-Grained Password Policies for service and high-risk accounts."
+        },
+        {
+          "title": "Protect High-Risk Personnel from Doxxing and Extortion",
+          "detail": "The Swiss canton leak exposed police and judges, while ShinyHunters' indictment includes an alleged murder-for-hire plot against a threat researcher and a former member. Implement anti-doxxing monitoring, identity protection, physical-security coordination and pre-approved communication for exposed staff. Treat journalist and researcher data (Charlie Hebdo, L'Express, Le Point, Commission de la carte de presse) as high-risk."
+        }
+      ],
+      "fr": [
+        {
+          "title": "Traiter les frameworks agentiques comme menace de premier rang",
+          "detail": "Le rapport CERTFR-2026-CTI-011 du CERT-FR/C4* confirme des incidents impliquant des plateformes d'intrusion par agents IA, et Unit 42 a observé une hausse de 113 % des plateformes AOF détectables sur Internet (ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI, Pojun). Réduire l'exposition Internet, imposer un SLA de patch <48 h pour les systèmes critiques exposés et déployer une détection comportementale du balayage à haute vélocité et de l'exploitation multi-CVE. Cela limite les compromissions de masse et les mouvements latéraux avant la fin des cycles de patch traditionnels."
+        },
+        {
+          "title": "Imposer le MFA FIDO2 sur les comptes cloud et admin",
+          "detail": "ShinyHunters et WhiteArmor abusent des comptes valides, du credential stuffing et de la sollicitation MFA (T1078, T1110, T1621) pour accéder aux données cloud/SaaS et CRM/KYC. Déployer des clés matérielles FIDO2/WebAuthn (YubiKey 5, Google Titan) pour tous les comptes cloud, CI/CD et administratifs, révoquer les sessions actives et bloquer les méthodes MFA héritées. Cela réduit directement l'impact de l'hameçonnage, du MFA fatigue et de la réutilisation d'identifiants."
+        },
+        {
+          "title": "Corriger Mitel MiCollab et les CVE Internet maximales",
+          "detail": "Les failles Mitel MiCollab CVE-2026-146868, CVE-2026-146888, CVE-2026-155112 et CVE-2026-155111 inscrites au CISA KEV sont activement exploitées ; Cisco ASA/FTD CVE-2026-131524 et Apache Traffic Server CVE-2026-150543 sont à CVSS 10.0. Appliquer Mitel MISA-2026-0015, les correctifs Cisco/ASF, les patchs Oracle de décembre 2026 et Keycloak 26.8.3/RHSA-2026:115617/115627/115640. Restreindre l'administration VPN, AWV et proxy aux réseaux de confiance."
+        },
+        {
+          "title": "Durcir la CI/CD contre l'exfiltration de secrets par forks",
+          "detail": "Les builds de prévisualisation Vercel/Netlify, les chaînes GitHub Actions workflow_run et les hooks npm/pip ont fuité des secrets Gemini, Supabase et Vercel vers des services de collecte publics. Traiter les builds de PR de forks comme non fiables : aucun secret de production, jetons éphémères à privilège minimal, runners isolés réseau, désactiver pull_request_target par défaut et bloquer l'egress vers ntfy.sh/webhook.site. Faire tourner tous les secrets exposés aux environnements de prévisualisation et purger les artefacts publics."
+        },
+        {
+          "title": "Gouverner la notification et les accès des tiers",
+          "detail": "Les incidents Ivanti Cloud ITSM, Navigate360, TADAAM/ShopWeDo, Booking.com et Deloitte montrent le risque de compromission et de notification tardive chez les tiers. Exiger contractuellement une notification sous 24-72 h, un droit d'audit, des scopes OAuth/API au moindre privilège et une révocation immédiate des jetons. Tenir un inventaire des intégrations SaaS et tester les procédures en mode dégradé pour les fournisseurs critiques."
+        },
+        {
+          "title": "Préparer le harvest-now-decrypt-later avec un inventaire PQC",
+          "detail": "La NASCIO indique que seulement 14 % des CIO d'États ont une initiative post-quantique et 22 % de confiance dans la sécurisation des données publiques, alors que les données à longue durée de vie restent exposées au harvest-now-decrypt-later. Établir un inventaire cryptographique (CBOM), exiger la crypto-agilité dans les contrats et prioriser la migration PQC pour les données d'identité, de santé et de sécurité publique. S'aligner sur les recommandations NIST, ANSSI et ENISA."
+        },
+        {
+          "title": "Passer du verrouillage de compte aux contrôles d'identité",
+          "detail": "Le verrouillage de compte n'arrête ni le password spraying à faible volume (T1110.003) ni le credential stuffing sur identifiants valides (T1110.004) et dégrade la disponibilité. Reconfigurer AD sur 5-10 tentatives, 5-10 minutes de verrouillage et 10-15 minutes de réinitialisation du compteur, ajouter des délais progressifs et faire du MFA, de l'accès conditionnel et de la détection comportementale les contrôles principaux. Utiliser des Fine-Grained Password Policies pour les comptes de service et à risque."
+        },
+        {
+          "title": "Protéger les personnels à risque du doxxing et de l'extorsion",
+          "detail": "La fuite du canton suisse a exposé des policiers et des juges, tandis que l'acte d'accusation de ShinyHunters inclut un projet présumé de meurtre commandité contre un chercheur en menace et un ancien membre. Mettre en place une surveillance anti-doxxing, une protection des identités, une coordination avec la sécurité physique et une communication pré-approuvée pour les personnels exposés. Traiter les données de journalistes et de chercheurs (Charlie Hebdo, L'Express, Le Point, Commission de la carte de presse) comme à haut risque."
+        }
+      ]
+    },
+    "operational": {
+      "en": [
+        {
+          "title": "Inventory and Patch Mitel MiCollab Immediately",
+          "detail": "Identify MiCollab 10.3 (10.3.0.18) and earlier and MiVB SVI R2.1.0.9-5 and earlier, then apply Mitel MISA-2026-0015 for CVE-2026-146868, CVE-2026-146888, CVE-2026-155112, CVE-2026-155111, CVE-2026-155117, CVE-2026-146859, CVE-2026-146857 and CVE-2026-146879. Restrict AWV and MiCollab Client Service exposure, hunt for web shells, and reset domain and service secrets. Monitor for anomalous conference creation and AWV command execution."
+        },
+        {
+          "title": "Block and Hunt Agentic Framework Traffic",
+          "detail": "Add WAF/proxy detections for ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI and Pojun user-agents, JA3/TLS fingerprints, high-velocity 4xx/5xx spikes and multi-CVE sequences. Apply rate limiting and egress filtering, and deploy the corrected Sigma 'Linux HackTool Execution' rule (commit f76bd016a2a63de3c87ac88324b4a875ae137435). Hunt for curl/wget/scp downloads to /tmp and /dev/shm and for SSH/SMB/RDP/WinRM lateral movement."
+        },
+        {
+          "title": "Rotate Secrets Exposed in CI/CD Preview Builds",
+          "detail": "Audit Vercel and Netlify preview environments, GitHub Actions workflow_run and pull_request_target chains, and npm/pip install hooks for exposed Gemini API keys, Supabase tokens and Vercel platform tokens. Rotate all affected secrets, purge public artifacts, block ntfy.sh and webhook.site egress, and require manual approval for external contributors. Verify private repository integrity and remove production secrets from preview builds."
+        },
+        {
+          "title": "Audit Ivanti Cloud ITSM Integrations and Microsoft 365",
+          "detail": "List all integrations and shared credentials with Ivanti Cloud ITSM, starting with mail and identity systems. Rotate application secrets, API keys and service-account credentials, then search Microsoft Graph and Entra ID logs since 17 December 2026 for unusual Mail.ReadWrite, Mail.Send, User.Read.All or Directory.Read.All activity. Reduce permissions to least privilege and preserve authentication and audit logs."
+        },
+        {
+          "title": "Deploy Keycloak and Oracle Database Emergency Patches",
+          "detail": "Update Keycloak to 26.8.3 or apply RHSA-2026:115617, RHSA-2026:115627 and RHSA-2026:115640 for CVE-2026-127227; if patching is delayed, disable external identity brokering, revoke active sessions and restrict admin endpoints. Apply the December 2026 Oracle patch for CVE-2026-127507, restrict XML Database network access and enable IPS monitoring. Verify realm and federated application integrity after patching."
+        },
+        {
+          "title": "Hunt Android/iOS Broker Malware and Block auroraex.info",
+          "detail": "Block auroraex[.]info at DNS, proxy and mobile threat defense, disable sideloading of unsigned IPAs/APKs, and monitor accessibility services, VPN profiles and keychain access. Hunt for GhostBroker/DarkSwordBroker indicators tied to CVE-2026-43499, CVE-2026-43284 and CVE-2025-43520. Apply Android kernel and iOS updates and investigate devices with anomalous crypto-wallet or keychain activity."
+        },
+        {
+          "title": "Validate Threat Intelligence Before Detection Deployment",
+          "detail": "The vx-underground dispute over a 'goop' malware report shows SHA256 mismatches and possible LLM-generated analysis can corrupt detections. Verify hashes, execution order and behavioral artifacts before deploying rules; prefer behavioral detections over single-hash signatures. Require peer review and source traceability for third-party reports, and suspend contested rules until independently validated."
+        },
+        {
+          "title": "Monitor Ransomware Leak Sites for Named Victims",
+          "detail": "Track Qilin (ITS InfoCom, Logan University), Dark Project (Pioneer Drive Baptist Church, Premier Care Dental, Totowa Public Schools, Casa Pacifica), Space Bears (Ravi Autos Sundar), Global Secret Group (Tennsco LLC) and Interlock (Stillman Law Office). Note RansomLook parser degradation (143/425, 2/640, 1/1) and corroborate claims. Verify immutable backups, test restoration and check partner exposure."
+        },
+        {
+          "title": "Reduce WordPress and CMS Attack Surface",
+          "detail": "Inventory WordPress sites running izooto-web-push up to 3.7.20 (CVE-2026-39673, EPSS 0.27%) and other CMS components such as ResourceSpace and Quantum CatDV. Update or remove unused plugins, restrict /wp-admin by IP allowlist and MFA, and monitor WAF logs for plugin endpoint abuse. Integrate EUVD/CVE feeds into CMS patch management with defined remediation SLAs."
+        },
+        {
+          "title": "Prepare Breach Notification and Victim Communication",
+          "detail": "Pre-approve notification templates for GDPR 72-hour and sector-specific obligations, covering AT&T, Yazio, UK tax authority, Swiss canton, Charlie Hebdo, L'Express, Le Point and Commission de la carte de presse scenarios. Include credit monitoring, credential reset guidance and anti-phishing warnings. Avoid Navigate360-style delays by defining legal, communications and RACI escalation paths in advance."
+        }
+      ],
+      "fr": [
+        {
+          "title": "Recenser et corriger Mitel MiCollab immédiatement",
+          "detail": "Identifier MiCollab 10.3 (10.3.0.18) et antérieurs ainsi que MiVB SVI R2.1.0.9-5 et antérieurs, puis appliquer Mitel MISA-2026-0015 pour CVE-2026-146868, CVE-2026-146888, CVE-2026-155112, CVE-2026-155111, CVE-2026-155117, CVE-2026-146859, CVE-2026-146857 et CVE-2026-146879. Restreindre l'exposition d'AWV et de MiCollab Client Service, chasser les web shells et réinitialiser les secrets de domaine et de service. Surveiller les créations de conférences anormales et l'exécution de commandes AWV."
+        },
+        {
+          "title": "Bloquer et chasser le trafic des frameworks agentiques",
+          "detail": "Ajouter des détections WAF/proxy pour les user-agents ARTEX, CyberStrikeAI, PentAGI, HexStrikeAI et Pojun, les empreintes JA3/TLS, les pics 4xx/5xx à haute vélocité et les séquences multi-CVE. Appliquer rate limiting et filtrage egress, et déployer la règle Sigma corrigée 'Linux HackTool Execution' (commit f76bd016a2a63de3c87ac88324b4a875ae137435). Chasser les téléchargements curl/wget/scp vers /tmp et /dev/shm et les mouvements latéraux SSH/SMB/RDP/WinRM."
+        },
+        {
+          "title": "Faire tourner les secrets exposés dans les builds CI/CD",
+          "detail": "Auditer les environnements de prévisualisation Vercel et Netlify, les chaînes GitHub Actions workflow_run et pull_request_target, et les hooks npm/pip pour les clés API Gemini, jetons Supabase et jetons Vercel exposés. Faire tourner tous les secrets affectés, purger les artefacts publics, bloquer l'egress vers ntfy.sh et webhook.site et exiger une approbation manuelle pour les contributeurs externes. Vérifier l'intégrité des dépôts privés et retirer les secrets de production des builds de prévisualisation."
+        },
+        {
+          "title": "Auditer les intégrations Ivanti Cloud ITSM et Microsoft 365",
+          "detail": "Lister toutes les intégrations et identifiants partagés avec Ivanti Cloud ITSM, en commençant par la messagerie et les systèmes d'identité. Faire tourner les secrets d'application, clés API et identifiants de comptes de service, puis rechercher dans Microsoft Graph et Entra ID depuis le 17 décembre 2026 les activités inhabituelles Mail.ReadWrite, Mail.Send, User.Read.All ou Directory.Read.All. Réduire les permissions au moindre privilège et préserver les journaux d'authentification et d'audit."
+        },
+        {
+          "title": "Déployer les patchs d'urgence Keycloak et Oracle Database",
+          "detail": "Mettre à jour Keycloak vers 26.8.3 ou appliquer RHSA-2026:115617, RHSA-2026:115627 et RHSA-2026:115640 pour CVE-2026-127227 ; si le patch est retardé, désactiver le brokering d'identité externe, révoquer les sessions actives et restreindre les endpoints d'administration. Appliquer le patch Oracle de décembre 2026 pour CVE-2026-127507, restreindre l'accès réseau XML Database et activer la surveillance IPS. Vérifier l'intégrité des realms et applications fédérées après patch."
+        },
+        {
+          "title": "Chasser les malwares mobiles et bloquer auroraex.info",
+          "detail": "Bloquer auroraex[.]info au DNS, proxy et mobile threat defense, désactiver le sideload d'IPAs/APKs non signés et surveiller les services d'accessibilité, profils VPN et accès au trousseau. Chasser les indicateurs GhostBroker/DarkSwordBroker liés à CVE-2026-43499, CVE-2026-43284 et CVE-2025-43520. Appliquer les mises à jour du noyau Android et iOS et investiguer les appareils avec activité crypto-wallet ou trousseau anormale."
+        },
+        {
+          "title": "Valider le renseignement avant de déployer des détections",
+          "detail": "La controverse vx-underground sur un rapport malware 'goop' montre qu'un écart de SHA256 et une analyse possiblement générée par LLM peuvent corrompre les détections. Vérifier les hachages, l'ordre d'exécution et les artefacts comportementaux avant de déployer des règles ; privilégier les détections comportementales aux signatures mono-hachage. Exiger une revue par les pairs et la traçabilité des sources pour les rapports tiers, et suspendre les règles contestées jusqu'à validation indépendante."
+        },
+        {
+          "title": "Surveiller les sites de fuite pour les victimes nommées",
+          "detail": "Suivre Qilin (ITS InfoCom, Logan University), Dark Project (Pioneer Drive Baptist Church, Premier Care Dental, Totowa Public Schools, Casa Pacifica), Space Bears (Ravi Autos Sundar), Global Secret Group (Tennsco LLC) et Interlock (Stillman Law Office). Noter la dégradation des parseurs RansomLook (143/425, 2/640, 1/1) et recouper les revendications. Vérifier les sauvegardes immuables, tester la restauration et contrôler l'exposition des partenaires."
+        },
+        {
+          "title": "Réduire la surface d'attaque WordPress et CMS",
+          "detail": "Recenser les sites WordPress utilisant izooto-web-push jusqu'à 3.7.20 (CVE-2026-39673, EPSS 0,27 %) et d'autres composants CMS comme ResourceSpace et Quantum CatDV. Mettre à jour ou supprimer les plugins inutilisés, restreindre /wp-admin par liste blanche IP et MFA, et surveiller les journaux WAF pour les abus d'endpoints de plugins. Intégrer les flux EUVD/CVE au patch management CMS avec des SLA de remédiation définis."
+        },
+        {
+          "title": "Préparer la notification et la communication aux victimes",
+          "detail": "Pré-approuver des modèles de notification pour les obligations RGPD 72 h et sectorielles, couvrant les scénarios AT&T, Yazio, administration fiscale britannique, canton suisse, Charlie Hebdo, L'Express, Le Point et Commission de la carte de presse. Inclure surveillance du crédit, consignes de réinitialisation des identifiants et avertissements anti-hameçonnage. Éviter les retards type Navigate360 en définissant à l'avance les chemins d'escalade juridique, communication et RACI."
+        }
+      ]
+    }
+  }
+}
